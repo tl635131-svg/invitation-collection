@@ -1,0 +1,187 @@
+{
+  "invitationId": "moonstone-courtyard-2027",
+  "sampleBadge": true,
+  "couple": {
+    "partnerOne": {
+      "en": "Nethuli Senarath",
+      "si": "නෙතුලි සෙනරත්",
+      "ta": "நெதுலி செனரத்"
+    },
+    "partnerTwo": {
+      "en": "Avishka Maduranga",
+      "si": "අවිශ්ක මදුරංග",
+      "ta": "அவிஷ்க மதுரங்க"
+    },
+    "monogram": "N & A"
+  },
+  "event": {
+    "dateISO": "2027-06-14",
+    "nekathISO": "2027-06-14T09:41:00+05:30",
+    "farewellISO": "2027-06-14T14:30:00+05:30",
+    "rsvpDeadlineISO": "2027-05-24",
+    "timezone": "Asia/Colombo",
+    "dateDisplay": {
+      "en": "Monday, June 14, 2027",
+      "si": "2027 ජූනි 14 වැනි සඳුදා",
+      "ta": "திங்கட்கிழமை, ஜூன் 14, 2027"
+    },
+    "rsvpDeadlineDisplay": {
+      "en": "24 May 2027",
+      "si": "2027 මැයි 24",
+      "ta": "24 மே 2027"
+    }
+  },
+  "venue": {
+    "name": {
+      "en": "Galle Face Hotel",
+      "si": "ගාලු මුවදොර හෝටලය",
+      "ta": "காலி முகத்திடல் ஹோட்டல்"
+    },
+    "setting": {
+      "en": "Seafront Verandah & Courtyard",
+      "si": "මුහුදුබඩ ආලින්දය සහ මිදුල",
+      "ta": "கடற்கரை தாழ்வாரம் மற்றும் முற்றம்"
+    },
+    "address": {
+      "en": "2 Galle Road, Colombo 3, Sri Lanka",
+      "si": "අංක 2, ගාලු පාර, කොළඹ 03, ශ්‍රී ලංකාව",
+      "ta": "2 காலி வீதி, கொழும்பு 03, இலங்கை"
+    },
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Galle+Face+Hotel,+2+Galle+Road,+Colombo+3,+Sri+Lanka",
+    "hotelUrl": "https://www.gallefacehotel.com/",
+    "accessNote": {
+      "en": "Step-free ramp access may be requested in advance through the hosts when submitting your RSVP.",
+      "si": "ප්‍රවේශ රැම්පු පහසුකම් අවශ්‍ය නම් RSVP මගින් සත්කාරකයන් වෙත කල්තියා දැනුම් දිය හැකිය.",
+      "ta": "சாய்வுதள அணுகல் தேவைப்பட்டால், உங்கள் RSVP மூலம் விருந்தோம்பாளர்களிடம் முன்கூட்டியே கோரிக்கை விடுக்கலாம்."
+    }
+  },
+  "programme": [
+    {
+      "id": "arrival",
+      "time": {
+        "en": "9:00 AM",
+        "si": "පෙ.ව. 9:00",
+        "ta": "காலை 9:00"
+      },
+      "title": {
+        "en": "Guests Arrive",
+        "si": "ආරාධිතයන් පැමිණීම",
+        "ta": "விருந்தினர் வருகை"
+      },
+      "detail": {
+        "en": "Courtyard doors open for welcome greetings.",
+        "si": "පිළිගැනීම සඳහා මිදුලේ දොරටු විවෘත වේ.",
+        "ta": "வரவேற்புக்காக முற்றத்தின் கதவுகள் திறக்கப்படும்."
+      }
+    },
+    {
+      "id": "seated",
+      "time": {
+        "en": "9:25 AM",
+        "si": "පෙ.ව. 9:25",
+        "ta": "காலை 9:25"
+      },
+      "title": {
+        "en": "Seated for the Ceremony",
+        "si": "අසුන් ගැනීම",
+        "ta": "அமர்வு"
+      },
+      "detail": {
+        "en": "Kindly take your seats ahead of the auspicious hour.",
+        "si": "සුබ නැකතට පෙර අසුන් ගන්නා ලෙස කාරුණිකව ඉල්ලා සිටිමු.",
+        "ta": "சுப நேரத்திற்கு முன் தயவுசெய்து உங்கள் இருக்கைகளில் அமரவும்."
+      }
+    },
+    {
+      "id": "nekath",
+      "time": {
+        "en": "9:41 AM",
+        "si": "පෙ.ව. 9:41",
+        "ta": "காலை 9:41"
+      },
+      "title": {
+        "en": "Poruwa Nekath",
+        "si": "පෝරුවේ චාරිත්‍ර (නැකත)",
+        "ta": "போருவ சுப நேரம் (நெகத்)"
+      },
+      "detail": {
+        "en": "Traditional Poruwa blessings and exchange of vows.",
+        "si": "සාම්ප්‍රදායික පෝරුවේ චාරිත්‍ර සහ ආශිර්වාද.",
+        "ta": "பாரம்பரிய போருவ சடங்குகள் மற்றும் ஆசிகள்."
+      },
+      "highlight": true
+    },
+    {
+      "id": "drinks",
+      "time": {
+        "en": "Following Ceremony",
+        "si": "චාරිත්‍රවලින් පසු",
+        "ta": "சடங்கிற்குப் பின்"
+      },
+      "title": {
+        "en": "Welcome Drinks",
+        "si": "පිළිගැනීමේ පාන සංග්‍රහය",
+        "ta": "வரவேற்பு பானங்கள்"
+      },
+      "detail": {
+        "en": "Chilled refreshments on the seafront verandah immediately after the ceremony.",
+        "si": "චාරිත්‍රවලින් අනතුරුව මුහුදුබඩ ආලින්දයේ සිසිල් පාන සංග්‍රහය.",
+        "ta": "சடங்கு முடிந்தவுடன் கடற்கரை தாழ்வாரத்தில் குளிர்பான விருந்து."
+      }
+    },
+    {
+      "id": "lunch",
+      "time": {
+        "en": "12:15 PM",
+        "si": "ප.ව. 12:15",
+        "ta": "மதியம் 12:15"
+      },
+      "title": {
+        "en": "Reception Lunch",
+        "si": "දිවා භෝජන සංග්‍රහය",
+        "ta": "மதிய விருந்து"
+      },
+      "detail": {
+        "en": "Seated luncheon in the heritage courtyard.",
+        "si": "උත්සව දිවා භෝජන සංග්‍රහය.",
+        "ta": "முற்றத்தில் மதிய உணவு விருந்து."
+      }
+    },
+    {
+      "id": "farewell",
+      "time": {
+        "en": "2:30 PM",
+        "si": "ප.ව. 2:30",
+        "ta": "பிற்பகல் 2:30"
+      },
+      "title": {
+        "en": "Farewell",
+        "si": "සමුගැනීම",
+        "ta": "விடைபெறுதல்"
+      },
+      "detail": {
+        "en": "Warm send-off for the newlyweds.",
+        "si": "නව යුවළට සුබ පතමින් සමුගැනීම.",
+        "ta": "மணமக்களுக்கு அன்பான வழியனுப்பு."
+      }
+    }
+  ],
+  "media": {
+    "doorClosed": "assets/door-closed.webp",
+    "doorOpen": "assets/door-open.webp",
+    "courtyard": "assets/courtyard.webp",
+    "openingVideo": {
+      "enabled": false,
+      "mp4": "",
+      "webm": ""
+    },
+    "audio": {
+      "enabled": true,
+      "src": "assets/moonstone-score.mp3"
+    }
+  },
+  "rsvp": {
+    "endpoint": "",
+    "maxPartySize": 4
+  }
+}

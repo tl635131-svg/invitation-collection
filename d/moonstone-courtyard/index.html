@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#131825">
+  <title>Moonstone Courtyard — Nethuli &amp; Avishka</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="app-shell" class="deck-shell" data-door-state="closed">
+    <!-- Opening Door Gate -->
+    <section
+      id="opening-gate"
+      class="opening-gate"
+      aria-label="Invitation Entrance"
+    >
+      <div class="door-stage" id="door-stage">
+        <img
+          id="door-closed-img"
+          class="door-closed-img"
+          src="assets/door-closed.webp"
+          alt="Carved ebonized double doors with a silver moonstone clasp"
+          width="900"
+          height="1599"
+          decoding="async"
+        >
+
+        <!-- CSS Fallback Doors (shown if door-closed.webp is missing or during CSS door-part transition) -->
+        <div class="css-doors" id="css-doors" aria-hidden="true">
+          <div class="css-door-leaf css-door-left">
+            <div class="css-door-panel"></div>
+            <div class="css-door-medallion"></div>
+          </div>
+          <div class="css-door-leaf css-door-right">
+            <div class="css-door-panel"></div>
+            <div class="css-door-medallion"></div>
+          </div>
+        </div>
+
+        <!-- Optional Staged Opening Video (only activated when configured in data.json) -->
+        <video
+          id="opening-video"
+          class="opening-video"
+          playsinline
+          muted
+          preload="none"
+          hidden
+          aria-hidden="true"
+        ></video>
+
+        <!-- Top gate language control (protected zone) -->
+        <div class="gate-top-bar">
+          <span class="gate-brand" id="gate-brand">Moonstone Courtyard</span>
+          <div class="lang-switcher" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="si" aria-pressed="false">සිං</button>
+            <button type="button" class="lang-btn" data-lang="ta" aria-pressed="false">த</button>
+          </div>
+        </div>
+
+        <!-- Silver Moonstone Clasp Button centered at y=48.5% -->
+        <button
+          type="button"
+          id="btn-open-door"
+          class="moonstone-trigger"
+          aria-label="Tap moonstone clasp to open invitation"
+        >
+          <span class="moonstone-ring" aria-hidden="true"></span>
+          <span class="moonstone-core" aria-hidden="true"></span>
+          <span class="moonstone-hint" id="open-door-hint">Tap moonstone to enter</span>
+        </button>
+
+        <!-- Protected bottom skip bar -->
+        <div class="gate-bottom-bar">
+          <button type="button" id="btn-skip-opening" class="btn-ghost-silver">
+            Skip Door
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Protected Sticky Top Utility Bar -->
+    <header id="top-bar" class="top-bar" aria-label="Invitation controls">
+      <div class="top-bar-left">
+        <span id="chapter-counter" class="chapter-counter" aria-live="polite">01 / 12</span>
+        <button
+          type="button"
+          id="btn-audio"
+          class="btn-icon-pill"
+          aria-pressed="false"
+          aria-label="Sound off"
+          title="Sound off"
+        >
+          <span class="audio-bars" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </span>
+          <span id="audio-label" class="audio-label">Sound off</span>
+        </button>
+      </div>
+      <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="si" aria-pressed="false">සිං</button>
+        <button type="button" class="lang-btn" data-lang="ta" aria-pressed="false">த</button>
+      </div>
+    </header>
+
+    <!-- Continuous 12-Chapter Deck -->
+    <main id="invitation-main" class="invitation-main" tabindex="-1">
+      <!-- 01: Open-Door Hero -->
+      <section
+        id="chapter-hero"
+        class="chapter chapter-hero"
+        data-chapter="1"
+        data-chapter-id="hero"
+        aria-labelledby="hero-names"
+      >
+        <div class="hero-frame">
+          <img
+            id="door-open-img"
+            class="door-open-img"
+            src="assets/door-open.webp"
+            alt="Open ebonized door frame revealing tactile ivory invitation paper"
+            width="900"
+            height="1599"
+            decoding="async"
+          >
+          <div class="hero-ivory-fallback" aria-hidden="true"></div>
+          <div class="hero-paper-inset">
+            <p id="hero-eyebrow" class="eyebrow-dark">Poruwa Invitation · Sample</p>
+            <div class="css-ornament-dark" aria-hidden="true"></div>
+            <p id="hero-cordially" class="hero-cordially">Together in joyous harmony</p>
+            <h1 id="hero-names" class="hero-names">
+              <span id="hero-partner-one" class="hero-name-line">Nethuli Senarath</span>
+              <span class="hero-amp" aria-hidden="true">&amp;</span>
+              <span id="hero-partner-two" class="hero-name-line">Avishka Maduranga</span>
+            </h1>
+            <div class="hero-meta-block">
+              <p id="hero-date" class="hero-date">Monday, June 14, 2027</p>
+              <p id="hero-venue" class="hero-venue">Galle Face Hotel · Colombo</p>
+            </div>
+            <p id="hero-scroll-cue" class="hero-scroll-cue">Continue below</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02: Poruwa Blessing -->
+      <section
+        id="chapter-blessing"
+        class="chapter chapter-ivory"
+        data-chapter="2"
+        data-chapter-id="blessing"
+        aria-labelledby="blessing-heading"
+      >
+        <article class="stationery-sheet reveal-item">
+          <p id="blessing-kicker" class="kicker">02 · The Invitation</p>
+          <div class="css-lotus-mark" aria-hidden="true"></div>
+          <h2 id="blessing-heading" class="section-heading">A Morning by the Sea</h2>
+          <p id="blessing-body" class="lead-copy"></p>
+          <div class="hairline-rule" aria-hidden="true"></div>
+          <p id="blessing-note" class="footnote-copy"></p>
+        </article>
+      </section>
+
+      <!-- 03: Signature Engraved Arrival Card -->
+      <section
+        id="chapter-arrival-card"
+        class="chapter chapter-charcoal"
+        data-chapter="3"
+        data-chapter-id="arrivalCard"
+        aria-labelledby="arrival-heading"
+      >
+        <article class="dark-sheet reveal-item">
+          <p id="arrival-kicker" class="kicker kicker-silver">03 · Engraved Arrival Card</p>
+          <h2 id="arrival-heading" class="section-heading heading-ivory">The Auspicious Hour</h2>
+          <p id="arrival-lead" class="muted-copy"></p>
+
+          <div class="engraved-folio" id="engraved-folio" data-expanded="false">
+            <button
+              type="button"
+              id="btn-toggle-arrival-card"
+              class="folio-trigger"
+              aria-expanded="false"
+              aria-controls="arrival-card-details"
+            >
+              <span class="folio-monogram" id="folio-monogram">N &amp; A</span>
+              <span class="folio-divider" aria-hidden="true"></span>
+              <span class="folio-action-text" id="arrival-toggle-label">Open Arrival Card</span>
+            </button>
+
+            <div id="arrival-card-details" class="folio-panel" hidden>
+              <dl class="arrival-timings-list">
+                <div class="arrival-timing-row">
+                  <dt id="arrival-arrive-label">Arrive</dt>
+                  <dd id="arrival-arrive-time">9:00 AM</dd>
+                </div>
+                <div class="arrival-timing-row">
+                  <dt id="arrival-seated-label">Seated by</dt>
+                  <dd id="arrival-seated-time">9:25 AM</dd>
+                </div>
+                <div class="arrival-timing-row is-nekath">
+                  <dt id="arrival-nekath-label">Poruwa Nekath</dt>
+                  <dd id="arrival-nekath-time">9:41 AM</dd>
+                </div>
+              </dl>
+              <button type="button" id="btn-arrival-ics" class="btn-ivory-solid">
+                Add to Calendar (.ics)
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 04: Programme (Times immediately readable) -->
+      <section
+        id="chapter-programme"
+        class="chapter chapter-ivory"
+        data-chapter="4"
+        data-chapter-id="programme"
+        aria-labelledby="programme-heading"
+      >
+        <article class="stationery-sheet reveal-item">
+          <p id="programme-kicker" class="kicker">04 · Programme</p>
+          <h2 id="programme-heading" class="section-heading">Order of the Day</h2>
+          <p id="programme-lead" class="muted-dark-copy"></p>
+          <ol id="programme-list" class="programme-list"></ol>
+        </article>
+      </section>
+
+      <!-- 05: Countdown to Nekath -->
+      <section
+        id="chapter-countdown"
+        class="chapter chapter-indigo"
+        data-chapter="5"
+        data-chapter-id="countdown"
+        aria-labelledby="countdown-heading"
+      >
+        <article class="dark-sheet reveal-item">
+          <p id="countdown-kicker" class="kicker kicker-silver">05 · Counting the Days</p>
+          <h2 id="countdown-heading" class="section-heading heading-ivory">Until the Nekath</h2>
+          <p id="countdown-nekath-note" class="mono-note"></p>
+
+          <div id="countdown-grid" class="countdown-grid" role="timer" aria-live="off">
+            <div class="countdown-cell">
+              <span id="cd-days" class="cd-value">000</span>
+              <span id="cd-days-label" class="cd-label">Days</span>
+            </div>
+            <div class="countdown-cell">
+              <span id="cd-hours" class="cd-value">00</span>
+              <span id="cd-hours-label" class="cd-label">Hours</span>
+            </div>
+            <div class="countdown-cell">
+              <span id="cd-minutes" class="cd-value">00</span>
+              <span id="cd-minutes-label" class="cd-label">Minutes</span>
+            </div>
+            <div class="countdown-cell">
+              <span id="cd-seconds" class="cd-value">00</span>
+              <span id="cd-seconds-label" class="cd-label">Seconds</span>
+            </div>
+          </div>
+          <p id="countdown-arrived" class="arrived-banner" hidden></p>
+
+          <div class="center-action">
+            <button type="button" id="btn-countdown-ics" class="btn-silver-outline">
+              Save Calendar Reminder (.ics)
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- 06: Editorial Courtyard Illustration -->
+      <section
+        id="chapter-courtyard"
+        class="chapter chapter-ivory"
+        data-chapter="6"
+        data-chapter-id="courtyard"
+        aria-labelledby="courtyard-heading"
+      >
+        <article class="stationery-sheet reveal-item">
+          <p id="courtyard-kicker" class="kicker">06 · The Setting</p>
+          <h2 id="courtyard-heading" class="section-heading">Wood-Print Verandah</h2>
+          <figure class="editorial-figure">
+            <div class="editorial-mat">
+              <img
+                id="courtyard-img"
+                src="assets/courtyard.webp"
+                alt="Wood-print illustration of Galle Face Hotel seafront verandah and colonnade"
+                width="920"
+                height="518"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <figcaption id="courtyard-caption" class="editorial-caption"></figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <!-- 07: Venue, Maps, Official Hotel & Access Note -->
+      <section
+        id="chapter-venue"
+        class="chapter chapter-charcoal"
+        data-chapter="7"
+        data-chapter-id="venue"
+        aria-labelledby="venue-heading"
+      >
+        <article class="dark-sheet reveal-item">
+          <p id="venue-kicker" class="kicker kicker-silver">07 · Venue &amp; Access</p>
+          <h2 id="venue-heading" class="section-heading heading-ivory">Location &amp; Arrival Notes</h2>
+
+          <div class="venue-card">
+            <p id="venue-sample-note" class="sample-tag"></p>
+            <h3 id="venue-name" class="venue-name">Galle Face Hotel</h3>
+            <p id="venue-setting" class="venue-setting"></p>
+            <p id="venue-address" class="venue-address">2 Galle Road, Colombo 3, Sri Lanka</p>
+
+            <div class="venue-links">
+              <a
+                id="link-venue-maps"
+                class="btn-ivory-solid"
+                href="https://www.google.com/maps/search/?api=1&query=Galle+Face+Hotel,+2+Galle+Road,+Colombo+3,+Sri+Lanka"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open in Google Maps</a>
+              <a
+                id="link-hotel-official"
+                class="btn-silver-outline"
+                href="https://www.gallefacehotel.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Official Hotel Website</a>
+            </div>
+            <p id="venue-hotel-note" class="venue-subnote"></p>
+          </div>
+
+          <div class="access-box">
+            <h3 id="venue-access-heading" class="access-heading">Accessibility</h3>
+            <p id="venue-access-copy" class="muted-copy"></p>
+          </div>
+        </article>
+      </section>
+
+      <!-- 08: Dress & Courtesy -->
+      <section
+        id="chapter-attire"
+        class="chapter chapter-ivory"
+        data-chapter="8"
+        data-chapter-id="attire"
+        aria-labelledby="attire-heading"
+      >
+        <article class="stationery-sheet reveal-item">
+          <p id="attire-kicker" class="kicker">08 · Dress &amp; Courtesy</p>
+          <h2 id="attire-heading" class="section-heading">Attire for the Courtyard</h2>
+          <div class="info-pair">
+            <div class="info-block">
+              <h3 id="attire-dress-title" class="sub-heading">Traditional or Coastal Formal</h3>
+              <p id="attire-dress-body" class="body-copy"></p>
+            </div>
+            <div class="hairline-rule" aria-hidden="true"></div>
+            <div class="info-block">
+              <h3 id="attire-courtesy-title" class="sub-heading">Ceremony Seating</h3>
+              <p id="attire-courtesy-body" class="body-copy"></p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 09: Optional Silver Wax Scratch Keepsake -->
+      <section
+        id="chapter-keepsake"
+        class="chapter chapter-indigo"
+        data-chapter="9"
+        data-chapter-id="keepsake"
+        aria-labelledby="keepsake-heading"
+      >
+        <article class="dark-sheet reveal-item">
+          <p id="keepsake-kicker" class="kicker kicker-silver">09 · Moonstone Keepsake</p>
+          <h2 id="keepsake-heading" class="section-heading heading-ivory">Optional Silver Seal</h2>
+          <p id="keepsake-lead" class="muted-copy"></p>
+
+          <div class="keepsake-stage" id="keepsake-stage" data-revealed="false">
+            <div class="keepsake-underneath" id="keepsake-underneath">
+              <span class="keepsake-monogram" id="keepsake-monogram">N &amp; A</span>
+              <p id="keepsake-blessing" class="keepsake-blessing"></p>
+            </div>
+            <canvas
+              id="keepsake-canvas"
+              class="keepsake-canvas"
+              width="300"
+              height="160"
+              aria-label="Scratchable silver foil seal"
+            ></canvas>
+          </div>
+
+          <div class="keepsake-actions">
+            <button type="button" id="btn-keepsake-reveal" class="btn-ivory-solid">
+              Reveal Keepsake
+            </button>
+            <button type="button" id="btn-keepsake-reset" class="btn-silver-outline" hidden>
+              Reset Foil
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- 10: Gifts & Presence -->
+      <section
+        id="chapter-gifts"
+        class="chapter chapter-ivory"
+        data-chapter="10"
+        data-chapter-id="gifts"
+        aria-labelledby="gifts-heading"
+      >
+        <article class="stationery-sheet reveal-item">
+          <p id="gifts-kicker" class="kicker">10 · Blessings</p>
+          <div class="css-ring-mark" aria-hidden="true"></div>
+          <h2 id="gifts-heading" class="section-heading">Your Presence Only</h2>
+          <p id="gifts-body" class="lead-copy"></p>
+        </article>
+      </section>
+
+      <!-- 11: Demo RSVP -->
+      <section
+        id="chapter-rsvp"
+        class="chapter chapter-charcoal"
+        data-chapter="11"
+        data-chapter-id="rsvp"
+        aria-labelledby="rsvp-heading"
+      >
+        <article class="dark-sheet reveal-item">
+          <p id="rsvp-kicker" class="kicker kicker-silver">11 · Response</p>
+          <h2 id="rsvp-heading" class="section-heading heading-ivory">Kindly Reply by 24 May 2027</h2>
+          <p id="rsvp-lead" class="muted-copy"></p>
+
+          <form id="rsvp-form" class="rsvp-form" novalidate>
+            <fieldset class="rsvp-fieldset">
+              <legend id="rsvp-attending-label" class="field-label">Attendance</legend>
+              <div class="radio-row">
+                <label class="radio-pill">
+                  <input type="radio" name="attending" value="yes" checked>
+                  <span id="rsvp-attending-yes">Joyfully accept</span>
+                </label>
+                <label class="radio-pill">
+                  <input type="radio" name="attending" value="no">
+                  <span id="rsvp-attending-no">Regretfully decline</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="field-group">
+              <label for="rsvp-name" id="rsvp-name-label" class="field-label">Guest Name</label>
+              <input
+                type="text"
+                id="rsvp-name"
+                name="guestName"
+                class="field-input"
+                maxlength="120"
+                autocomplete="name"
+                required
+              >
+            </div>
+
+            <div class="field-row-split">
+              <div class="field-group">
+                <label for="rsvp-party" id="rsvp-party-label" class="field-label">Guests in Party</label>
+                <select id="rsvp-party" name="partySize" class="field-input">
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="rsvp-dietary" id="rsvp-dietary-label" class="field-label">Dietary Preferences</label>
+                <select id="rsvp-dietary" name="dietary" class="field-input">
+                  <option value="none">No restrictions</option>
+                  <option value="vegetarian">Vegetarian</option>
+                  <option value="vegan">Vegan</option>
+                  <option value="halal">Halal</option>
+                  <option value="allergies">Allergies / Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="rsvp-notes" id="rsvp-notes-label" class="field-label">Dietary Notes</label>
+              <input
+                type="text"
+                id="rsvp-notes"
+                name="notes"
+                class="field-input"
+                maxlength="200"
+              >
+            </div>
+
+            <label class="checkbox-row" for="rsvp-ramp">
+              <input type="checkbox" id="rsvp-ramp" name="rampAccess">
+              <span id="rsvp-ramp-label">Request step-free access ramp via hosts</span>
+            </label>
+
+            <p id="rsvp-status-msg" class="rsvp-status-msg" role="status" aria-live="polite"></p>
+
+            <button type="submit" id="btn-rsvp-submit" class="btn-ivory-solid btn-full">
+              Confirm Demo RSVP
+            </button>
+          </form>
+
+          <div id="rsvp-confirmed-card" class="rsvp-confirmed-card" hidden>
+            <h3 id="rsvp-confirmed-title" class="confirmed-title"></h3>
+            <p id="rsvp-confirmed-body" class="muted-copy"></p>
+            <dl id="rsvp-confirmed-summary" class="confirmed-summary"></dl>
+            <button type="button" id="btn-rsvp-reset" class="btn-silver-outline">
+              Edit / Clear Demo RSVP
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- 12: Closing & Farewell -->
+      <section
+        id="chapter-farewell"
+        class="chapter chapter-ivory"
+        data-chapter="12"
+        data-chapter-id="farewell"
+        aria-labelledby="farewell-heading"
+      >
+        <article class="stationery-sheet reveal-item">
+          <p id="farewell-kicker" class="kicker">12 · Until June</p>
+          <div class="css-ornament-dark" aria-hidden="true"></div>
+          <h2 id="farewell-heading" class="section-heading">With Warmest Regards</h2>
+          <p id="farewell-body" class="lead-copy"></p>
+          <p id="farewell-signature" class="farewell-signature">Nethuli &amp; Avishka</p>
+          <div class="hairline-rule" aria-hidden="true"></div>
+          <div class="farewell-actions">
+            <button type="button" id="btn-replay-door" class="btn-charcoal-outline">
+              Replay Entrance
+            </button>
+            <button type="button" id="btn-back-to-top" class="btn-charcoal-outline">
+              Top
+            </button>
+          </div>
+          <p id="farewell-demo-footer" class="footnote-copy"></p>
+        </article>
+      </section>
+    </main>
+
+    <!-- Protected Sticky Bottom Navigation Bar -->
+    <nav id="bottom-bar" class="bottom-bar" aria-label="Chapter navigation">
+      <button type="button" id="btn-prev" class="nav-btn">Back</button>
+      <span id="bottom-chapter-title" class="bottom-chapter-title">Poruwa Invitation</span>
+      <button type="button" id="btn-next" class="nav-btn nav-btn-primary">Next</button>
+    </nav>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

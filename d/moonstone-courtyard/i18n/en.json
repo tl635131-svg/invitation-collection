@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "title": "Moonstone Courtyard — Nethuli & Avishka",
+    "langName": "English",
+    "langCodeShort": "EN"
+  },
+  "controls": {
+    "skipOpening": "Skip Door",
+    "openDoorLabel": "Tap moonstone clasp to open invitation",
+    "openDoorHint": "Tap moonstone to enter",
+    "back": "Back",
+    "next": "Next",
+    "chapterOf": "{current} / {total}",
+    "audioMuted": "Sound off",
+    "audioPlaying": "Sound on",
+    "audioUnavailable": "No audio track staged",
+    "languageLabel": "Language",
+    "replayDoor": "Replay Entrance",
+    "backToTop": "Top"
+  },
+  "chapters": {
+    "hero": {
+      "eyebrow": "Poruwa Invitation · Sample",
+      "cordially": "Together in joyous harmony",
+      "scrollCue": "Continue below"
+    },
+    "blessing": {
+      "kicker": "02 · The Invitation",
+      "heading": "A Morning by the Sea",
+      "body": "With gratitude for family, heritage, and quiet beginnings, you are warmly invited to witness the Poruwa ceremony and celebration of marriage of Nethuli Senarath and Avishka Maduranga.",
+      "note": "Monday, 14 June 2027 · Colombo"
+    },
+    "arrivalCard": {
+      "kicker": "03 · Engraved Arrival Card",
+      "heading": "The Auspicious Hour",
+      "lead": "Open the arrival folio for your morning timings and calendar card.",
+      "openAction": "Open Arrival Card",
+      "closeAction": "Close Card",
+      "arriveLabel": "Arrive",
+      "seatedLabel": "Seated by",
+      "nekathLabel": "Poruwa Nekath",
+      "arriveTime": "9:00 AM",
+      "seatedTime": "9:25 AM",
+      "nekathTime": "9:41 AM",
+      "addToCalendar": "Add to Calendar (.ics)"
+    },
+    "programme": {
+      "kicker": "04 · Programme",
+      "heading": "Order of the Day",
+      "lead": "Monday, June 14, 2027 · All times in Sri Lanka Standard Time."
+    },
+    "countdown": {
+      "kicker": "05 · Counting the Days",
+      "heading": "Until the Nekath",
+      "nekathNote": "2027-06-14 · 9:41 AM IST (UTC+05:30)",
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "seconds": "Seconds",
+      "arrived": "The auspicious hour has arrived.",
+      "calendarBtn": "Save Calendar Reminder (.ics)"
+    },
+    "courtyard": {
+      "kicker": "06 · The Setting",
+      "heading": "Wood-Print Verandah",
+      "caption": "Illustration of the heritage colonnade and Indian Ocean verandah at Galle Face Hotel (sample venue)."
+    },
+    "venue": {
+      "kicker": "07 · Venue & Access",
+      "heading": "Location & Arrival Notes",
+      "sampleNote": "Sample invitation venue",
+      "mapsCta": "Open in Google Maps",
+      "hotelCta": "Official Hotel Website",
+      "accessHeading": "Accessibility",
+      "hotelNote": "Links open the verified map location and official hotel homepage (no rates or bookings)."
+    },
+    "attire": {
+      "kicker": "08 · Dress & Courtesy",
+      "heading": "Attire for the Courtyard",
+      "dressTitle": "Traditional or Coastal Formal",
+      "dressBody": "Osariya, saree, national dress, or light tailored lounge attire suited to a breezy morning verandah.",
+      "courtesyTitle": "Ceremony Seating",
+      "courtesyBody": "Please arrive at 9:00 AM and be seated by 9:25 AM so the Poruwa Nekath may commence undisturbed at 9:41 AM."
+    },
+    "keepsake": {
+      "kicker": "09 · Moonstone Keepsake",
+      "heading": "Optional Silver Seal",
+      "lead": "Gently brush the silver foil seal below to reveal a morning blessing—or press Reveal to skip straight to the note.",
+      "revealBtn": "Reveal Keepsake",
+      "resetBtn": "Reset Foil",
+      "blessingText": "May peace, light, and enduring warmth grace your morning by the shore."
+    },
+    "gifts": {
+      "kicker": "10 · Blessings",
+      "heading": "Your Presence Only",
+      "body": "Sharing this morning beside the sea is the only gift we ask for. No boxed gifts or monetary contributions, please."
+    },
+    "rsvp": {
+      "kicker": "11 · Response",
+      "heading": "Kindly Reply by 24 May 2027",
+      "lead": "Demo preview form — your draft saves locally on this device and sends no network requests.",
+      "attendingLabel": "Attendance",
+      "attendingYes": "Joyfully accept",
+      "attendingNo": "Regretfully decline",
+      "nameLabel": "Guest Name",
+      "namePlaceholder": "Your full name",
+      "partyLabel": "Guests in Party",
+      "dietaryLabel": "Dietary Preferences",
+      "dietaryOptions": {
+        "none": "No restrictions",
+        "vegetarian": "Vegetarian",
+        "vegan": "Vegan",
+        "halal": "Halal",
+        "allergies": "Allergies / Other (note below)"
+      },
+      "notesLabel": "Dietary Notes",
+      "notesPlaceholder": "Optional allergies or seating note",
+      "rampLabel": "Request step-free access ramp via hosts",
+      "submitBtn": "Confirm Demo RSVP",
+      "resetBtn": "Edit / Clear Demo RSVP",
+      "draftSaved": "Draft saved locally for this invitation.",
+      "validationName": "Please enter your name before confirming.",
+      "demoSuccessTitle": "Demo RSVP Recorded Locally",
+      "demoSuccessBody": "Thank you, {name}. Saved locally on this browser only (no external server contacted).",
+      "demoDeclineBody": "Thank you, {name}. Your regretful decline has been recorded locally for this demo."
+    },
+    "farewell": {
+      "kicker": "12 · Until June",
+      "heading": "With Warmest Regards",
+      "body": "We look forward to welcoming you at 9:00 AM and sharing the day until our 2:30 PM farewell.",
+      "signature": "Nethuli & Avishka",
+      "demoFooter": "Moonstone Courtyard · Local Sample Stationery"
+    }
+  }
+}
