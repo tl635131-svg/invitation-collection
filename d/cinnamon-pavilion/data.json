@@ -1,0 +1,53 @@
+{
+  "design": "Cinnamon Pavilion",
+  "slug": "cinnamon-pavilion",
+  "couple": {
+    "partnerOne": "Tharushi Perera",
+    "partnerTwo": "Kavindu Jayasuriya",
+    "short": "Tharushi & Kavindu",
+    "monogram": "T & K",
+    "families": "Together with their families"
+  },
+  "event": {
+    "dateIso": "2027-12-18T09:18:00+05:30",
+    "endIso": "2027-12-18T23:30:00+05:30",
+    "timezone": "Asia/Colombo",
+    "nekathTime": "9:18 AM",
+    "rsvpDeadline": "2027-11-25",
+    "venueName": "The Cinnamon Pavilion",
+    "venueArea": "Bentota Coast, Sri Lanka",
+    "venueAddress": "No. 42 Galle Road, Bentota 80500, Sri Lanka",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bentota+Beach+Sri+Lanka",
+    "conciergePhone": "+94 77 000 1812"
+  },
+  "media": {
+    "coverClosed": "assets/cover-closed.webp",
+    "coverOpen": "assets/cover-open.webp",
+    "openingVideo": "assets/opening.mp4",
+    "poruwaImage": "assets/poruwa.webp",
+    "dinnerImage": "assets/dinner.webp",
+    "audio": "assets/pavilion-score.mp3"
+  },
+  "schedule": {
+    "morning": [
+      { "time": "08:45 AM", "key": "arrival" },
+      { "time": "09:18 AM", "key": "poruwa", "highlight": true },
+      { "time": "10:30 AM", "key": "kiribath" },
+      { "time": "11:15 AM", "key": "portraits" }
+    ],
+    "evening": [
+      { "time": "05:45 PM", "key": "cocktails" },
+      { "time": "07:00 PM", "key": "lamp" },
+      { "time": "07:45 PM", "key": "dinner" },
+      { "time": "09:30 PM", "key": "baila" }
+    ]
+  },
+  "stays": [
+    { "name": "Lunuganga Estate Suites", "distance": "12 min inland", "noteKey": "stay1" },
+    { "name": "Bentota Beach Pavilion", "distance": "4 min walk", "noteKey": "stay2" },
+    { "name": "Taj Bentota Resort", "distance": "8 min coastal drive", "noteKey": "stay3" }
+  ],
+  "rsvp": {
+    "endpoint": ""
+  }
+}

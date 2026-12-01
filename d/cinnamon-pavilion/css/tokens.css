@@ -1,0 +1,65 @@
+/* Cinnamon Pavilion — Design Tokens & Local Fonts */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('../assets/cormorant.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Serif Sinhala';
+  src: url('../assets/noto-serif-sinhala.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Noto Serif Tamil';
+  src: url('../assets/noto-serif-tamil.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Tropical Modernism Palette */
+  --bg-plaster: #f6f1e7;
+  --bg-linen: #fbf8f2;
+  --bg-stone: #ebe2d2;
+  --bg-teak: #1b1714;
+  --bg-teak-soft: #26201c;
+  --bg-verdigris: #223830;
+
+  --ink-primary: #211c18;
+  --ink-secondary: #5c5349;
+  --ink-ivory: #f6f0e4;
+  --ink-ivory-muted: #c9beae;
+
+  --accent-cinnamon: #9c523b;
+  --accent-brass: #b88b4a;
+  --accent-brass-light: #dfbe84;
+  --accent-brass-line: rgba(184, 139, 74, 0.34);
+  --hairline-dark: rgba(33, 28, 24, 0.14);
+  --hairline-light: rgba(246, 240, 228, 0.16);
+
+  --font-display: 'Cormorant Garamond', 'Noto Serif Sinhala', 'Noto Serif Tamil', Georgia, serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', 'Noto Serif Sinhala', 'Noto Serif Tamil', sans-serif;
+
+  --ease-reveal: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --ease-mech: cubic-bezier(0.65, 0, 0.35, 1);
+  --deck-width: 480px;
+  --radius-card: 18px;
+  --radius-pill: 999px;
+}
+
+html[lang='si'] {
+  --font-display: 'Noto Serif Sinhala', 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Noto Serif Sinhala', system-ui, sans-serif;
+}
+
+html[lang='ta'] {
+  --font-display: 'Noto Serif Tamil', 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Noto Serif Tamil', system-ui, sans-serif;
+}

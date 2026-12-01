@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1b1714">
+  <title>Cinnamon Pavilion — Tharushi &amp; Kavindu · Bentota</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="deck-shell" id="app-shell">
+    <!-- Ambient Jasmine Petals (paused when hidden) -->
+    <div class="petal-layer" id="petal-layer" aria-hidden="true"></div>
+
+    <!-- Act 1: Architectural Opening Gate -->
+    <section id="opening-gate" class="opening-gate" aria-label="Invitation Entrance">
+      <div class="gate-stage" id="gate-stage">
+        <img
+          id="cover-closed-img"
+          class="gate-cover-img"
+          src="assets/cover-closed.webp"
+          alt="Slatted Sri Lankan teak double doors with a hammered brass lotus clasp"
+          decoding="async"
+        >
+
+        <div class="css-doors" id="css-doors" aria-hidden="true">
+          <div class="css-door-leaf css-door-left"></div>
+          <div class="css-door-leaf css-door-right"></div>
+        </div>
+
+        <video
+          id="opening-video"
+          class="opening-video"
+          playsinline
+          muted
+          preload="metadata"
+          poster="assets/cover-closed.webp"
+          aria-hidden="true"
+        >
+          <source src="assets/opening.mp4" type="video/mp4">
+        </video>
+
+        <div class="gate-vignette" aria-hidden="true"></div>
+
+        <div class="gate-top">
+          <span class="gate-brand" data-i18n="brand">Cinnamon Pavilion</span>
+          <div class="lang-switcher" role="group" aria-label="Language">
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="si" aria-pressed="false">සිං</button>
+            <button type="button" class="lang-btn" data-lang="ta" aria-pressed="false">த</button>
+          </div>
+        </div>
+
+        <div class="gate-center">
+          <p class="gate-subtitle" data-i18n="gate.subtitle">Bentota Coast · Sri Lanka</p>
+          <button type="button" id="btn-open-gate" class="lotus-trigger" aria-label="Open wedding invitation">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M32 10 C38 22 38 34 32 46 C26 34 26 22 32 10 Z"/>
+              <path d="M32 46 C21 38 14 29 14 18 C22 22 28 31 32 46 Z"/>
+              <path d="M32 46 C43 38 50 29 50 18 C42 22 36 31 32 46 Z"/>
+              <path d="M18 48 Q32 54 46 48"/>
+              <circle cx="32" cy="30" r="2.5" fill="currentColor"/>
+            </svg>
+          </button>
+          <p class="gate-hint" data-i18n="gate.tapHint">Tap brass lotus to open</p>
+        </div>
+
+        <div class="gate-bottom">
+          <button type="button" id="btn-skip-gate" class="btn-ghost" data-i18n="gate.skip">Skip film</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Persistent Floating Controls -->
+    <div class="floating-lang">
+      <div class="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="si" aria-pressed="false">සිං</button>
+        <button type="button" class="lang-btn" data-lang="ta" aria-pressed="false">த</button>
+      </div>
+    </div>
+
+    <button type="button" id="btn-audio" class="floating-audio" aria-pressed="false" aria-label="Toggle music">
+      <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+
+    <!-- Main Invitation Deck -->
+    <main id="main-deck">
+      <!-- 01: Hero -->
+      <section class="chapter chapter-hero" id="chapter-hero" aria-labelledby="hero-names">
+        <img class="hero-backdrop" src="assets/cover-open.webp" alt="Sunlit Sri Lankan modernist coastal pavilion overlooking the Indian Ocean" decoding="async">
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <article class="hero-card reveal">
+          <p class="hero-eyebrow" data-i18n="hero.eyebrow">Modern Sri Lankan Wedding</p>
+          <p class="hero-families" data-i18n="hero.families">Together with their families</p>
+          <h1 class="hero-names" id="hero-names">
+            <span class="hero-name-line" data-i18n="hero.partnerOne">Tharushi Perera</span>
+            <span class="hero-amp" aria-hidden="true">&amp;</span>
+            <span class="hero-name-line" data-i18n="hero.partnerTwo">Kavindu Jayasuriya</span>
+          </h1>
+          <div class="brass-divider" aria-hidden="true"></div>
+          <p class="hero-meta" data-i18n="hero.dateLine">Saturday, 18 December 2027</p>
+          <p class="hero-venue" data-i18n="hero.venueLine">The Cinnamon Pavilion · Bentota Coast</p>
+          <span class="nekath-pill" data-i18n="hero.nekathBadge">Poruwa Nekath · 9:18 AM</span>
+
+          <div class="countdown-grid" id="countdown" aria-live="polite">
+            <div class="cd-cell"><span class="cd-num" id="cd-days">--</span><span class="cd-label" data-i18n="hero.countdown.days">Days</span></div>
+            <div class="cd-cell"><span class="cd-num" id="cd-hours">--</span><span class="cd-label" data-i18n="hero.countdown.hours">Hours</span></div>
+            <div class="cd-cell"><span class="cd-num" id="cd-mins">--</span><span class="cd-label" data-i18n="hero.countdown.mins">Mins</span></div>
+            <div class="cd-cell"><span class="cd-num" id="cd-secs">--</span><span class="cd-label" data-i18n="hero.countdown.secs">Secs</span></div>
+          </div>
+
+          <div class="hero-actions">
+            <button type="button" id="btn-ics" class="btn-primary" data-i18n="hero.calendarBtn">Add to calendar (.ics)</button>
+            <p class="status-note" id="ics-status" role="status" aria-live="polite"></p>
+          </div>
+        </article>
+      </section>
+
+      <!-- 02: Blessing & Interactive Brass Oil Lamp (Pahana) -->
+      <section class="chapter chapter--plaster" id="chapter-blessing">
+        <article class="stationery-card reveal">
+          <p class="kicker" data-i18n="blessing.kicker">02 · The Invitation</p>
+          <h2 class="section-heading" data-i18n="blessing.heading">Where Teak Meets the Sea</h2>
+          <p class="lead-copy" data-i18n="blessing.body"></p>
+          <div class="brass-divider" aria-hidden="true"></div>
+          <p class="lead-copy" data-i18n="blessing.note"></p>
+
+          <div class="pahana-box">
+            <h3 class="pahana-title" data-i18n="blessing.lampTitle">Light the Pahana</h3>
+            <p class="pahana-hint" id="pahana-status" data-i18n="blessing.lampHint">Tap any wick to light a flame</p>
+
+            <div class="pahana-svg-wrap">
+              <svg class="pahana-svg" viewBox="0 0 260 210" role="img" aria-label="Traditional Sri Lankan brass oil lamp with five interactive wicks">
+                <defs>
+                  <linearGradient id="brassGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#e8ca8e"/>
+                    <stop offset="55%" stop-color="#b88b4a"/>
+                    <stop offset="100%" stop-color="#6d4e23"/>
+                  </linearGradient>
+                  <radialGradient id="flameGlow" cx="50%" cy="60%" r="55%">
+                    <stop offset="0%" stop-color="#fff7c2"/>
+                    <stop offset="55%" stop-color="#ffaa2b"/>
+                    <stop offset="100%" stop-color="rgba(255,140,0,0)"/>
+                  </radialGradient>
+                </defs>
+                <!-- Lamp pedestal & rooster finial -->
+                <ellipse cx="130" cy="194" rx="46" ry="8" fill="url(#brassGrad)"/>
+                <rect x="124" y="112" width="12" height="80" rx="5" fill="url(#brassGrad)"/>
+                <ellipse cx="130" cy="146" rx="15" ry="5" fill="#dfbe84"/>
+                <path d="M52 106 Q130 132 208 106 Q188 94 130 96 Q72 94 52 106 Z" fill="url(#brassGrad)"/>
+                <path d="M130 96 L130 56 C130 48 139 46 141 53 C143 58 136 62 130 62" stroke="url(#brassGrad)" stroke-width="5" stroke-linecap="round" fill="none"/>
+                <!-- 5 Interactive Wicks -->
+                <g class="wick-group" data-wick="0" tabindex="0" role="button" aria-label="Light wick 1">
+                  <circle class="wick-btn" cx="62" cy="96" r="16" fill="transparent"/>
+                  <g class="wick-flame">
+                    <ellipse cx="62" cy="78" rx="14" ry="22" fill="url(#flameGlow)" opacity="0.55"/>
+                    <path d="M62 66 C68 78 68 88 62 94 C56 88 56 78 62 66 Z" fill="#ffd369"/>
+                  </g>
+                </g>
+                <g class="wick-group" data-wick="1" tabindex="0" role="button" aria-label="Light wick 2">
+                  <circle class="wick-btn" cx="95" cy="102" r="16" fill="transparent"/>
+                  <g class="wick-flame">
+                    <ellipse cx="95" cy="84" rx="14" ry="22" fill="url(#flameGlow)" opacity="0.55"/>
+                    <path d="M95 72 C101 84 101 94 95 100 C89 94 89 84 95 72 Z" fill="#ffd369"/>
+                  </g>
+                </g>
+                <g class="wick-group" data-wick="2" tabindex="0" role="button" aria-label="Light wick 3">
+                  <circle class="wick-btn" cx="130" cy="106" r="16" fill="transparent"/>
+                  <g class="wick-flame">
+                    <ellipse cx="130" cy="88" rx="14" ry="22" fill="url(#flameGlow)" opacity="0.55"/>
+                    <path d="M130 76 C136 88 136 98 130 104 C124 98 124 88 130 76 Z" fill="#ffd369"/>
+                  </g>
+                </g>
+                <g class="wick-group" data-wick="3" tabindex="0" role="button" aria-label="Light wick 4">
+                  <circle class="wick-btn" cx="165" cy="102" r="16" fill="transparent"/>
+                  <g class="wick-flame">
+                    <ellipse cx="165" cy="84" rx="14" ry="22" fill="url(#flameGlow)" opacity="0.55"/>
+                    <path d="M165 72 C171 84 171 94 165 100 C159 94 159 84 165 72 Z" fill="#ffd369"/>
+                  </g>
+                </g>
+                <g class="wick-group" data-wick="4" tabindex="0" role="button" aria-label="Light wick 5">
+                  <circle class="wick-btn" cx="198" cy="96" r="16" fill="transparent"/>
+                  <g class="wick-flame">
+                    <ellipse cx="198" cy="78" rx="14" ry="22" fill="url(#flameGlow)" opacity="0.55"/>
+                    <path d="M198 66 C204 78 204 88 198 94 C192 88 192 78 198 66 Z" fill="#ffd369"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <button type="button" id="btn-light-all" class="pahana-btn" data-i18n="blessing.lampBtnAll">Light all five wicks</button>
+          </div>
+        </article>
+      </section>
+
+      <!-- 03: Order of the Day -->
+      <section class="chapter chapter--dark" id="chapter-programme">
+        <div class="reveal">
+          <p class="kicker" data-i18n="programme.kicker">03 · Order of the Day</p>
+          <h2 class="section-heading" data-i18n="programme.heading">Morning Poruwa &amp; Coastal Night</h2>
+          <p class="lead-copy" style="color: var(--ink-ivory-muted)" data-i18n="programme.lead"></p>
+
+          <div class="tab-bar" role="tablist" aria-label="Wedding Programme">
+            <button type="button" class="tab-btn" role="tab" id="tab-morning" aria-selected="true" aria-controls="panel-morning" data-tab="morning" data-i18n="programme.tabMorning">Morning Poruwa</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-evening" aria-selected="false" aria-controls="panel-evening" data-tab="evening" data-i18n="programme.tabEvening">Sunset Reception</button>
+          </div>
+
+          <div id="panel-morning" role="tabpanel" aria-labelledby="tab-morning">
+            <figure class="editorial-figure">
+              <img src="assets/poruwa.webp" alt="Minimalist Sri Lankan teak Poruwa adorned with fresh white jasmine and brass" loading="lazy" decoding="async">
+              <figcaption data-i18n="programme.morningCaption"></figcaption>
+            </figure>
+            <div class="dress-card">
+              <strong data-i18n="programme.dressLabel">Attire</strong>
+              <span data-i18n="programme.dressMorning"></span>
+            </div>
+            <ol class="timeline-list" id="schedule-morning"></ol>
+          </div>
+
+          <div id="panel-evening" role="tabpanel" aria-labelledby="tab-evening" hidden>
+            <figure class="editorial-figure">
+              <img src="assets/dinner.webp" alt="Candlelit oceanfront dinner veranda in Bentota under tropical palms" loading="lazy" decoding="async">
+              <figcaption data-i18n="programme.eveningCaption"></figcaption>
+            </figure>
+            <div class="dress-card">
+              <strong data-i18n="programme.dressLabel">Attire</strong>
+              <span data-i18n="programme.dressEvening"></span>
+            </div>
+            <ol class="timeline-list" id="schedule-evening"></ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04: Venue & Coastal Guide -->
+      <section class="chapter chapter--plaster" id="chapter-travel">
+        <div class="reveal">
+          <p class="kicker" data-i18n="travel.kicker">04 · Venue &amp; Coastal Guide</p>
+          <h2 class="section-heading" data-i18n="travel.heading">Getting to Bentota</h2>
+
+          <div class="info-box">
+            <p style="margin:0 0 6px; font-weight:700" id="venue-name">The Cinnamon Pavilion</p>
+            <p style="margin:0 0 12px; font-size:0.88rem; color:var(--ink-secondary)" id="venue-address"></p>
+            <p style="margin:0; font-size:0.86rem; color:var(--ink-secondary)" data-i18n="travel.driveNote"></p>
+            <div class="info-actions">
+              <a id="btn-maps" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="travel.mapsBtn">Open in Google Maps</a>
+              <a id="btn-call" class="btn-outline" href="#" data-i18n="travel.callBtn">Call Concierge</a>
+            </div>
+          </div>
+
+          <h3 style="margin:22px 0 8px; font-family:var(--font-display); font-size:1.45rem" data-i18n="travel.staysTitle">Recommended Coastal Stays</h3>
+          <div class="stays-grid" id="stays-list"></div>
+        </div>
+      </section>
+
+      <!-- 05: RSVP -->
+      <section class="chapter chapter--verdigris" id="chapter-rsvp">
+        <div class="reveal">
+          <p class="kicker" data-i18n="rsvp.kicker">05 · Kindly Reply</p>
+          <h2 class="section-heading" data-i18n="rsvp.heading">Celebrate With Us</h2>
+          <p class="lead-copy" style="color:var(--ink-ivory-muted)" data-i18n="rsvp.deadline"></p>
+
+          <form id="rsvp-form" class="rsvp-form">
+            <div class="field">
+              <label for="rsvp-name" data-i18n="rsvp.nameLabel">Full Name</label>
+              <input type="text" id="rsvp-name" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label data-i18n="rsvp.attendingLabel">Will you join us?</label>
+              <div class="radio-pair">
+                <label class="radio-card"><input type="radio" name="attending" value="yes" checked> <span data-i18n="rsvp.attendingYes">Joyfully accepts</span></label>
+                <label class="radio-card"><input type="radio" name="attending" value="no"> <span data-i18n="rsvp.attendingNo">Regretfully declines</span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="rsvp-guests" data-i18n="rsvp.guestsLabel">Number of Guests</label>
+              <select id="rsvp-guests" name="guests">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="rsvp-diet" data-i18n="rsvp.dietLabel">Dietary Preference</label>
+              <select id="rsvp-diet" name="diet">
+                <option value="standard" data-i18n="rsvp.dietStandard">No restrictions</option>
+                <option value="veg" data-i18n="rsvp.dietVeg">Vegetarian</option>
+                <option value="halal" data-i18n="rsvp.dietHalal">Halal</option>
+                <option value="vegan" data-i18n="rsvp.dietVegan">Vegan / Gluten-free</option>
+              </select>
+            </div>
+            <label class="check-row">
+              <input type="checkbox" id="rsvp-shuttle" name="shuttle">
+              <span data-i18n="rsvp.shuttleLabel">Reserve Colombo 07 morning shuttle seat</span>
+            </label>
+            <div class="field">
+              <label for="rsvp-song" data-i18n="rsvp.songLabel">Baila or Evening Song Request (Optional)</label>
+              <input type="text" id="rsvp-song" name="song">
+            </div>
+            <button type="submit" class="rsvp-submit" data-i18n="rsvp.submitBtn">Confirm RSVP</button>
+          </form>
+
+          <div id="rsvp-confirmed" class="rsvp-confirmed" hidden>
+            <h3 style="margin:0 0 8px; font-family:var(--font-display); font-size:1.6rem" data-i18n="rsvp.confirmedTitle">Thank you — your response is saved</h3>
+            <p style="margin:0 0 16px; font-size:0.88rem; color:var(--ink-ivory-muted)" data-i18n="rsvp.confirmedBody"></p>
+            <button type="button" id="btn-edit-rsvp" class="btn-ghost" data-i18n="rsvp.editBtn">Update response</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06: Digital Keepsake Pass -->
+      <section class="chapter chapter--plaster" id="chapter-keepsake">
+        <div class="reveal">
+          <p class="kicker" style="text-align:center" data-i18n="keepsake.kicker">06 · Digital Guest Pass</p>
+          <h2 class="section-heading" style="text-align:center" data-i18n="keepsake.heading">Your Pavilion Keepsake</h2>
+
+          <article class="keepsake-pass">
+            <div class="keepsake-monogram" id="keepsake-monogram">T &amp; K</div>
+            <p class="keepsake-guest" id="keepsake-guest">Honoured Guest</p>
+            <p class="keepsake-sub" data-i18n="keepsake.seatNote">Present on arrival · Bentota Coast</p>
+            <div class="brass-divider" aria-hidden="true"></div>
+            <p style="margin:0 0 16px; font-size:0.85rem; font-weight:600" data-i18n="hero.nekathBadge">Poruwa Nekath · 9:18 AM</p>
+            <button type="button" id="btn-replay" class="btn-outline" data-i18n="controls.replay">Replay film</button>
+          </article>
+
+          <p class="footer-note" data-i18n="keepsake.footer">Tharushi &amp; Kavindu · 18 December 2027</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

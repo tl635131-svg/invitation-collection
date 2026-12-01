@@ -1,0 +1,106 @@
+{
+  "brand": "Cinnamon Pavilion",
+  "gate": {
+    "subtitle": "Bentota Coast · Sri Lanka",
+    "tapHint": "Tap brass lotus to open",
+    "skip": "Skip film"
+  },
+  "controls": {
+    "soundOn": "Sound on",
+    "soundOff": "Sound off",
+    "replay": "Replay film"
+  },
+  "hero": {
+    "eyebrow": "Modern Sri Lankan Wedding",
+    "families": "Together with their families",
+    "partnerOne": "Tharushi Perera",
+    "partnerTwo": "Kavindu Jayasuriya",
+    "dateLine": "Saturday, 18 December 2027",
+    "venueLine": "The Cinnamon Pavilion · Bentota Coast",
+    "nekathBadge": "Poruwa Nekath · 9:18 AM",
+    "calendarBtn": "Add to calendar (.ics)",
+    "calendarSaved": "Calendar file downloaded",
+    "scrollCue": "Scroll to explore",
+    "countdown": {
+      "days": "Days",
+      "hours": "Hours",
+      "mins": "Mins",
+      "secs": "Secs",
+      "live": "Today is the celebration"
+    }
+  },
+  "blessing": {
+    "kicker": "02 · The Invitation",
+    "heading": "Where Teak Meets the Sea",
+    "body": "Under the sunlit eaves of Bentota, we invite you to gather with us as we honour timeless Sri Lankan Poruwa traditions in a serene coastal setting. Your warmth and presence are the finest blessing we could ask for.",
+    "note": "Kindly share a blessing by lighting the traditional brass oil lamp below.",
+    "lampTitle": "Light the Pahana",
+    "lampHint": "Tap any wick to light a flame",
+    "lampLitAll": "All five flames are lit — Suba Mangalam!",
+    "lampBtnAll": "Light all five wicks"
+  },
+  "programme": {
+    "kicker": "03 · Order of the Day",
+    "heading": "Morning Poruwa & Coastal Night",
+    "lead": "Two unhurried chapters across one sunlit day by the Indian Ocean.",
+    "tabMorning": "Morning Poruwa",
+    "tabEvening": "Sunset Reception",
+    "morningCaption": "Minimalist carved teak Poruwa dressed in fresh jasmine & brass",
+    "eveningCaption": "Candlelit oceanfront veranda dinner under Bentota palms",
+    "dressLabel": "Attire",
+    "dressMorning": "Modern Osariya, Pastel Saree, or Breathable Linen Suit",
+    "dressEvening": "Tropical Black Tie, Jewel-Tone Saree, or Evening Lounge",
+    "items": {
+      "arrival": { "title": "Guest Arrival & King Coconut Welcome", "desc": "Chilled thambili and jasmine garlands on the lime-plaster veranda." },
+      "poruwa": { "title": "Poruwa Ceremony (Auspicious Nekath)", "desc": "Traditional Jayamangala Gatha chants and Ashtaka blessings facing the sea." },
+      "kiribath": { "title": "Kiribath & Ceylon Tea Table", "desc": "Milk rice, kavum, kokis, and single-estate high-grown Ceylon tea." },
+      "portraits": { "title": "Family Portraits & Midday Rest", "desc": "Unhurried coastal break before sunset celebrations begin." },
+      "cocktails": { "title": "Golden-Hour Lagoon Cocktails", "desc": "Cinnamon-smoked arrack spritzes and live acoustic strings on the lawn." },
+      "lamp": { "title": "Lighting of the Brass Oil Lamp", "desc": "Families unite to kindle the evening pavilion lamp." },
+      "dinner": { "title": "Candlelit Coastal Feast", "desc": "Contemporary Sri Lankan tasting menu served beneath warm lanterns." },
+      "baila": { "title": "First Dance & Baila Under the Stars", "desc": "Live percussion and coastal baila until late." }
+    }
+  },
+  "travel": {
+    "kicker": "04 · Venue & Coastal Guide",
+    "heading": "Getting to Bentota",
+    "addressLabel": "Address",
+    "mapsBtn": "Open in Google Maps",
+    "callBtn": "Call Concierge",
+    "driveNote": "90 minutes from Colombo via the Southern Expressway (E01, Welipenna Exit). Complimentary AC coaches depart Colombo 07 at 7:00 AM.",
+    "staysTitle": "Recommended Coastal Stays",
+    "stay1": "Iconic Geoffrey Bawa garden estate overlooking Dedduwa Lake.",
+    "stay2": "Direct beachfront rooms steps from the pavilion.",
+    "stay3": "Oceanfront cliffside suites with spa and family villas."
+  },
+  "rsvp": {
+    "kicker": "05 · Kindly Reply",
+    "heading": "Celebrate With Us",
+    "deadline": "Please respond by 25 November 2027",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "e.g. Dilshan & Nadeesha Fernando",
+    "attendingLabel": "Will you join us?",
+    "attendingYes": "Joyfully accepts",
+    "attendingNo": "Regretfully declines",
+    "guestsLabel": "Number of Guests",
+    "dietLabel": "Dietary Preference",
+    "dietStandard": "No restrictions",
+    "dietVeg": "Vegetarian",
+    "dietHalal": "Halal",
+    "dietVegan": "Vegan / Gluten-free",
+    "shuttleLabel": "Reserve Colombo 07 morning shuttle seat",
+    "songLabel": "Baila or Evening Song Request (Optional)",
+    "songPlaceholder": "A track that gets you on the dance floor",
+    "submitBtn": "Confirm RSVP",
+    "confirmedTitle": "Thank you — your response is saved",
+    "confirmedBody": "We cannot wait to welcome you to The Cinnamon Pavilion in Bentota.",
+    "editBtn": "Update response"
+  },
+  "keepsake": {
+    "kicker": "06 · Digital Guest Pass",
+    "heading": "Your Pavilion Keepsake",
+    "guestDefault": "Honoured Guest",
+    "seatNote": "Present on arrival · Bentota Coast",
+    "footer": "Tharushi & Kavindu · 18 December 2027"
+  }
+}
