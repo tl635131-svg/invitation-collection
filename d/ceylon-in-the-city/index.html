@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0d0d10" />
+<title>Senuri &amp; Ashen · New York · 15.05.2027</title>
+<meta name="description" content="Senuri Perera &amp; Ashen Jayasuriya — a modern Sri Lankan wedding in New York, 15 May 2027" />
+<link rel="icon" href="assets/box.webp" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Manrope:wght@300;400;500;600;700&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Noto+Serif+Sinhala:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ BOX OPENING ============ -->
+<div id="opening" class="opening" data-stage="closed">
+  <div class="op-frame">
+    <img class="op-poster" src="assets/box.webp" alt="Matte black invitation box with a chrome lotus medallion" />
+    <video id="opVideo" class="op-video" playsinline muted preload="auto" poster="assets/box.webp" data-src="assets/box-opening.mp4"></video>
+    <div class="op-top">
+      <span class="t" data-en="You're invited" data-si="ඔබට ආරාධනා">You're invited</span>
+      <b>S <i>|</i> A</b>
+      <em class="op-demo t" data-en="Sample invitation · Local demo" data-si="ආදර්ශ ආරාධනාව · දේශීය ආදර්ශනය">Sample invitation · Local demo</em>
+    </div>
+    <button id="medal" class="medal" aria-label="Open the box"><i></i><i></i></button>
+    <p class="op-hint t" data-en="Tap the lotus to open" data-si="විවෘත කිරීමට නෙළුම ස්පර්ශ කරන්න">Tap the lotus to open</p>
+    <button id="opLang" class="op-lang">සිංහල / EN</button>
+  </div>
+</div>
+
+<!-- ============ DESKTOP SIDE PANELS ============ -->
+<aside class="index" id="index" aria-label="Chapters">
+  <p class="idx-head">Senuri <i>&amp;</i> Ashen</p>
+  <ol id="idxList"></ol>
+</aside>
+<aside class="side" id="side">
+  <p class="demo-tag t" data-en="Sample invitation · Local demo" data-si="ආදර්ශ ආරාධනාව · දේශීය ආදර්ශනය">Sample invitation · Local demo</p>
+  <p class="side-k t" data-en="Wedding day" data-si="විවාහ දිනය">Wedding day</p>
+  <p class="side-v t" data-en="Saturday 15 May 2027" data-si="2027 මැයි 15 සෙනසුරාදා">Saturday 15 May 2027</p>
+  <p class="side-k t" data-en="Poruwa nekath" data-si="පෝරුවේ නැකත">Poruwa nekath</p>
+  <p class="side-v">10:24 AM ET<br /><small class="t" data-en="Seated by 10:00 AM" data-si="පෙ.ව. 10.00 ට ආසන ගන්න">Seated by 10:00 AM</small></p>
+  <p class="side-k t" data-en="Venue" data-si="ස්ථානය">Venue</p>
+  <p class="side-v">Duggal Greenhouse<br /><small>Brooklyn Navy Yard</small></p>
+  <p class="side-k">#SenuriAshenNYC</p>
+  <button class="cta" data-goto="rsvp"><span class="t" data-en="RSVP (demo)" data-si="පිළිතුරු දෙන්න">RSVP (demo)</span> →</button>
+</aside>
+
+<!-- ============ STORY PLAYER ============ -->
+<main class="player" id="player" aria-roledescription="stories">
+  <div class="ptop">
+    <div class="bars" id="bars"></div>
+    <header class="phead">
+      <div class="who"><img src="assets/couple-rooftop.webp" alt="" /><b>senuri.ashen</b><span id="chapter"></span><em class="demo-pill t" data-en="Demo" data-si="ආදර්ශ">Demo</em></div>
+      <div class="pctrl">
+        <button id="langBtn" class="ic" aria-label="Switch language"><span class="l-si">සිං</span><span class="l-en">EN</span></button>
+        <button id="musicBtn" class="ic" aria-label="Toggle music" data-on="0">♫</button>
+        <button id="replayBtn" class="ic" aria-label="Replay opening">↺</button>
+      </div>
+    </header>
+  </div>
+
+  <div class="slides" id="slides">
+
+    <!-- 1 COVER -->
+    <section class="slide ink split" data-id="cover" style="--mh:62%" data-name-en="Save the date" data-name-si="දිනය">
+      <div class="media"><img class="ph kb" src="assets/couple-rooftop.webp" alt="Senuri and Ashen on a Brooklyn rooftop" style="object-position:50% 18%" /></div>
+      <div class="sheet center">
+        <p class="kicker t" data-en="We're getting married" data-si="අපි විවාහ වෙනවා">We're getting married</p>
+        <h1 class="names"><span class="t" data-en="Senuri" data-si="සෙනුරි">Senuri</span> <em>&amp;</em> <span class="t" data-en="Ashen" data-si="ආෂෙන්">Ashen</span></h1>
+        <p class="meta t" data-en="Saturday 15 May 2027 · Brooklyn, New York" data-si="2027 මැයි 15 සෙනසුරාදා · බෲක්ලින්, නිව් යෝර්ක්">Saturday 15 May 2027 · Brooklyn, New York</p>
+      </div>
+    </section>
+
+    <!-- 2 OUR STORY -->
+    <section class="slide ink split" data-id="story" style="--mh:55%" data-name-en="Our story" data-name-si="අපේ කතාව">
+      <div class="media gallery" id="gallery">
+        <img class="ph on" src="assets/couple-dumbo.webp" alt="The couple in DUMBO under the Manhattan Bridge" style="object-position:50% 22%" />
+        <img class="ph" src="assets/couple-kandyan.webp" alt="The couple in traditional Kandyan attire" style="object-position:50% 14%" />
+        <img class="ph" src="assets/couple-rooftop.webp" alt="The couple on a rooftop at golden hour" style="object-position:50% 16%" />
+        <div class="heart-pop" id="heartPop">♥</div>
+      </div>
+      <div class="sheet">
+        <div class="dots3" id="gDots"><i class="on"></i><i></i><i></i></div>
+        <p class="kicker t" data-en="Our story" data-si="අපේ කතාව">Our story</p>
+        <p class="lede t" data-en="We met at a Sinhala &amp; Tamil New Year party in Queens in April 2019 — over a plate of kavum and a very competitive game of kana mutti." data-si="2019 අප්‍රේල් මාසයේ ක්වීන්ස් හි සිංහල හා දෙමළ අලුත් අවුරුදු සාදයකදී අපි හමු වුණා — කැවුම් පිඟානක් සහ ඉතා තරඟකාරී කණාමුට්ටි බිඳීමක් අතරේ.">We met at a Sinhala &amp; Tamil New Year party in Queens in April 2019 — over a plate of kavum and a very competitive game of kana mutti.</p>
+        <p class="sub t" data-en="Eight years and one rooftop proposal later, we're saying yes in Brooklyn." data-si="අවුරුදු අටකට සහ වහලය මත යෝජනාවකට පසු, අපි බෲක්ලින්හිදී විවාහ වෙනවා.">Eight years and one rooftop proposal later, we're saying yes in Brooklyn.</p>
+        <p class="like"><button class="likebtn" id="likeBtn" aria-label="Like">♡</button><span class="t" data-en="Double-tap a photo to send love" data-si="ආදරය එවීමට ඡායාරූපයට දෙවරක් තට්ටු කරන්න">Double-tap a photo to send love</span></p>
+      </div>
+    </section>
+
+    <!-- 3 OUR FAMILIES + PORUWA GUIDE -->
+    <section class="slide ivory split" data-id="families" style="--mh:34%" data-name-en="Our families" data-name-si="අපේ පවුල්">
+      <div class="media"><img class="ph" src="assets/couple-kandyan.webp" alt="Senuri and Ashen in Kandyan bridal attire" style="object-position:50% 15%" /></div>
+      <div class="sheet center">
+        <p class="pali">නමෝ තස්ස භගවතෝ අරහතෝ සම්මා සම්බුද්ධස්ස</p>
+        <div class="parents">
+          <div><b class="t" data-en="Mr. &amp; Mrs. Lalith Perera" data-si="ලලිත් පෙරේරා මහතා සහ මහත්මිය">Mr. &amp; Mrs. Lalith Perera</b><span class="t" data-en="Kandy · now Queens, NY" data-si="මහනුවර · දැන් ක්වීන්ස්, නිව් යෝර්ක්">Kandy · now Queens, NY</span></div>
+          <i>&amp;</i>
+          <div><b class="t" data-en="Mr. &amp; Mrs. Rohan Jayasuriya" data-si="රොහාන් ජයසූරිය මහතා සහ මහත්මිය">Mr. &amp; Mrs. Rohan Jayasuriya</b><span class="t" data-en="Peradeniya · now Long Island, NY" data-si="පේරාදෙණිය · දැන් ලෝන්ග් අයිලන්ඩ්">Peradeniya · now Long Island, NY</span></div>
+        </div>
+        <p class="body dark t" data-en="joyfully invite you to the marriage of their daughter <b>Senuri</b> and son <b>Ashen</b>" data-si="තම දියණිය <b>සෙනුරි</b> සහ පුත් <b>ආෂෙන්</b>ගේ විවාහ මංගල්‍යයට ඔබට සතුටින් ආරාධනා කරති">joyfully invite you to the marriage of their daughter <b>Senuri</b> and son <b>Ashen</b></p>
+        <div class="guide">
+          <p class="guide-h t" data-en="New to a Poruwa? What you'll see" data-si="පෝරුවට අලුත්ද? ඔබ දකින දේ">New to a Poruwa? What you'll see</p>
+          <ol class="steps" id="steps"></ol>
+          <p class="tip t" data-en="Stand when the couple steps up, and join the “Jayawewa!” at the end." data-si="යුවළ පෝරුවට නගින විට නැගී සිටින්න, අවසානයේ “ජයවේවා!” හඬට එක්වන්න.">Stand when the couple steps up, and join the “Jayawewa!” at the end.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 PORUWA + CEREMONY TIMES -->
+    <section class="slide ink split" data-id="poruwa" style="--mh:36%" data-name-en="The Poruwa" data-name-si="පෝරුව">
+      <div class="media"><img class="ph kb" src="assets/poruwa-cloud.webp" alt="Acrylic and brass Poruwa under a floral cloud" style="object-position:50% 42%" /></div>
+      <div class="sheet">
+        <p class="when glow t" data-en="Saturday 15 May · Seated by 10:00 AM" data-si="මැයි 15 සෙනසුරාදා · පෙ.ව. 10.00 ට ආසන ගන්න">Saturday 15 May · Seated by 10:00 AM</p>
+        <h2 class="h2 t" data-en="The Poruwa ceremony" data-si="පෝරුව චාරිත්‍රය">The Poruwa ceremony</h2>
+        <p class="where">Duggal Greenhouse · 63 Flushing Ave, Brooklyn Navy Yard</p>
+        <div class="clocks" aria-label="Ceremony times">
+          <div class="clock"><small class="t" data-en="Ceremony · New York" data-si="චාරිත්‍රය · නිව් යෝර්ක්">Ceremony · New York</small><b id="clkNY">10:24 AM</b><span class="t" data-en="Sat 15 May · EDT (Seated 10:00 AM)" data-si="මැයි 15 සෙනසුරාදා · EDT (පෙ.ව. 10.00 ආසන)">Sat 15 May · EDT (Seated 10:00 AM)</span></div>
+          <div class="clock"><small class="t" data-en="Ceremony · Kandy" data-si="චාරිත්‍රය · මහනුවර">Ceremony · Kandy</small><b id="clkKD">7:54 PM</b><span class="t" data-en="Sat 15 May · IST (Live stream)" data-si="මැයි 15 සෙනසුරාදා · IST (සජීවීව)">Sat 15 May · IST (Live stream)</span></div>
+        </div>
+        <p class="note t" data-en="Please be seated by 10:00 AM — our nekath was read in Kandy and falls at 10:24 AM in New York (7:54 PM for Achchi, watching live from home)." data-si="කරුණාකර පෙ.ව. 10.00 ට පෙර ආසන ගන්න — මහනුවරදී කියවූ නැකත නිව් යෝර්ක් වේලාවෙන් පෙ.ව. 10.24 ට යෙදේ (ආච්චිට ප.ව. 7.54).">Please be seated by 10:00 AM — our nekath was read in Kandy and falls at 10:24 AM in New York (7:54 PM for Achchi, watching live from home).</p>
+        <p class="count-lbl t" data-en="Countdown to the nekath" data-si="නැකතට ඉතිරි කාලය">Countdown to the nekath</p>
+        <div class="count" id="count"><div><b>0</b><small class="t" data-en="days" data-si="දින">days</small></div><div><b>0</b><small class="t" data-en="hrs" data-si="පැය">hrs</small></div><div><b>0</b><small class="t" data-en="min" data-si="මිනි">min</small></div><div><b>0</b><small class="t" data-en="sec" data-si="තත්">sec</small></div></div>
+        <ul class="facts">
+          <li class="t" data-en="Guest seating by 10:00 AM — the nekath won't wait" data-si="අමුත්තන් පෙ.ව. 10.00 ට පෙර ආසන ගන්න — නැකත බලා නොසිටියි">Guest seating by 10:00 AM — the nekath won't wait</li>
+          <li class="t" data-en="Floral cloud of white orchids &amp; jasmine over an acrylic-and-brass Poruwa" data-si="ඇක්‍රිලික් සහ පිත්තල පෝරුවක් මත සුදු ඕකිඩ් සහ පිච්ච මල් වලාවක්">Floral cloud of white orchids &amp; jasmine over an acrylic-and-brass Poruwa</li>
+          <li class="t" data-en="Jayamangala Gatha sung by our cousins · string quartet" data-si="ඥාති සොයුරියන්ගේ ජයමංගල ගාථා · තත් වාද්‍ය කණ්ඩායම">Jayamangala Gatha sung by our cousins · string quartet</li>
+          <li class="t" data-en="Live stream for family in Sri Lanka — link shared the week before" data-si="ශ්‍රී ලංකාවේ පවුලේ අයට සජීවී විකාශනය — සබැඳිය සතියකට පෙර">Live stream for family in Sri Lanka — link shared the week before</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5 WEDDING DAY TIMELINE -->
+    <section class="slide ivory" data-id="day" data-name-en="Wedding day" data-name-si="විවාහ දිනය">
+      <div class="sheet full">
+        <p class="kicker dark t" data-en="Saturday 15 May 2027" data-si="2027 මැයි 15 සෙනසුරාදා">Saturday 15 May 2027</p>
+        <h2 class="h2 dark t" data-en="Our wedding day" data-si="අපේ විවාහ දිනය">Our wedding day</h2>
+        <ol class="timeline" id="timeline"></ol>
+        <p class="foot t" data-en="Sunday 16 May · 11 AM — farewell brunch at 1 Hotel Brooklyn Bridge for hotel guests." data-si="මැයි 16 ඉරිදා · පෙ.ව. 11 — හෝටල් අමුත්තන් සඳහා 1 හෝටල් බෲක්ලින් බ්‍රිජ් හි සමුගැනීමේ උදෑසන භෝජනය.">Sunday 16 May · 11 AM — farewell brunch at 1 Hotel Brooklyn Bridge for hotel guests.</p>
+        <button class="pill-btn dark" id="icsBtn"><span class="t" data-en="＋ Add the wedding to my calendar" data-si="＋ විවාහය දින දර්ශනයට එක් කරන්න">＋ Add the wedding to my calendar</span></button>
+      </div>
+    </section>
+
+    <!-- 6 KOTTU STATION -->
+    <section class="slide ink split" data-id="kottu" style="--mh:40%" data-name-en="Cocktail hour" data-name-si="කොක්ටේල් පැය">
+      <div class="media kottu-stage" id="kottuPad" data-stop role="button" tabindex="0" aria-label="Optional: tap to chop the kottu">
+        <img class="ph" src="assets/kottu.webp" alt="Kottu roti on a griddle" />
+        <img class="blade l" id="bladeL" src="assets/blade.webp" alt="" />
+        <img class="blade r" id="bladeR" src="assets/blade.webp" alt="" />
+        <div class="chop-burst" id="chopBurst"></div>
+      </div>
+      <div class="sheet">
+        <p class="when t" data-en="Saturday · 12:00 PM" data-si="සෙනසුරාදා · ප.ව. 12.00">Saturday · 12:00 PM</p>
+        <h2 class="h2 sm t" data-en="Cocktail hour &amp; kottu" data-si="කොක්ටේල් පැය සහ කොත්තු">Cocktail hour &amp; kottu</h2>
+        <p class="where t" data-en="Live kottu, string-hopper biryani, egg hoppers, devilled cashews &amp; faluda" data-si="සජීවී කොත්තු, ඉඳිආප්ප බුරියානි, බිත්තර ආප්ප, ඩෙවල් කජු සහ ෆලූඩා">Live kottu, string-hopper biryani, egg hoppers, devilled cashews &amp; faluda</p>
+        <div class="kottu-actions">
+          <button class="pill-btn" id="viewMenuBtn" type="button"><span class="t" data-en="View menu" data-si="මෙනුව බලන්න">View menu</span></button>
+        </div>
+        <div class="meter"><span id="kMeter"></span></div>
+        <p class="ptitle" id="kottuMsg"><span class="t" data-en="Optional: tap the photo to chop to the kottu beat" data-si="විකල්ප: කොත්තු රිද්මයට ඡායාරූපය ස්පර්ශ කරන්න">Optional: tap the photo to chop to the kottu beat</span></p>
+        <ul class="menu-list" id="kMenu"></ul>
+      </div>
+    </section>
+
+    <!-- 7 RECEPTION -->
+    <section class="slide ink split" data-id="reception" style="--mh:32%" data-name-en="Reception" data-name-si="රාත්‍රී සාදය">
+      <div class="media"><img class="ph kb" src="assets/reception.webp" alt="Reception with LED dance floor and cold sparks" style="object-position:50% 46%" /></div>
+      <div class="sheet">
+        <p class="when t" data-en="Saturday · 6:00 PM till late" data-si="සෙනසුරාදා · ප.ව. 6.00 සිට">Saturday · 6:00 PM till late</p>
+        <h2 class="h2 sm t" data-en="The reception" data-si="රාත්‍රී සාදය">The reception</h2>
+        <ol class="runsheet">
+          <li><time>6:30 PM</time><span class="t" data-en="Grand entrance · Geta Bera drummers × house DJ · cold sparks" data-si="විශාල පිවිසුම · ගැට බෙර × හවුස් DJ · සීතල ගිනි පුපුරු">Grand entrance · Geta Bera drummers × house DJ · cold sparks</span></li>
+          <li><time>7:15 PM</time><span class="t" data-en="Dinner: black-pork curry sliders, lamprais parcels, watalappan crème brûlée" data-si="රාත්‍රී ආහාරය: කළු ඌරු මස් ස්ලයිඩර්, ලම්ප්‍රයිස්, වටලප්පන් ක්‍රීම් බෲලේ">Dinner: black-pork curry sliders, lamprais parcels, watalappan crème brûlée</span></li>
+          <li><time>8:30 PM</time><span class="t" data-en="Surprise dance: bridesmaids vs groomsmen" data-si="විස්මිත නැටුම: මනාලියගේ යෙහෙළියන් එදිරිව මනාලයාගේ මිතුරන්">Surprise dance: bridesmaids vs groomsmen</span></li>
+          <li><time>9:00 PM</time><span class="t" data-en="Baila megamix · LED dance floor · 360° photo booth" data-si="බයිලා මෙගාමික්ස් · LED නැටුම් බිම · 360° ඡායාරූප කුටිය">Baila megamix · LED dance floor · 360° photo booth</span></li>
+          <li><time>11:30 PM</time><span class="t" data-en="Sparkler send-off for the couple" data-si="යුවළට ගිනිකූරු සමුගැනීම">Sparkler send-off for the couple</span></li>
+        </ol>
+        <p class="ptitle t" data-en="Light up the dance floor" data-si="නැටුම් බිම දල්වන්න">Light up the dance floor</p>
+        <div class="floor" id="floor"></div>
+        <p class="ptitle t" data-en="Vote: the surprise-dance song (local demo)" data-si="ඡන්දය: විස්මිත නැටුමේ ගීතය (දේශීය ආදර්ශ)">Vote: the surprise-dance song (local demo)</p>
+        <div class="vote" id="vote"></div>
+      </div>
+    </section>
+
+    <!-- 8 DRONE SHOW -->
+    <section class="slide ink split" data-id="drones" style="--mh:64%" data-name-en="Drone show" data-name-si="ඩ්‍රෝන සංදර්ශනය">
+      <div class="media" id="droneMedia" data-stop>
+        <img class="ph" src="assets/skyline-night.webp" alt="Manhattan skyline at night" style="object-position:50% 22%" />
+        <canvas id="droneCv" class="cv" tabindex="0" role="button" aria-label="Change drone formation"></canvas>
+      </div>
+      <div class="sheet">
+        <p class="when t" data-en="Saturday · 10:00 PM" data-si="සෙනසුරාදා · ප.ව. 10.00">Saturday · 10:00 PM</p>
+        <h2 class="h2 sm t" data-en="300 drones over the East River" data-si="ඊස්ට් ගඟ ඉහළින් ඩ්‍රෝන 300ක්">300 drones over the East River</h2>
+        <p class="where t" data-en="Tap the sky or use the button to cycle formations ✦" data-si="හැඩය වෙනස් කිරීමට අහස ස්පර්ශ කරන්න හෝ බොත්තම ඔබන්න ✦">Tap the sky or use the button to cycle formations ✦</p>
+        <div class="drone-actions">
+          <button class="pill-btn" id="droneBtn" type="button"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 DRESS CODE -->
+    <section class="slide ivory" data-id="dress" data-name-en="Dress code" data-name-si="ඇඳුම්">
+      <div class="sheet full">
+        <p class="kicker dark t" data-en="Dress code" data-si="ඇඳුම් කේතය">Dress code</p>
+        <h2 class="h2 dark t" data-en="Modern Ceylon black tie" data-si="නූතන ලාංකීය කළු ටයි">Modern Ceylon black tie</h2>
+        <div class="looks"><img class="look her" src="assets/attire-her.webp" alt="Emerald saree with structured blouse and cape" /><img class="look him" src="assets/attire-him.webp" alt="Black velvet bandhgala" /></div>
+        <div class="dress-grid">
+          <p><b class="t" data-en="Poruwa (morning)" data-si="පෝරුව (උදෑසන)">Poruwa (morning)</b><span class="t" data-en="Pastels &amp; jewel tones · osariya or saree · national dress or a light suit" data-si="ලා සහ මැණික් වර්ණ · ඔසරිය හෝ සාරිය · ජාතික ඇඳුම හෝ සැහැල්ලු ඇඳුම">Pastels &amp; jewel tones · osariya or saree · national dress or a light suit</span></p>
+          <p><b class="t" data-en="Reception (evening)" data-si="රාත්‍රී සාදය">Reception (evening)</b><span class="t" data-en="Sarees with modern blouses &amp; capes · bandhgala or tuxedo" data-si="නූතන බ්ලවුස් සහ කේප් සහිත සාරි · බන්ද්ගලා හෝ ටක්සිඩෝ">Sarees with modern blouses &amp; capes · bandhgala or tuxedo</span></p>
+        </div>
+        <p class="perk t" data-en="Please avoid all-white (reserved for the Poruwa girls). ✦ Free saree draping, Sat 8–9:30 AM in the bridal suite — request it in your RSVP (sample demo)." data-si="කරුණාකර සම්පූර්ණ සුදු වළකින්න (පෝරුවේ දැරියන්ට). ✦ සෙනසුරාදා පෙ.ව. 8–9.30 නොමිලේ සාරි ඇඳීම — පිළිතුරේදී ඉල්ලන්න (ආදර්ශ).">Please avoid all-white (reserved for the Poruwa girls). ✦ Free saree draping, Sat 8–9:30 AM in the bridal suite — request it in your RSVP (sample demo).</p>
+      </div>
+    </section>
+
+    <!-- 10 TRAVEL -->
+    <section class="slide ink" data-id="travel" data-name-en="Travel &amp; stay" data-name-si="ගමන් සහ නවාතැන්">
+      <div class="sheet full">
+        <p class="kicker t" data-en="Travel &amp; stay" data-si="ගමන් සහ නවාතැන්">Travel &amp; stay</p>
+        <div class="tiles">
+          <div class="tile"><b>🏨</b><p><strong>1 Hotel Brooklyn Bridge</strong><span class="t" data-en="Sample room block until 1 April — code SENASH27. Shuttle to the venue at 9:15 AM and 5:30 PM." data-si="අප්‍රේල් 1 දක්වා ආදර්ශ කාමර තොරතුරු — කේතය SENASH27. පෙ.ව. 9.15 සහ ප.ව. 5.30 ට ස්ථානයට ෂටල් රථය.">Sample room block until 1 April — code SENASH27. Shuttle to the venue at 9:15 AM and 5:30 PM.</span></p></div>
+          <div class="tile"><b>✈️</b><p><strong>JFK · LGA · EWR</strong><span class="t" data-en="JFK is closest to the families in Queens and Long Island" data-si="ක්වීන්ස් සහ ලෝන්ග් අයිලන්ඩ් පවුල්වලට ළඟම JFK">JFK is closest to the families in Queens and Long Island</span></p></div>
+          <div class="tile"><b>⛴️</b><p><strong>NYC Ferry</strong><span class="t" data-en="Astoria route · Brooklyn Navy Yard stop · 5 min walk" data-si="ඇස්ටෝරියා මාර්ගය · බෲක්ලින් නේවි යාඩ් නැවතුම · විනාඩි 5 ඇවිදීම">Astoria route · Brooklyn Navy Yard stop · 5 min walk</span></p></div>
+          <div class="tile"><b>📸</b><p><strong>#SenuriAshenNYC</strong><span class="t" data-en="An unplugged Poruwa please — our photographers have you covered" data-si="පෝරුවේදී දුරකථන භාවිතය අවම කරන්න — ඡායාරූප ශිල්පීන් සිටිනවා">An unplugged Poruwa please — our photographers have you covered</span></p></div>
+          <div class="tile"><b>🎁</b><p><strong class="t" data-en="Gifts" data-si="තෑගි">Gifts</strong><span class="t" data-en="Your presence is the gift." data-si="ඔබේ පැමිණීමම තෑග්ගයි.">Your presence is the gift.</span></p></div>
+        </div>
+        <a class="pill-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Duggal+Greenhouse+Brooklyn+Navy+Yard"><span class="t" data-en="Open the venue in Maps" data-si="ස්ථානය සිතියමේ බලන්න">Open the venue in Maps</span></a>
+      </div>
+    </section>
+
+    <!-- 11 RSVP -->
+    <section class="slide ivory" data-id="rsvp" data-name-en="RSVP" data-name-si="පිළිතුර">
+      <div class="sheet full">
+        <p class="kicker dark t" data-en="Kindly reply by 15 March 2027" data-si="කරුණාකර 2027 මාර්තු 15 ට පෙර පිළිතුරු දෙන්න">Kindly reply by 15 March 2027</p>
+        <h2 class="h2 dark sm t" data-en="Will you be there?" data-si="ඔබ එනවාද?">Will you be there?</h2>
+        <p class="demo-note t" data-en="Sample invitation · Local demo only — nothing is sent or booked." data-si="ආදර්ශ ආරාධනාව · දේශීය ආදර්ශනයක් පමණි — කිසිවක් යවනු හෝ වෙන් කරනු නොලැබේ.">Sample invitation · Local demo only — nothing is sent or booked.</p>
+        <form id="rsvp" class="form" novalidate>
+          <label class="fl"><span class="t" data-en="Full name" data-si="සම්පූර්ණ නම">Full name</span><input name="name" autocomplete="name" /></label>
+          <div class="fl">
+            <span class="t" data-en="Attendance" data-si="සහභාගීත්වය">Attendance</span>
+            <div class="evs" id="attGroup">
+              <label><input type="radio" name="att" value="attend" checked /><span class="t" data-en="Joyfully accept" data-si="සතුටින් පිළිගනිමි">Joyfully accept</span></label>
+              <label><input type="radio" name="att" value="decline" /><span class="t" data-en="Regretfully decline" data-si="නොපැමිණෙමි">Regretfully decline</span></label>
+            </div>
+          </div>
+          <div id="attFields" class="att-fields">
+            <div class="fl"><span class="t" data-en="Joining us for" data-si="සහභාගී වන්නේ">Joining us for</span><div class="evs" id="evs"></div></div>
+            <div class="two">
+              <div class="fl"><span class="t" data-en="Guests" data-si="අමුත්තන්">Guests</span><div class="stp"><button type="button" data-d="-1">−</button><b id="guests">1</b><button type="button" data-d="1">+</button></div></div>
+              <label class="fl"><span class="t" data-en="Dietary" data-si="ආහාර">Dietary</span><select name="diet"><option class="t" value="None" data-en="None" data-si="නැත">None</option><option class="t" value="Vegetarian" data-en="Vegetarian" data-si="නිර්මාංශ">Vegetarian</option><option class="t" value="Vegan" data-en="Vegan" data-si="වීගන්">Vegan</option><option class="t" value="Halal" data-en="Halal" data-si="හලාල්">Halal</option><option class="t" value="Nut allergy" data-en="Nut allergy" data-si="කජු අසාත්මිකතා">Nut allergy</option></select></label>
+            </div>
+            <label class="check"><input type="checkbox" name="drape" /><span class="t" data-en="Request a saree-draping slot (demo)" data-si="සාරි ඇඳීමේ වේලාවක් ඉල්ලන්න (ආදර්ශ)">Request a saree-draping slot (demo)</span></label>
+            <label class="fl"><span class="t" data-en="Song that gets you on the dance floor (local demo)" data-si="ඔබව නටවන ගීතය (දේශීය ආදර්ශ)">Song that gets you on the dance floor (local demo)</span><input name="song" placeholder="Surangani — remix" /></label>
+          </div>
+          <button class="send" type="submit"><span class="t" data-en="Preview RSVP (demo)" data-si="ආදර්ශ පිළිතුර පෙන්වන්න">Preview RSVP (demo)</span></button>
+          <p class="msg" id="msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <nav class="pnav" aria-label="Story navigation">
+    <button class="nbtn" id="navPrev" aria-label="Previous">‹ <span class="t" data-en="Back" data-si="ආපසු">Back</span></button>
+    <span class="npos" id="npos">1 / 11</span>
+    <button class="nbtn next" id="navNext" aria-label="Next"><span class="t" data-en="Next" data-si="ඊළඟ">Next</span> ›</button>
+  </nav>
+</main>
+<button class="arrow left" id="arrPrev" aria-label="Previous">‹</button>
+<button class="arrow right" id="arrNext" aria-label="Next">›</button>
+
+<canvas id="fx" class="fx" aria-hidden="true"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
