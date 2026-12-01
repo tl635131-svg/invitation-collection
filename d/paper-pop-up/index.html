@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sachini &amp; Dilan — Wedding Invitation</title>
+  <link rel="icon" type="image/webp" href="assets/punkalasa.webp" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="lang-btn" type="button" class="lang-pill" aria-label="Switch language to Sinhala" aria-pressed="false">
+    <span class="lang-opt is-current" data-lang="en">EN</span>
+    <span class="lang-sep" aria-hidden="true">/</span>
+    <span class="lang-opt" data-lang="si">සිං</span>
+  </button>
+
+  <!-- COVER -->
+  <section id="cover" class="cover" aria-label="Wedding Invitation Cover">
+    <div class="cover-backdrop" aria-hidden="true"></div>
+    <img
+      id="cover-img"
+      class="cover-img"
+      src="assets/cover.webp"
+      alt="Closed ivory laser-cut wedding invitation tied with a Kandyan maroon ribbon"
+    >
+    <video
+      id="opening-video"
+      class="opening-video"
+      poster="assets/cover.webp"
+      muted
+      playsinline
+      preload="auto"
+      hidden
+    ></video>
+
+    <div class="cover-scrim" aria-hidden="true"></div>
+
+    <button
+      id="open-btn"
+      type="button"
+      class="ribbon-hotspot"
+      aria-label="Open the wedding invitation"
+    >
+      <span class="ribbon-seal" aria-hidden="true">S | D</span>
+      <span id="tap-hint" class="tap-hint">Tap the ribbon to open</span>
+    </button>
+
+    <button id="skip-btn" type="button" class="skip-btn">Skip</button>
+  </section>
+
+  <!-- OPEN POP-UP CARD -->
+  <main id="card-shell" class="card-shell" hidden aria-hidden="true">
+    <div class="open-card" role="region" aria-label="Wedding Invitation Card">
+      <!-- SPREAD 1: INVITATION -->
+      <article id="spread-1" class="spread" data-spread="1" hidden aria-hidden="true">
+        <div class="stage" aria-hidden="true">
+          <div class="stage-room">
+            <div class="stage-backdrop">
+              <div class="emboss-frame"></div>
+            </div>
+            <div class="stage-floor"></div>
+            <div class="fold-crease"></div>
+            <div class="layers-mount">
+              <div class="popup-layer is-folded" data-depth="back">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/arch.webp" alt="Laser-cut Kandyan lotus arch paper backdrop">
+              </div>
+              <div class="popup-layer is-folded" data-depth="front">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/poruwa.webp" alt="Pop-up traditional Sri Lankan Poruwa ceremony structure">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="insert-panel" aria-labelledby="s1-heading">
+          <div class="insert-paper">
+            <div class="insert-inner insert-centered">
+              <p class="monogram" aria-hidden="true">S <span class="foil-bar">|</span> D</p>
+              <p id="s1-eyebrow" class="eyebrow">Wedding Invitation</p>
+              <h1 id="s1-heading" class="spread-title">Suba Mangalam</h1>
+              <div class="foil-rule" aria-hidden="true"></div>
+              <p id="s1-hosts" class="body-copy hosts-copy"></p>
+              <p class="couple-callout">
+                <span id="s1-bride" class="couple-name">Sachini</span>
+                <span id="s1-amp" class="couple-amp">&amp;</span>
+                <span id="s1-groom-prefix" class="couple-prefix">and son</span>
+                <span id="s1-groom" class="couple-name">Dilan</span>
+              </p>
+              <p id="s1-couple-full" class="body-copy couple-sub"></p>
+              <div class="foil-rule short" aria-hidden="true"></div>
+              <p id="s1-date-venue" class="date-venue"></p>
+              <p id="s1-sample-note" class="sample-note"></p>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- SPREAD 2: NEKATH -->
+      <article id="spread-2" class="spread" data-spread="2" hidden aria-hidden="true">
+        <div class="stage" aria-hidden="true">
+          <div class="stage-room">
+            <div class="stage-backdrop">
+              <div class="emboss-frame"></div>
+            </div>
+            <div class="stage-floor"></div>
+            <div class="fold-crease"></div>
+            <div class="layers-mount">
+              <div class="popup-layer is-folded" data-depth="back">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/sunclock.webp" alt="Laser-cut celestial sun and auspicious time dial">
+              </div>
+              <div class="popup-layer is-folded" data-depth="front">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/lotus.webp" alt="Pop-up blooming lotus foreground">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="insert-panel" aria-labelledby="s2-heading">
+          <div class="insert-paper">
+            <div class="insert-inner insert-centered">
+              <p id="s2-eyebrow" class="eyebrow">Auspicious Times</p>
+              <h2 id="s2-heading" class="spread-title">Nekath</h2>
+              <div class="foil-rule" aria-hidden="true"></div>
+
+              <div class="nekath-pair">
+                <div class="nekath-item">
+                  <span id="s2-poruwa-label" class="nekath-label">Poruwa Nekath</span>
+                  <strong id="s2-poruwa-time" class="nekath-time">9:47 AM</strong>
+                </div>
+                <div class="nekath-divider" aria-hidden="true"></div>
+                <div class="nekath-item">
+                  <span id="s2-going-label" class="nekath-label">Going-Away Nekath</span>
+                  <strong id="s2-going-time" class="nekath-time">3:12 PM</strong>
+                </div>
+              </div>
+
+              <p id="s2-countdown-caption" class="countdown-caption">Until the Poruwa Nekath</p>
+              <div id="countdown" class="countdown" aria-live="off">
+                <div class="cd-cell">
+                  <span id="cd-days" class="cd-num">000</span>
+                  <span id="cd-days-lbl" class="cd-lbl">Days</span>
+                </div>
+                <div class="cd-cell">
+                  <span id="cd-hours" class="cd-num">00</span>
+                  <span id="cd-hours-lbl" class="cd-lbl">Hours</span>
+                </div>
+                <div class="cd-cell">
+                  <span id="cd-mins" class="cd-num">00</span>
+                  <span id="cd-mins-lbl" class="cd-lbl">Mins</span>
+                </div>
+                <div class="cd-cell">
+                  <span id="cd-secs" class="cd-num">00</span>
+                  <span id="cd-secs-lbl" class="cd-lbl">Secs</span>
+                </div>
+              </div>
+
+              <div class="action-row">
+                <button id="ics-btn" type="button" class="paper-btn primary-btn">Add to calendar</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- SPREAD 3: THE DAY -->
+      <article id="spread-3" class="spread" data-spread="3" hidden aria-hidden="true">
+        <div class="stage" aria-hidden="true">
+          <div class="stage-room">
+            <div class="stage-backdrop">
+              <div class="emboss-frame"></div>
+            </div>
+            <div class="stage-floor"></div>
+            <div class="fold-crease"></div>
+            <div class="layers-mount">
+              <div class="popup-layer is-folded" data-depth="back">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/dancers.webp" alt="Laser-cut Kandyan ves dancers silhouette">
+              </div>
+              <div class="popup-layer is-folded" data-depth="front">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/drummers.webp" alt="Pop-up Kandyan Geta Bera drummers">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="insert-panel" aria-labelledby="s3-heading">
+          <div class="insert-paper">
+            <div class="insert-inner">
+              <header class="insert-header">
+                <p id="s3-eyebrow" class="eyebrow">Order of the Day</p>
+                <h2 id="s3-heading" class="spread-title">The Day</h2>
+                <div class="foil-rule" aria-hidden="true"></div>
+              </header>
+
+              <ol id="s3-schedule" class="schedule-list"></ol>
+
+              <div class="dress-box">
+                <h3 id="s3-dress-heading" class="dress-heading">Dress Code</h3>
+                <p id="s3-dress-text" class="dress-text"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- SPREAD 4: VENUE -->
+      <article id="spread-4" class="spread" data-spread="4" hidden aria-hidden="true">
+        <div class="stage" aria-hidden="true">
+          <div class="stage-room">
+            <div class="stage-backdrop">
+              <div class="emboss-frame"></div>
+            </div>
+            <div class="stage-floor"></div>
+            <div class="fold-crease"></div>
+            <div class="layers-mount">
+              <div class="popup-layer is-folded" data-depth="back">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/hotel.webp" alt="Laser-cut Mount Lavinia Hotel heritage facade">
+              </div>
+              <div class="popup-layer is-folded" data-depth="front">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/waves.webp" alt="Pop-up coastal ocean waves and palm fronds">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="insert-panel" aria-labelledby="s4-heading">
+          <div class="insert-paper">
+            <div class="insert-inner insert-centered">
+              <p id="s4-eyebrow" class="eyebrow">Celebration Venue</p>
+              <h2 id="s4-heading" class="spread-title">Mount Lavinia Hotel</h2>
+              <div class="foil-rule" aria-hidden="true"></div>
+              <p id="s4-address" class="venue-address"></p>
+
+              <div class="venue-actions">
+                <a id="s4-maps-link" class="paper-btn primary-btn" href="https://www.google.com/maps/search/?api=1&query=Mount+Lavinia+Hotel%2C+100+Hotel+Road%2C+Dehiwala-Mount+Lavinia" target="_blank" rel="noopener noreferrer">
+                  Open in Google Maps
+                </a>
+                <a id="s4-hotel-link" class="paper-btn secondary-btn" href="https://www.mountlaviniahotel.com/" target="_blank" rel="noopener noreferrer">
+                  Hotel website
+                </a>
+              </div>
+
+              <div class="foil-rule short" aria-hidden="true"></div>
+
+              <ul id="s4-notes" class="venue-notes"></ul>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- SPREAD 5: RSVP -->
+      <article id="spread-5" class="spread" data-spread="5" hidden aria-hidden="true">
+        <div class="stage" aria-hidden="true">
+          <div class="stage-room">
+            <div class="stage-backdrop">
+              <div class="emboss-frame"></div>
+            </div>
+            <div class="stage-floor"></div>
+            <div class="fold-crease"></div>
+            <div class="layers-mount">
+              <div class="popup-layer is-folded" data-depth="single">
+                <div class="layer-shadow"></div>
+                <img class="layer-img" src="assets/punkalasa.webp" alt="Pop-up auspicious Punkalasa ceremonial vessel">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="insert-panel" aria-labelledby="s5-heading">
+          <div class="insert-paper">
+            <div class="insert-inner">
+              <header class="insert-header">
+                <p id="s5-eyebrow" class="eyebrow">Reply Card</p>
+                <h2 id="s5-heading" class="spread-title">RSVP</h2>
+                <p id="s5-deadline" class="rsvp-deadline"></p>
+                <div class="foil-rule" aria-hidden="true"></div>
+              </header>
+
+              <form id="rsvp-form" class="rsvp-form" novalidate>
+                <div class="field-group">
+                  <label id="lbl-name" for="rsvp-name" class="field-label">Full Name</label>
+                  <input id="rsvp-name" name="name" type="text" class="field-input" autocomplete="name" required>
+                </div>
+
+                <fieldset class="field-group radio-fieldset">
+                  <legend id="lbl-attending" class="field-label">Attendance</legend>
+                  <div class="radio-row">
+                    <label class="radio-pill" for="rsvp-yes">
+                      <input id="rsvp-yes" name="attending" type="radio" value="yes">
+                      <span id="lbl-attending-yes">Joyfully accepts</span>
+                    </label>
+                    <label class="radio-pill" for="rsvp-no">
+                      <input id="rsvp-no" name="attending" type="radio" value="no">
+                      <span id="lbl-attending-no">Regretfully declines</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div id="rsvp-guests-wrap" class="field-group" hidden>
+                  <label id="lbl-guests" for="rsvp-guests" class="field-label">Number of Guests</label>
+                  <select id="rsvp-guests" name="guests" class="field-input">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                  </select>
+                </div>
+
+                <div class="field-group">
+                  <label id="lbl-dietary" for="rsvp-dietary" class="field-label">Dietary Needs (optional)</label>
+                  <input id="rsvp-dietary" name="dietary" type="text" class="field-input">
+                </div>
+
+                <div class="field-group checkbox-group">
+                  <label class="checkbox-label" for="rsvp-access">
+                    <input id="rsvp-access" name="access" type="checkbox">
+                    <span id="lbl-access">Reserved parking or step-free access needed</span>
+                  </label>
+                </div>
+
+                <div class="field-group">
+                  <label id="lbl-message" for="rsvp-message" class="field-label">Message to the Couple (optional)</label>
+                  <textarea id="rsvp-message" name="message" rows="2" class="field-input field-textarea"></textarea>
+                </div>
+
+                <p id="rsvp-error" class="rsvp-error" role="alert" aria-live="polite" hidden></p>
+
+                <div class="form-actions">
+                  <button id="rsvp-submit" type="submit" class="paper-btn primary-btn">Preview Reply Card</button>
+                </div>
+              </form>
+
+              <div id="rsvp-confirm" class="rsvp-confirm" hidden aria-live="polite">
+                <p id="confirm-title" class="confirm-title">Reply Card Preview</p>
+                <p id="confirm-demo-notice" class="confirm-demo-notice"></p>
+                <p id="confirm-summary" class="confirm-summary"></p>
+                <dl id="confirm-details" class="confirm-details"></dl>
+                <div class="form-actions">
+                  <button id="rsvp-edit-btn" type="button" class="paper-btn secondary-btn">Edit Reply</button>
+                </div>
+              </div>
+
+              <p id="s5-gift-line" class="gift-line"></p>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <footer id="footer-nav" class="footer-nav" aria-label="Invitation pages">
+      <button id="back-btn" type="button" class="nav-btn" aria-label="Previous page">
+        <span aria-hidden="true">&lsaquo;</span>
+        <span id="back-label">Back</span>
+      </button>
+
+      <div class="dots" role="tablist" aria-label="Spread selection">
+        <button type="button" class="dot" data-target="1" aria-label="Spread 1: Invitation"><span class="dot-pip" aria-hidden="true"></span></button>
+        <button type="button" class="dot" data-target="2" aria-label="Spread 2: Nekath"><span class="dot-pip" aria-hidden="true"></span></button>
+        <button type="button" class="dot" data-target="3" aria-label="Spread 3: The Day"><span class="dot-pip" aria-hidden="true"></span></button>
+        <button type="button" class="dot" data-target="4" aria-label="Spread 4: Venue"><span class="dot-pip" aria-hidden="true"></span></button>
+        <button type="button" class="dot" data-target="5" aria-label="Spread 5: RSVP"><span class="dot-pip" aria-hidden="true"></span></button>
+      </div>
+
+      <button id="next-btn" type="button" class="nav-btn" aria-label="Next page">
+        <span id="next-label">Next</span>
+        <span aria-hidden="true">&rsaquo;</span>
+      </button>
+    </footer>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

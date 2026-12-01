@@ -1,0 +1,368 @@
+{
+  "openingVideo": "",
+  "event": {
+    "monogram": "S | D",
+    "dateIso": "2028-03-04T09:47:00+05:30",
+    "ics": {
+      "uid": "sachini-dilan-20280304@paper-popup.local",
+      "dtStart": "20280304T083000",
+      "dtEnd": "20280304T160000",
+      "tzId": "Asia/Colombo",
+      "tzOffset": "+0530"
+    },
+    "links": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Mount+Lavinia+Hotel%2C+100+Hotel+Road%2C+Dehiwala-Mount+Lavinia",
+      "hotel": "https://www.mountlaviniahotel.com/"
+    }
+  },
+  "spreads": [
+    {
+      "id": "spread-1",
+      "number": 1,
+      "layers": [
+        {
+          "depth": "back",
+          "src": "assets/arch.webp",
+          "alt": {
+            "en": "Laser-cut Kandyan lotus arch paper backdrop",
+            "si": "කැටයම් කළ නෙළුම් මල් ආරුක්කු කඩදාසි පසුබිම"
+          }
+        },
+        {
+          "depth": "front",
+          "src": "assets/poruwa.webp",
+          "alt": {
+            "en": "Pop-up traditional Sri Lankan Poruwa ceremony structure",
+            "si": "සම්ප්‍රදායික ශ්‍රී ලාංකික පෝරුවේ කඩදාසි නිර්මාණය"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spread-2",
+      "number": 2,
+      "layers": [
+        {
+          "depth": "back",
+          "src": "assets/sunclock.webp",
+          "alt": {
+            "en": "Laser-cut celestial sun and auspicious time dial",
+            "si": "නැකැත් සූර්ය චක්‍ර කඩදාසි නිර්මාණය"
+          }
+        },
+        {
+          "depth": "front",
+          "src": "assets/lotus.webp",
+          "alt": {
+            "en": "Pop-up blooming lotus foreground",
+            "si": "පිපුණු නෙළුම් මල් කඩදාසි නිර්මාණය"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spread-3",
+      "number": 3,
+      "layers": [
+        {
+          "depth": "back",
+          "src": "assets/dancers.webp",
+          "alt": {
+            "en": "Laser-cut Kandyan ves dancers silhouette",
+            "si": "උඩරට වෙස් නැටුම් ශිල්පීන්ගේ කඩදාසි නිර්මාණය"
+          }
+        },
+        {
+          "depth": "front",
+          "src": "assets/drummers.webp",
+          "alt": {
+            "en": "Pop-up Kandyan Geta Bera drummers",
+            "si": "ගැටබෙර වාදකයන්ගේ කඩදාසි නිර්මාණය"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spread-4",
+      "number": 4,
+      "layers": [
+        {
+          "depth": "back",
+          "src": "assets/hotel.webp",
+          "alt": {
+            "en": "Laser-cut Mount Lavinia Hotel heritage facade",
+            "si": "මවුන්ට් ලැවීනියා හෝටලයේ කඩදාසි නිර්මාණය"
+          }
+        },
+        {
+          "depth": "front",
+          "src": "assets/waves.webp",
+          "alt": {
+            "en": "Pop-up coastal ocean waves and palm fronds",
+            "si": "මුහුදු රළ කඩදාසි නිර්මාණය"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spread-5",
+      "number": 5,
+      "layers": [
+        {
+          "depth": "single",
+          "src": "assets/punkalasa.webp",
+          "alt": {
+            "en": "Pop-up auspicious Punkalasa ceremonial vessel",
+            "si": "මංගල පුන්කලස කඩදාසි නිර්මාණය"
+          }
+        }
+      ]
+    }
+  ],
+  "i18n": {
+    "en": {
+      "langToggleLabel": "Switch language to Sinhala",
+      "cover": {
+        "imageAlt": "Closed ivory laser-cut wedding invitation tied with a Kandyan maroon ribbon",
+        "tapHint": "Tap the ribbon to open",
+        "openAria": "Open the wedding invitation",
+        "skip": "Skip"
+      },
+      "nav": {
+        "back": "Back",
+        "next": "Next",
+        "backAria": "Previous page",
+        "nextAria": "Next page",
+        "spreadLabels": [
+          "Invitation",
+          "Nekath",
+          "The Day",
+          "Venue",
+          "RSVP"
+        ]
+      },
+      "spread1": {
+        "eyebrow": "Wedding Invitation",
+        "heading": "Suba Mangalam",
+        "hosts": "Mr & Mrs Sunil Rathnayake of Kandy and Mr & Mrs Ananda Karunaratne of Gampaha request the pleasure of your company at the wedding of their daughter",
+        "bride": "Sachini",
+        "amp": "&",
+        "groomPrefix": "and son",
+        "groom": "Dilan",
+        "coupleFull": "Sachini Rathnayake & Dilan Karunaratne",
+        "dateVenue": "Saturday, 4 March 2028 · Mount Lavinia Hotel, Colombo",
+        "sampleNote": "Sample invitation — fictional couple"
+      },
+      "spread2": {
+        "eyebrow": "Auspicious Times",
+        "heading": "Nekath",
+        "poruwaLabel": "Poruwa Nekath",
+        "poruwaTime": "9:47 AM",
+        "goingAwayLabel": "Going-Away Nekath",
+        "goingAwayTime": "3:12 PM",
+        "countdownCaption": "Until the Poruwa Nekath",
+        "countdownArrived": "The auspicious hour has arrived.",
+        "units": {
+          "days": "Days",
+          "hours": "Hours",
+          "minutes": "Mins",
+          "seconds": "Secs"
+        },
+        "addCalendar": "Add to calendar",
+        "ics": {
+          "summary": "Wedding of Sachini & Dilan",
+          "location": "Mount Lavinia Hotel, 100 Hotel Road, Dehiwala-Mount Lavinia, Sri Lanka",
+          "description": "Wedding of Sachini Rathnayake & Dilan Karunaratne.\\nPoruwa Nekath: 9:47 AM\\nGoing-Away Nekath: 3:12 PM\\nGuests arrive from 8:30 AM."
+        }
+      },
+      "spread3": {
+        "eyebrow": "Order of the Day",
+        "heading": "The Day",
+        "schedule": [
+          { "time": "8:30 AM", "title": "Guests arrive" },
+          { "time": "9:15 AM", "title": "Groom's arrival with Kandyan drummers and ves dancers" },
+          { "time": "9:47 AM", "title": "Poruwa ceremony, Jayamangala Gatha sung by young girls of the family" },
+          { "time": "10:30 AM", "title": "Signing of the register" },
+          { "time": "12:30 PM", "title": "Wedding lunch" },
+          { "time": "3:12 PM", "title": "Going away" }
+        ],
+        "dressHeading": "Dress Code",
+        "dressText": "Ladies — Kandyan osariya or saree; Gentlemen — national dress or lounge suit."
+      },
+      "spread4": {
+        "eyebrow": "Celebration Venue",
+        "heading": "Mount Lavinia Hotel",
+        "address": "100 Hotel Road, Dehiwala-Mount Lavinia, Sri Lanka",
+        "mapsBtn": "Open in Google Maps",
+        "hotelBtn": "Hotel website",
+        "notes": [
+          "Need a reserved parking space or step-free access? Tell us on your RSVP.",
+          "Family abroad: a private live-stream link will be shared with confirmed guests."
+        ]
+      },
+      "spread5": {
+        "eyebrow": "Reply Card",
+        "heading": "RSVP",
+        "deadline": "Kindly reply by 5 February 2028",
+        "nameLabel": "Full Name",
+        "namePlaceholder": "e.g. Kasun Perera",
+        "attendingLabel": "Attendance",
+        "attendingYes": "Joyfully accepts",
+        "attendingNo": "Regretfully declines",
+        "guestsLabel": "Number of Guests",
+        "guestOptions": ["1 Guest", "2 Guests", "3 Guests", "4 Guests"],
+        "dietaryLabel": "Dietary Needs (optional)",
+        "dietaryPlaceholder": "Vegetarian, allergies, etc.",
+        "accessLabel": "Reserved parking or step-free access needed",
+        "messageLabel": "Message to the Couple (optional)",
+        "messagePlaceholder": "Warm wishes for Sachini & Dilan",
+        "submitBtn": "Preview Reply Card",
+        "giftLine": "Your blessings are our greatest gift.",
+        "validation": {
+          "missingName": "Please enter your name on the reply card.",
+          "missingAttending": "Please select whether you will be attending."
+        },
+        "confirm": {
+          "title": "Reply Card Preview",
+          "demoNotice": "This is a local demo preview — nothing was sent or stored.",
+          "acceptedSummary": "We look forward to celebrating with you.",
+          "declinedSummary": "You will be dearly missed on our special day.",
+          "fields": {
+            "name": "Guest",
+            "status": "Response",
+            "statusYes": "Joyfully accepts",
+            "statusNo": "Regretfully declines",
+            "guests": "Party size",
+            "dietary": "Dietary notes",
+            "access": "Access / Parking",
+            "accessYes": "Reserved parking / step-free access requested",
+            "message": "Wishes"
+          },
+          "editBtn": "Edit Reply"
+        }
+      }
+    },
+    "si": {
+      "langToggleLabel": "භාෂාව ඉංග්‍රීසි බවට මාරු කරන්න",
+      "cover": {
+        "imageAlt": "මෙරූන් පැහැති රිබනයකින් බැඳි සුබ මංගල ආරාධනා පත්‍රය",
+        "tapHint": "විවෘත කිරීමට රිබනය ස්පර්ශ කරන්න",
+        "openAria": "මංගල ආරාධනා පත්‍රය විවෘත කරන්න",
+        "skip": "මඟ හරින්න"
+      },
+      "nav": {
+        "back": "ආපසු",
+        "next": "ඊළඟ",
+        "backAria": "පෙර පිටුව",
+        "nextAria": "ඊළඟ පිටුව",
+        "spreadLabels": [
+          "ආරාධනාව",
+          "නැකැත්",
+          "වැඩසටහන",
+          "ස්ථානය",
+          "පිළිතුරු"
+        ]
+      },
+      "spread1": {
+        "eyebrow": "මංගල ආරාධනාව",
+        "heading": "සුබ මංගලම්",
+        "hosts": "මහනුවර සුනිල් රත්නායක මහතා හා මහත්මිය සහ ගම්පහ ආනන්ද කරුණාරත්න මහතා හා මහත්මිය, තම දියණිය",
+        "bride": "සචිනි",
+        "amp": "සහ",
+        "groomPrefix": "පුත්",
+        "groom": "දිලාන්",
+        "coupleFull": "සචිනි රත්නායක සහ දිලාන් කරුණාරත්න යුවළගේ විවාහ මංගල්‍යයට ඔබ සැමට සාදරයෙන් ආරාධනා කර සිටිති.",
+        "dateVenue": "2028 මාර්තු 4 වන සෙනසුරාදා · මවුන්ට් ලැවීනියා හෝටලය, කොළඹ",
+        "sampleNote": "නියැදි ආරාධනා පත්‍රය — කල්පිත යුවළකි"
+      },
+      "spread2": {
+        "eyebrow": "ශුභ මුහුර්තිය",
+        "heading": "නැකැත් වේලාවන්",
+        "poruwaLabel": "පෝරුවේ චාරිත්‍ර නැකැත",
+        "poruwaTime": "පෙ.ව. 9:47",
+        "goingAwayLabel": "පිටත්ව යෑමේ නැකැත",
+        "goingAwayTime": "ප.ව. 3:12",
+        "countdownCaption": "පෝරුවේ නැකැත දක්වා",
+        "countdownArrived": "ශුභ මුහුර්තිය උදා වී ඇත.",
+        "units": {
+          "days": "දින",
+          "hours": "පැය",
+          "minutes": "මිනිත්තු",
+          "seconds": "තත්පර"
+        },
+        "addCalendar": "දින දසුනට එක් කරන්න",
+        "ics": {
+          "summary": "සචිනි සහ දිලාන් විවාහ මංගල්‍යය",
+          "location": "Mount Lavinia Hotel, 100 Hotel Road, Dehiwala-Mount Lavinia, Sri Lanka",
+          "description": "සචිනි රත්නායක සහ දිලාන් කරුණාරත්න විවාහ මංගල්‍යය.\\nපෝරුවේ නැකැත: පෙ.ව. 9:47\\nපිටත්ව යෑමේ නැකැත: ප.ව. 3:12\\nපෙ.ව. 8:30 සිට ආරාධිතයන් පැමිණීම."
+        }
+      },
+      "spread3": {
+        "eyebrow": "දවසේ පෙළගැස්ම",
+        "heading": "මංගල දිනය",
+        "schedule": [
+          { "time": "පෙ.ව. 8:30", "title": "ආරාධිතයන් පැමිණීම" },
+          { "time": "පෙ.ව. 9:15", "title": "මනාලයා උඩරට හේවිසි හා වෙස් නැටුම් කණ්ඩායම සමඟ පැමිණීම" },
+          { "time": "පෙ.ව. 9:47", "title": "පෝරුවේ චාරිත්‍ර සහ පවුලේ දියණියන් විසින් ජයමංගල ගාථා ගායනා කිරීම" },
+          { "time": "පෙ.ව. 10:30", "title": "විවාහ ලියාපදිංචිය" },
+          { "time": "ප.ව. 12:30", "title": "මංගල දිවා භෝජනය" },
+          { "time": "ප.ව. 3:12", "title": "පිටත්ව යෑම" }
+        ],
+        "dressHeading": "ඇඳුම් පැළඳුම්",
+        "dressText": "කාන්තාවන් — උඩරට ඔසරිය හෝ සාරිය; පිරිමි — ජාතික ඇඳුම හෝ යුරෝපීය ඇඳුම."
+      },
+      "spread4": {
+        "eyebrow": "මංගල උත්සව ස්ථානය",
+        "heading": "මවුන්ට් ලැවීනියා හෝටලය",
+        "address": "100 හෝටල් පාර, දෙහිවල-ගල්කිස්ස, ශ්‍රී ලංකාව",
+        "mapsBtn": "Google සිතියමේ විවෘත කරන්න",
+        "hotelBtn": "හෝටල් වෙබ් අඩවිය",
+        "notes": [
+          "වෙන් කළ රථගාල් ඉඩක් හෝ පියගැට රහිත ප්‍රවේශයක් අවශ්‍යද? ඔබගේ පිළිතුරු පතෙහි සඳහන් කරන්න.",
+          "විදේශගත පවුලේ සැමට: පැමිණීම තහවුරු කළ ආරාධිතයන් වෙත පෞද්ගලික සජීවී විකාශන සබැඳියක් ලබා දෙනු ඇත."
+        ]
+      },
+      "spread5": {
+        "eyebrow": "පිළිතුරු පත",
+        "heading": "පැමිණීම තහවුරු කරන්න",
+        "deadline": "කරුණාකර 2028 පෙබරවාරි 5 දිනට පෙර දන්වන්න",
+        "nameLabel": "සම්පූර්ණ නම",
+        "namePlaceholder": "උදා. කසුන් පෙරේරා",
+        "attendingLabel": "සහභාගීත්වය",
+        "attendingYes": "සතුටින් සහභාගී වෙමි",
+        "attendingNo": "කනගාටුවෙන් නොපැමිණෙමි",
+        "guestsLabel": "අමුත්තන් සංඛ්‍යාව",
+        "guestOptions": ["අමුත්තන් 1", "අමුත්තන් 2", "අමුත්තන් 3", "අමුත්තන් 4"],
+        "dietaryLabel": "ආහාර විශේෂතා (අත්‍යවශ්‍ය නොවේ)",
+        "dietaryPlaceholder": "නිර්මාංශ, ආසාත්මිකතා ආදිය",
+        "accessLabel": "වෙන් කළ රථගාලක් හෝ පියගැට රහිත ප්‍රවේශයක් අවශ්‍යයි",
+        "messageLabel": "යුවළ වෙත සුබ පැතුමක් (අත්‍යවශ්‍ය නොවේ)",
+        "messagePlaceholder": "සචිනි සහ දිලාන් වෙත ආශිර්වාද",
+        "submitBtn": "පිළිතුරු පත බලන්න",
+        "giftLine": "ඔබගේ ආශිර්වාදය අපට ලැබෙන උතුම්ම තිළිණයයි.",
+        "validation": {
+          "missingName": "කරුණාකර ඔබගේ නම සඳහන් කරන්න.",
+          "missingAttending": "කරුණාකර ඔබ සහභාගී වන්නේද නැද්ද යන්න තෝරන්න."
+        },
+        "confirm": {
+          "title": "පිළිතුරු පත්‍ර පෙරදසුන",
+          "demoNotice": "මෙය නියැදි පෙරදසුනක් පමණි — කිසිදු දත්තයක් යවා හෝ ගබඩා කර නොමැත.",
+          "acceptedSummary": "ඔබ සමඟ මෙම සුබ දවස සැමරීමට අපි සතුටින් බලා සිටිමු.",
+          "declinedSummary": "ඔබගේ ආශිර්වාදය අපට සැමදා ශක්තියකි.",
+          "fields": {
+            "name": "ආරාධිතයා",
+            "status": "පිළිතුර",
+            "statusYes": "සතුටින් සහභාගී වෙමි",
+            "statusNo": "කනගාටුවෙන් නොපැමිණෙමි",
+            "guests": "සංඛ්‍යාව",
+            "dietary": "ආහාර විශේෂතා",
+            "access": "රථගාල් / ප්‍රවේශ",
+            "accessYes": "වෙන් කළ රථගාලක් හෝ පියගැට රහිත ප්‍රවේශයක් අවශ්‍යයි",
+            "message": "සුබ පැතුම"
+          },
+          "editBtn": "පිළිතුර වෙනස් කරන්න"
+        }
+      }
+    }
+  }
+}
