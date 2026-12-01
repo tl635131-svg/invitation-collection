@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Invitation Collection · Digital Invitations</title>
+<meta name="description" content="A curated collection of luxury digital wedding and celebration invitations.">
+<meta name="theme-color" content="#14110f">
+<meta property="og:title" content="The Invitation Collection">
+<meta property="og:description" content="Browse luxury digital wedding & celebration invitations.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b1714;--muted:#7a6f64;--line:#e7dfd3;--bg:#faf7f2;--gold:#a8834a;--dark:#14110f;--good:#2f7a52;--bad:#b4473a}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;padding-bottom:90px}
+.hero{background:radial-gradient(120% 140% at 50% 0%,#2a221b 0%,var(--dark) 70%);color:#f4ede2;text-align:center;padding:56px 20px 44px}
+.eyebrow{letter-spacing:.32em;font-size:11px;text-transform:uppercase;color:#cbb08a}
+.hero h1{font:600 clamp(34px,7vw,58px)/1.05 'Cormorant Garamond',Georgia,serif;margin:14px 0 10px}
+.hero p{max-width:520px;margin:0 auto;color:#cfc4b5;font-size:15px}
+.rule{width:64px;height:1px;background:#cbb08a;margin:22px auto 0}
+.bar{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1180px;margin:auto;padding:12px 16px;display:flex;flex-direction:column;gap:10px}
+.search{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;outline:none}
+.search:focus{border-color:var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:500 13px Inter,sans-serif;color:var(--ink);cursor:pointer}
+.chip.on{background:var(--dark);border-color:var(--dark);color:#f4ede2}
+.chip small{opacity:.6;margin-left:4px}
+main{max-width:1180px;margin:auto;padding:22px 16px}
+.sec{font:600 26px 'Cormorant Garamond',Georgia,serif;margin:26px 0 14px;display:flex;align-items:baseline;gap:10px}
+.sec span{font:500 12px Inter;color:var(--muted);letter-spacing:.08em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px}}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(40,28,15,.10)}
+.card.good{outline:2px solid var(--good)}.card.bad{outline:2px solid var(--bad);opacity:.7}
+.thumb{position:relative;display:block;aspect-ratio:2/3;background:#eee6da;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.04)}
+.num{position:absolute;top:8px;left:8px;background:rgba(20,17,15,.72);color:#f4ede2;font:600 11px Inter;padding:3px 8px;border-radius:999px}
+.view{position:absolute;inset:auto 8px 8px 8px;background:rgba(20,17,15,.82);color:#fff;text-align:center;font:600 12px Inter;padding:8px;border-radius:8px;letter-spacing:.04em}
+.meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.t{font:600 17px/1.2 'Cormorant Garamond',Georgia,serif}
+.vote{display:flex;gap:6px;margin-top:auto}
+.vote button{flex:1;border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 4px;font:600 12px Inter;cursor:pointer;color:var(--ink)}
+.vote .g.on{background:var(--good);border-color:var(--good);color:#fff}.vote .b.on{background:var(--bad);border-color:var(--bad);color:#fff}
+.foot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--dark);color:#f4ede2;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;justify-content:space-between}
+.foot .c{font-size:13px;color:#cfc4b5}.foot b{color:#fff}
+.send{background:#cbb08a;color:var(--dark);border:0;border-radius:10px;padding:11px 18px;font:600 14px Inter;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:#fff;color:var(--ink);border:1px solid var(--line);padding:10px 16px;border-radius:10px;font-size:13px;box-shadow:0 8px 20px rgba(0,0,0,.12);opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">Digital Invitation Studio</div>
+  <h1>The Invitation Collection</h1>
+  <p>Tap any design to open the live invitation. Mark your favourites with ♥ or ✕, then send your picks.</p>
+  <div class="rule"></div>
+</header>
+<div class="bar"><div class="bar-in">
+  <input class="search" id="q" type="search" placeholder="Search by name, couple or theme…" aria-label="Search invitations">
+  <div class="chips" id="chips"></div>
+</div></div>
+<main id="list"></main>
+<div class="foot"><div class="c"><b id="ng">0</b> liked · <b id="nb">0</b> rejected · <span id="nt"></span> designs</div><button class="send" id="send">Send my picks</button></div>
+<div class="toast" id="toast"></div>
+<script>
+const GROUPS=[
+ ['Studio Collection (Local)','Signature Sri Lankan'],
+ ['GitHub Pages','Signature Sri Lankan'],
+ ['ChatGPT Sites · Wedding & Romantic','Weddings'],
+ ['GitHub Gists · Wedding Series','Weddings'],
+ ['GitHub Gists · Dear Revel Cultural','Cultural Weddings'],
+ ['ChatGPT Sites · Festive & Seasonal','Festive & Seasonal'],
+ ['GitHub Gists · Christmas Cards','Festive & Seasonal'],
+ ['ChatGPT Sites · Birthday, Corporate & Tests','Birthdays & Events'],
+ ['GitHub Gists · Birthday & Other','Birthdays & Events']];
+const MAP=Object.fromEntries(GROUPS);const ORDER=[...new Set(GROUPS.map(g=>g[1]))];
+const clean=t=>t.replace(/\s*\((GitHub Pages)\)/,'').replace(/\s*[·—-]\s*(DearRevel )?TEST\b.*$/i,'').replace(/^(TEST PREVIEW|DearRevel TEST)\s*·\s*/i,'').replace(/^W\d+\s+/,'').replace(/^DearRevel\s*·\s*/,'').replace(/\s*·\s*DearRevel$/,'').trim();
+let items=[],filter='All',q='',votes=JSON.parse(localStorage.getItem('picks')||'{}');
+const $=s=>document.querySelector(s);
+function save(){localStorage.setItem('picks',JSON.stringify(votes));counts()}
+function counts(){const v=Object.values(votes);$('#ng').textContent=v.filter(x=>x=='g').length;$('#nb').textContent=v.filter(x=>x=='b').length;$('#nt').textContent=items.length}
+function chips(){const c={All:items.length};items.forEach(i=>c[i.group]=(c[i.group]||0)+1);
+ $('#chips').innerHTML=['All',...ORDER].filter(k=>c[k]).map(k=>`<button class="chip${k==filter?' on':''}" data-k="${k}">${k}<small>${c[k]}</small></button>`).join('')}
+function render(){const list=$('#list');list.innerHTML='';let shown=0;
+ for(const g of ORDER){if(filter!='All'&&filter!=g)continue;
+  const arr=items.filter(i=>i.group==g&&(!q||i.name.toLowerCase().includes(q)));if(!arr.length)continue;shown+=arr.length;
+  const h=document.createElement('h2');h.className='sec';h.innerHTML=`${g}<span>${arr.length} DESIGNS</span>`;list.appendChild(h);
+  const grid=document.createElement('div');grid.className='grid';
+  for(const i of arr){const v=votes[i.key]||'';const el=document.createElement('article');el.className='card'+(v=='g'?' good':v=='b'?' bad':'');
+   el.innerHTML=`<a class="thumb" href="${i.url}" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="thumbs/${i.key}.webp" alt=""><span class="num">#${i.n}</span><span class="view">Open invitation ↗</span></a>
+   <div class="meta"><div class="t"></div><div class="vote"><button class="g${v=='g'?' on':''}">♥ Like</button><button class="b${v=='b'?' on':''}">✕ Skip</button></div></div>`;
+   el.querySelector('.t').textContent=i.name;el.querySelector('img').onerror=e=>e.target.remove();
+   el.querySelector('.g').onclick=()=>{votes[i.key]=v=='g'?undefined:'g';if(!votes[i.key])delete votes[i.key];save();render()};
+   el.querySelector('.b').onclick=()=>{votes[i.key]=v=='b'?undefined:'b';if(!votes[i.key])delete votes[i.key];save();render()};
+   grid.appendChild(el)}
+  list.appendChild(grid)}
+ if(!shown)list.innerHTML='<p class="empty">No invitations match your search.</p>'}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)}
+$('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.k;chips();render();window.scrollTo({top:$('.bar').offsetTop,behavior:'smooth'})};
+$('#q').oninput=e=>{q=e.target.value.trim().toLowerCase();render()};
+$('#send').onclick=async()=>{const pick=t=>items.filter(i=>votes[i.key]==t).map(i=>`#${i.n} ${i.name}`);
+ const g=pick('g'),b=pick('b');if(!g.length&&!b.length){toast('Tap ♥ Like or ✕ Skip on a few designs first');return}
+ const text=`My invitation picks\n\nLIKED (${g.length}):\n${g.join('\n')||'-'}\n\nSKIPPED (${b.length}):\n${b.join('\n')||'-'}`;
+ if(navigator.share){try{await navigator.share({title:'My invitation picks',text});return}catch(e){if(e.name=='AbortError')return}}
+ try{await navigator.clipboard.writeText(text);toast('Picks copied — paste them into WhatsApp or Telegram')}catch{prompt('Copy your picks:',text)}};
+fetch('catalog.json').then(r=>r.json()).then(d=>{items=d.map(i=>({...i,group:MAP[i.category]||'Weddings',name:clean(i.title)}));
+ items.sort((a,b)=>ORDER.indexOf(a.group)-ORDER.indexOf(b.group));items.forEach((i,k)=>i.n=k+1);counts();chips();render()});
+</script>
+</body>
+</html>
