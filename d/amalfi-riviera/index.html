@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Isabella &amp; Luca · Ravello · 12.06.2027</title>
+<meta name="description" content="Isabella Rossi &amp; Luca Moretti are getting married at Villa Cimbrone, Ravello — 12 June 2027" />
+<link rel="icon" href="assets/wax-stamp.webp" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500;1,600&family=Italiana&family=Caveat:wght@500;700&family=Jost:wght@300;400;500;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ PARCEL OPENING ============ -->
+<div id="parcel" class="parcel" data-stage="closed">
+  <div class="parcel-frame">
+    <img class="parcel-poster" src="assets/parcel.webp" alt="Vintage airmail parcel tied with a cobalt ribbon" />
+    <video id="parcelVideo" class="parcel-video" playsinline muted preload="auto" poster="assets/parcel.webp" data-src="assets/parcel-opening.mp4"></video>
+    <div class="parcel-tag">
+      <span class="t" data-en="Special delivery · Posta speciale" data-it="Posta speciale · Special delivery">Special delivery · Posta speciale</span>
+      <b>Isabella &amp; Luca</b>
+    </div>
+    <button id="bowBtn" class="bow-hotspot" aria-label="Untie the ribbon to open"><i></i><i></i></button>
+    <p class="parcel-hint t" data-en="Tap the ribbon to untie" data-it="Tocca il nastro per aprire">Tap the ribbon to untie</p>
+  </div>
+</div>
+
+<!-- ============ WORLD ============ -->
+<div id="world" class="world">
+  <div class="tile-strip top" aria-hidden="true"></div>
+  <div class="sunleak" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span class="mono-badge">I <em>&amp;</em> L</span>
+    <div class="top-ctrls">
+      <button id="langBtn" class="chip" aria-label="Switch language"><span class="l-it">IT</span><span class="l-en">EN</span></button>
+      <button id="musicBtn" class="chip round" aria-label="Toggle music" data-on="0">♫</button>
+      <button id="replayBtn" class="chip round" aria-label="Replay opening">↺</button>
+    </div>
+  </header>
+
+  <main id="track" class="track" aria-label="Postcards — swipe sideways">
+
+    <!-- 1 HERO / DIORAMA -->
+    <article class="pc" id="p1" data-name="Benvenuti">
+      <div class="pc-inner">
+        <section class="face front hero">
+          <div class="diorama" id="diorama">
+            <img class="lyr sky" src="assets/sea-sky.webp" alt="" data-depth="6" />
+            <img class="lyr cliff" src="assets/cliff-villa.webp" alt="Ravello villa on the cliffs" data-depth="16" />
+            <button class="lyr branch-btn" id="branch" data-depth="30" aria-label="Shake the lemon branch"><img src="assets/lemon-branch.webp" alt="Lemon branch" /></button>
+          </div>
+          <div class="hero-copy">
+            <p class="kicker t" data-en="Together with their families" data-it="Insieme alle loro famiglie">Together with their families</p>
+            <h1 class="hero-names"><span>Isabella</span><i>&amp;</i><span>Luca</span></h1>
+            <p class="hero-date t" data-en="12 June 2027 · Ravello, Amalfi Coast" data-it="12 giugno 2027 · Ravello, Costiera Amalfitana">12 June 2027 · Ravello, Amalfi Coast</p>
+          </div>
+          <p class="hint-chip t" id="lemonHint" data-en="🍋 Tap the branch · tilt to explore" data-it="🍋 Tocca il ramo · inclina per esplorare">🍋 Tap the branch · tilt to explore</p>
+          <button class="turn" aria-label="Turn the postcard over">↻</button>
+        </section>
+        <section class="face back">
+          <div class="pc-back-grid">
+            <div class="stamp-box"><div class="stamp"><img src="assets/tile.webp" alt="" /></div><div class="postmark">RAVELLO<br /><b>12·06·27</b><br />AMALFI</div></div>
+            <p class="hand t" data-en="Carissimi,<br/>after five summers of lemon granita, ferry rides and sunsets, we are saying <b>yes</b> on the cliffs where we first met. Come and celebrate with us!<br/><span class='sig'>— Isabella &amp; Luca</span>" data-it="Carissimi,<br/>dopo cinque estati di granite al limone, traghetti e tramonti, diremo <b>sì</b> sulle scogliere dove ci siamo conosciuti. Venite a festeggiare con noi!<br/><span class='sig'>— Isabella &amp; Luca</span>">Carissimi,<br/>after five summers of lemon granita, ferry rides and sunsets, we are saying <b>yes</b> on the cliffs where we first met. Come and celebrate with us!<br/><span class='sig'>— Isabella &amp; Luca</span></p>
+            <div class="addr"><span class="t" data-en="To our dearest friends &amp; family" data-it="Ai nostri cari amici e famiglia">To our dearest friends &amp; family</span><span>Isabella Rossi &amp; Luca Moretti</span><span class="t" data-en="request the pleasure of your company" data-it="sono lieti di invitarvi">request the pleasure of your company</span></div>
+          </div>
+          <button class="turn" aria-label="Turn the postcard back">↻</button>
+        </section>
+      </div>
+    </article>
+
+    <!-- 2 DEPARTURE BOARD -->
+    <article class="pc" id="p2" data-name="Partenze">
+      <div class="pc-inner">
+        <section class="face front board-face">
+          <p class="label t" data-en="Departures" data-it="Partenze">Departures</p>
+          <div class="board" id="board">
+            <div class="row"><span class="cap t" data-en="Destination" data-it="Destinazione">Destination</span><span class="flaps" data-text="RAVELLO"></span></div>
+            <div class="row"><span class="cap t" data-en="Date" data-it="Data">Date</span><span class="flaps" data-text="12 JUN 27" data-it-text="12 GIU 27"></span></div>
+            <div class="row"><span class="cap t" data-en="Boarding" data-it="Imbarco">Boarding</span><span class="flaps" data-text="16:30"></span></div>
+            <div class="row"><span class="cap t" data-en="Gate" data-it="Gate">Gate</span><span class="flaps" data-text="TERRAZZA"></span></div>
+            <div class="row"><span class="cap t" data-en="Status" data-it="Stato">Status</span><span class="flaps status" data-text="ON TIME" data-it-text="IN ORARIO"></span></div>
+          </div>
+          <p class="label small t" data-en="Time until we say sì" data-it="Mancano al nostro sì">Time until we say sì</p>
+          <div class="countdown" id="countdown">
+            <div><span class="flaps cd" data-text="000"></span><small class="t" data-en="days" data-it="giorni">days</small></div>
+            <div><span class="flaps cd" data-text="00"></span><small class="t" data-en="hrs" data-it="ore">hrs</small></div>
+            <div><span class="flaps cd" data-text="00"></span><small class="t" data-en="min" data-it="min">min</small></div>
+            <div><span class="flaps cd" data-text="00"></span><small class="t" data-en="sec" data-it="sec">sec</small></div>
+          </div>
+          <button class="btn" id="icsBtn"><span class="t" data-en="Add to calendar" data-it="Aggiungi al calendario">Add to calendar</span></button>
+          <button class="turn" aria-label="Turn the postcard over">↻</button>
+        </section>
+        <section class="face back">
+          <div class="pc-back-grid">
+            <div class="stamp-box"><div class="stamp alt"><img src="assets/lemon.webp" alt="" /></div><div class="postmark">POSITANO<br /><b>12·06·27</b><br />SA</div></div>
+            <p class="hand t" data-en="The ceremony begins at <b>16:30</b> on the Terrace of Infinity. The sun sets over the Gulf of Salerno at <b>20:31</b> — we've planned the toast for exactly then." data-it="La cerimonia inizia alle <b>16:30</b> sulla Terrazza dell'Infinito. Il sole tramonta sul Golfo di Salerno alle <b>20:31</b> — il brindisi sarà proprio allora.">The ceremony begins at <b>16:30</b> on the Terrace of Infinity. The sun sets over the Gulf of Salerno at <b>20:31</b> — we've planned the toast for exactly then.</p>
+          </div>
+          <button class="turn" aria-label="Turn the postcard back">↻</button>
+        </section>
+      </div>
+    </article>
+
+    <!-- 3 POLAROID VENUE -->
+    <article class="pc" id="p3" data-name="Villa">
+      <div class="pc-inner">
+        <section class="face front venue-face">
+          <p class="label t" data-en="The venue" data-it="Il luogo">The venue</p>
+          <div class="polaroid" id="polaroid" role="button" tabindex="0" aria-label="Press and hold to develop the photo">
+            <div class="photo"><img src="assets/terrace.webp" alt="The Terrace of Infinity at Villa Cimbrone" /><div class="haze"></div><div class="dev-ring"><span></span></div></div>
+            <p class="caption">Villa Cimbrone · Ravello</p>
+          </div>
+          <p class="hint-chip inline t" id="devHint" data-en="Press &amp; hold the photo to develop it" data-it="Tieni premuta la foto per svilupparla">Press &amp; hold the photo to develop it</p>
+          <div class="venue-info">
+            <p class="v-title t" data-en="Terrace of Infinity" data-it="Terrazza dell'Infinito">Terrace of Infinity</p>
+            <p class="v-addr">Via Santa Chiara 26, 84010 Ravello SA</p>
+          </div>
+          <button class="turn" aria-label="Turn the postcard over">↻</button>
+        </section>
+        <section class="face back">
+          <div class="pc-back-grid">
+            <div class="stamp-box"><div class="stamp"><img src="assets/terrace.webp" alt="" /></div><div class="postmark">RAVELLO<br /><b>VILLA</b><br />CIMBRONE</div></div>
+            <p class="hand t" data-en="Ravello is car-free at the top — a private shuttle leaves <b>Amalfi harbour at 15:30</b> and returns after midnight. The last stretch is a ten-minute stroll through the villa gardens." data-it="Ravello è pedonale in cima — una navetta privata parte dal <b>porto di Amalfi alle 15:30</b> e rientra dopo mezzanotte. L'ultimo tratto è una passeggiata di dieci minuti nei giardini.">Ravello is car-free at the top — a private shuttle leaves <b>Amalfi harbour at 15:30</b> and returns after midnight. The last stretch is a ten-minute stroll through the villa gardens.</p>
+            <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Villa+Cimbrone+Ravello"><span class="t" data-en="Open in Maps" data-it="Apri in Mappe">Open in Maps</span></a>
+          </div>
+          <button class="turn" aria-label="Turn the postcard back">↻</button>
+        </section>
+      </div>
+    </article>
+
+    <!-- 4 JOURNEY MAP -->
+    <article class="pc" id="p4" data-name="Viaggio">
+      <div class="pc-inner">
+        <section class="face front map-face">
+          <p class="label t" data-en="Your journey" data-it="Il vostro viaggio">Your journey</p>
+          <div class="map" id="map">
+            <img src="assets/map.webp" alt="Painted map of the Amalfi coast" />
+            <svg viewBox="0 0 1400 788" preserveAspectRatio="none" aria-hidden="true">
+              <path id="route" class="route" d="M200,300 C230,360 330,500 410,510 S600,470 640,460 S760,430 780,424 C840,430 880,450 920,444 S1030,412 1060,410 S1110,402 1130,400" />
+              <circle class="traveller" r="13"><animateMotion id="travelAnim" dur="6s" begin="indefinite" fill="freeze" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#route" /></animateMotion></circle>
+            </svg>
+            <span class="pin" style="--x:14.3%;--y:29.2%;--d:.3s"><b>Positano</b></span>
+            <span class="pin" style="--x:54.3%;--y:41.9%;--d:2.4s"><b>Amalfi</b></span>
+            <span class="pin heart" style="--x:80.7%;--y:50.8%;--d:5.6s"><b>Ravello ♥</b></span>
+          </div>
+          <ol class="legs">
+            <li><b>NAP</b><span class="t" data-en="Fly into Naples · 75 min transfer" data-it="Volo su Napoli · transfer di 75 min">Fly into Naples · 75 min transfer</span></li>
+            <li><b>⛴</b><span class="t" data-en="Ferry Positano → Amalfi · 25 min" data-it="Traghetto Positano → Amalfi · 25 min">Ferry Positano → Amalfi · 25 min</span></li>
+            <li><b>🚐</b><span class="t" data-en="Shuttle Amalfi → Ravello · 15:30" data-it="Navetta Amalfi → Ravello · 15:30">Shuttle Amalfi → Ravello · 15:30</span></li>
+          </ol>
+          <button class="turn" aria-label="Turn the postcard over">↻</button>
+        </section>
+        <section class="face back">
+          <div class="pc-back-grid">
+            <div class="stamp-box"><div class="stamp alt"><img src="assets/map.webp" alt="" /></div><div class="postmark">AMALFI<br /><b>PORTO</b><br />SA</div></div>
+            <p class="hand t" data-en="Where to stay: <b>Hotel Rufolo</b> and <b>Palazzo Avino</b> in Ravello hold rooms for us until 1 March — mention <i>Rossi-Moretti</i>. Arriving early? Take the Path of the Gods on Friday morning with us." data-it="Dove dormire: <b>Hotel Rufolo</b> e <b>Palazzo Avino</b> a Ravello tengono camere per noi fino al 1° marzo — citate <i>Rossi-Moretti</i>. Arrivate prima? Venerdì mattina camminiamo insieme sul Sentiero degli Dei.">Where to stay: <b>Hotel Rufolo</b> and <b>Palazzo Avino</b> in Ravello hold rooms for us until 1 March — mention <i>Rossi-Moretti</i>. Arriving early? Take the Path of the Gods on Friday morning with us.</p>
+          </div>
+          <button class="turn" aria-label="Turn the postcard back">↻</button>
+        </section>
+      </div>
+    </article>
+
+    <!-- 5 PROGRAMMA + GRAMOPHONE -->
+    <article class="pc" id="p5" data-name="Programma">
+      <div class="pc-inner">
+        <section class="face front prog-face">
+          <button class="gramophone" id="gramophone" aria-label="Play the gramophone">
+            <img src="assets/gramophone.webp" alt="Antique gramophone" />
+            <span class="notes" aria-hidden="true"><i>♪</i><i>♫</i><i>♪</i><i>♬</i></span>
+          </button>
+          <p class="hint-chip inline t" id="gramHint" data-en="Wind up the gramophone ♫" data-it="Carica il grammofono ♫">Wind up the gramophone ♫</p>
+          <p class="label t" data-en="Il programma" data-it="Il programma">Il programma</p>
+          <ul class="prog">
+            <li><time>16:30</time><span class="t" data-en="Ceremony on the terrace" data-it="Cerimonia sulla terrazza">Ceremony on the terrace</span></li>
+            <li><time>17:30</time><span class="t" data-en="Limoncello spritz &amp; canapés in the rose garden" data-it="Limoncello spritz e stuzzichini nel roseto">Limoncello spritz &amp; canapés in the rose garden</span></li>
+            <li><time>20:31</time><span class="t" data-en="Sunset toast" data-it="Brindisi al tramonto">Sunset toast</span></li>
+            <li><time>21:00</time><span class="t" data-en="Dinner under the pergola" data-it="Cena sotto il pergolato">Dinner under the pergola</span></li>
+            <li><time>23:00</time><span class="t" data-en="Dancing · tarantella at midnight" data-it="Balli · tarantella a mezzanotte">Dancing · tarantella at midnight</span></li>
+          </ul>
+          <button class="turn" aria-label="Turn the postcard over">↻</button>
+        </section>
+        <section class="face back">
+          <div class="pc-back-grid">
+            <div class="stamp-box"><div class="stamp"><img src="assets/gramophone.webp" alt="" /></div><div class="postmark">MUSICA<br /><b>23:00</b><br />BALLO</div></div>
+            <p class="hand t" data-en="Our band plays everything from Dean Martin to Daft Punk. Tell us the one song that will get you dancing — there's a space for it on your boarding pass." data-it="La nostra band suona di tutto, da Dean Martin ai Daft Punk. Diteci la canzone che vi farà ballare — c'è spazio sulla vostra carta d'imbarco.">Our band plays everything from Dean Martin to Daft Punk. Tell us the one song that will get you dancing — there's a space for it on your boarding pass.</p>
+          </div>
+          <button class="turn" aria-label="Turn the postcard back">↻</button>
+        </section>
+      </div>
+    </article>
+
+    <!-- 6 DRESS CODE POP-UP -->
+    <article class="pc" id="p6" data-name="Dress code">
+      <div class="pc-inner">
+        <section class="face front dress-face">
+          <p class="label t" data-en="Dress code" data-it="Dress code">Dress code</p>
+          <h2 class="script-h">Riviera chic</h2>
+          <div class="popup" id="popup">
+            <div class="fold-floor"></div>
+            <img class="pop her" src="assets/attire-her.webp" alt="Lemon silk dress and straw hat" />
+            <img class="pop him" src="assets/attire-him.webp" alt="Sand linen suit" />
+          </div>
+          <div class="dress-notes">
+            <p><b class="t" data-en="For her" data-it="Per lei">For her</b><span class="t" data-en="Flowing silks, sun hats, citrus &amp; sea tones" data-it="Sete leggere, cappelli, toni agrumi e mare">Flowing silks, sun hats, citrus &amp; sea tones</span></p>
+            <p><b class="t" data-en="For him" data-it="Per lui">For him</b><span class="t" data-en="Linen suits, no tie needed, loafers" data-it="Abiti in lino, niente cravatta, mocassini">Linen suits, no tie needed, loafers</span></p>
+          </div>
+          <button class="turn" aria-label="Turn the postcard over">↻</button>
+        </section>
+        <section class="face back">
+          <div class="pc-back-grid">
+            <div class="stamp-box"><div class="stamp alt"><img src="assets/attire-her.webp" alt="" /></div><div class="postmark">GIUGNO<br /><b>27°C</b><br />SOLE</div></div>
+            <p class="hand t" data-en="Expect 27°C and a sea breeze after dark — bring a light shawl. The villa paths are old stone: block heels or flats will thank you." data-it="Previsti 27°C e brezza marina la sera — portate uno scialle leggero. I vialetti sono in pietra antica: meglio tacchi larghi o scarpe basse.">Expect 27°C and a sea breeze after dark — bring a light shawl. The villa paths are old stone: block heels or flats will thank you.</p>
+          </div>
+          <button class="turn" aria-label="Turn the postcard back">↻</button>
+        </section>
+      </div>
+    </article>
+
+    <!-- 7 BOARDING PASS RSVP -->
+    <article class="pc" id="p7" data-name="RSVP">
+      <div class="pc-inner">
+        <section class="face front rsvp-face">
+          <form class="pass" id="pass" novalidate>
+            <div class="pass-head"><span class="air">AIRMAIL · PAR AVION</span><span class="t" data-en="Boarding pass" data-it="Carta d'imbarco">Boarding pass</span></div>
+            <div class="pass-route"><div><b>YOU</b><small class="t" data-en="wherever you are" data-it="ovunque siate">wherever you are</small></div><span class="plane">✈</span><div><b>RAV</b><small>Ravello</small></div></div>
+            <label class="fld"><span class="t" data-en="Passenger name" data-it="Nome del passeggero">Passenger name</span><input name="name" autocomplete="name" placeholder="Name Surname" /></label>
+            <div class="seg">
+              <label><input type="radio" name="attend" value="yes" checked /><span class="t" data-en="Joyfully boarding" data-it="Ci saremo!">Joyfully boarding</span></label>
+              <label><input type="radio" name="attend" value="no" /><span class="t" data-en="Sadly grounded" data-it="Purtroppo no">Sadly grounded</span></label>
+            </div>
+            <div class="pass-grid">
+              <div class="fld"><span class="t" data-en="Seats" data-it="Posti">Seats</span><div class="stepper"><button type="button" data-d="-1">−</button><b id="seats">1</b><button type="button" data-d="1">+</button></div></div>
+              <label class="fld"><span class="t" data-en="Menu" data-it="Menù">Menu</span><select name="meal"><option value="Fish">Pesce · Fish</option><option value="Meat">Carne · Meat</option><option value="Veg">Verdure · Veg</option></select></label>
+            </div>
+            <label class="fld"><span class="t" data-en="Song that gets you dancing" data-it="La canzone che vi fa ballare">Song that gets you dancing</span><input name="song" placeholder="Volare — Dean Martin" /></label>
+            <div class="stub" id="stub" role="button" tabindex="0" aria-label="Drag down to tear off the stub">
+              <span class="perf"></span>
+              <span class="stub-txt t" data-en="✂ Drag to tear off &amp; confirm" data-it="✂ Trascina per strappare e confermare">✂ Drag to tear off &amp; confirm</span>
+              <span class="barcode"></span>
+            </div>
+            <div class="seal-step" id="sealStep">
+              <button type="button" class="stamp-press" id="stampBtn" aria-label="Press and hold to seal your RSVP"><img src="assets/wax-stamp.webp" alt="" /><span class="ring"></span></button>
+              <span class="t" data-en="Press &amp; hold to seal it" data-it="Tieni premuto per sigillare">Press &amp; hold to seal it</span>
+            </div>
+            <img class="sealed-mark" id="sealedMark" src="assets/wax-stamp.webp" alt="Sealed" />
+            <p class="form-msg" id="formMsg" aria-live="polite"></p>
+            <p class="deadline t" data-en="Kindly reply by 1 March 2027" data-it="Rispondete entro il 1° marzo 2027">Kindly reply by 1 March 2027</p>
+          </form>
+          <button class="turn" aria-label="Turn the postcard over">↻</button>
+        </section>
+        <section class="face back">
+          <div class="pc-back-grid">
+            <div class="stamp-box"><div class="stamp"><img src="assets/wax-stamp.webp" alt="" /></div><div class="postmark">GRAZIE<br /><b>♥</b><br />A PRESTO</div></div>
+            <p class="hand t" data-en="Your presence is our gift. If you'd like to add to our honeymoon in Sicily, here are our details:" data-it="La vostra presenza è il nostro regalo. Se volete contribuire alla nostra luna di miele in Sicilia, ecco i dati:">Your presence is our gift. If you'd like to add to our honeymoon in Sicily, here are our details:</p>
+            <div class="iban"><small>IBAN · Rossi &amp; Moretti</small><code id="iban">IT60 X054 2811 1010 0000 0123 456</code><button class="btn small" id="copyBtn" type="button"><span class="t" data-en="Copy" data-it="Copia">Copy</span></button></div>
+            <p class="hand big">A presto! ♥</p>
+          </div>
+          <button class="turn" aria-label="Turn the postcard back">↻</button>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <nav class="nav" aria-label="Postcard navigation">
+    <button class="arrow" id="prevBtn" aria-label="Previous postcard">‹</button>
+    <div class="dots" id="dots"></div>
+    <button class="arrow" id="nextBtn" aria-label="Next postcard">›</button>
+  </nav>
+  <div class="tile-strip bottom" aria-hidden="true"></div>
+</div>
+
+<canvas id="fx" class="fx" aria-hidden="true"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
