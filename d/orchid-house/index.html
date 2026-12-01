@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Orchid House — Meera Sivarajah &amp; Arjun Kanagaratnam (Demo)</title>
+  <meta name="description" content="The Orchid House: a local demo cotton-paper wedding programme for Meera Sivarajah &amp; Arjun Kanagaratnam in English and Tamil." />
+  <link rel="icon" type="image/webp" href="assets/wrap.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#programme-main" data-i18n="skipToContent">Skip to programme</a>
+
+  <!-- =========================================================
+       OPENING GALLERY STUDIO SPREAD
+       ========================================================= -->
+  <section id="opening-studio" class="opening-studio" aria-label="Invitation cover studio">
+    <header class="studio-bar">
+      <div class="studio-brand">
+        <span class="studio-mark" data-i18n="studioMark">The Orchid House</span>
+        <span class="demo-pill" data-i18n="demoPill">DEMO</span>
+      </div>
+
+      <div class="studio-controls">
+        <button
+          type="button"
+          id="sound-preview-btn"
+          class="btn-chime"
+          aria-pressed="false"
+          data-i18n-aria="soundPreviewAria"
+          aria-label="Play two-note ceremony chime preview"
+        >
+          <svg class="chime-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+            <path d="M10 3a5 5 0 0 0-5 5v3.4L3.5 13.5a.8.8 0 0 0 .65 1.25h11.7a.8.8 0 0 0 .65-1.25L15 11.4V8a5 5 0 0 0-5-5Zm-2 13a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span data-i18n="soundPreviewLabel">Ceremony chime</span>
+        </button>
+
+        <div class="lang-switch" role="group" aria-label="Language selection" data-i18n-aria="langGroupAria">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="ta" aria-pressed="false" lang="ta">தமிழ்</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="studio-stage">
+      <div class="parcel-column">
+        <div class="parcel-frame" id="parcel-frame">
+          <img
+            id="parcel-image"
+            class="parcel-img"
+            src="assets/wrap.webp"
+            alt="Pale celadon silk parcel tied with a deep pine ribbon bow and a white orchid on warm cotton paper"
+            width="810"
+            height="1439"
+          />
+          <video
+            id="opening-video"
+            class="parcel-video"
+            muted
+            playsinline
+            preload="auto"
+            aria-hidden="true"
+            hidden
+          ></video>
+        </div>
+      </div>
+
+      <div class="studio-copy">
+        <p class="eyebrow" data-i18n="studioEyebrow">Demo Edition · Orchid Field Guide Programme</p>
+        <h1 class="studio-title">
+          <span class="studio-title-main" data-i18n="studioHeading">The Orchid House</span>
+          <span class="studio-title-couple" data-i18n="coupleNamesInline">Meera Sivarajah &amp; Arjun Kanagaratnam</span>
+        </h1>
+        <p class="studio-meta" data-i18n="studioMeta">Saturday, 21 August 2027 · Flower Field Hall, Gardens by the Bay, Singapore</p>
+
+        <div class="studio-actions">
+          <button type="button" id="open-invitation-btn" class="btn-primary" data-i18n="openBtn">Open invitation</button>
+          <button type="button" id="skip-motion-btn" class="btn-ghost" data-i18n="skipMotionBtn">Skip motion</button>
+        </div>
+
+        <p class="studio-note" data-i18n="studioNote">Prepared in English and Tamil as a local demonstration programme. No real venue booking, ticketing, or RSVP transmission is active.</p>
+        <p id="opening-status" class="studio-status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONCERTINA COTTON-PAPER PROGRAMME
+       ========================================================= -->
+  <div id="programme-shell" class="programme-shell" hidden>
+    <header class="programme-header">
+      <div class="programme-brand">
+        <span class="brand-title" data-i18n="brandTitle">The Orchid House</span>
+        <span class="demo-pill" data-i18n="demoPill">DEMO</span>
+      </div>
+
+      <div class="programme-tools">
+        <button type="button" id="replay-btn" class="btn-outline-sm" data-i18n="replayBtn">Replay</button>
+        <div class="lang-switch" role="group" aria-label="Language selection" data-i18n-aria="langGroupAria">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="ta" aria-pressed="false" lang="ta">தமிழ்</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile compact chapter menu -->
+    <nav class="mobile-chapters" aria-label="Programme chapters" data-i18n-aria="chaptersAria">
+      <button type="button" class="chapter-btn is-active" data-chapter="cover" aria-current="page">
+        <span class="chapter-num">01</span>
+        <span class="chapter-label" data-i18n="chCover">Cover</span>
+      </button>
+      <button type="button" class="chapter-btn" data-chapter="ceremony">
+        <span class="chapter-num">02</span>
+        <span class="chapter-label" data-i18n="chCeremony">Ceremony</span>
+      </button>
+      <button type="button" class="chapter-btn" data-chapter="schedule">
+        <span class="chapter-num">03</span>
+        <span class="chapter-label" data-i18n="chSchedule">Schedule</span>
+      </button>
+      <button type="button" class="chapter-btn" data-chapter="feast">
+        <span class="chapter-num">04</span>
+        <span class="chapter-label" data-i18n="chFeast">At the Table</span>
+      </button>
+      <button type="button" class="chapter-btn" data-chapter="directions">
+        <span class="chapter-num">05</span>
+        <span class="chapter-label" data-i18n="chDirections">Getting There</span>
+      </button>
+      <button type="button" class="chapter-btn" data-chapter="rsvp">
+        <span class="chapter-num">06</span>
+        <span class="chapter-label" data-i18n="chRsvp">RSVP</span>
+      </button>
+    </nav>
+
+    <div class="folio-workspace">
+      <!-- Desktop numbered side index -->
+      <aside class="side-index" aria-label="Programme index" data-i18n-aria="chaptersAria">
+        <p class="side-index-title" data-i18n="indexHeading">Field Guide Folios</p>
+        <nav class="side-index-list">
+          <button type="button" class="index-btn is-active" data-chapter="cover" aria-current="page">
+            <span class="index-num">01</span>
+            <span class="index-text" data-i18n="chCover">Cover</span>
+          </button>
+          <button type="button" class="index-btn" data-chapter="ceremony">
+            <span class="index-num">02</span>
+            <span class="index-text" data-i18n="chCeremony">Ceremony</span>
+          </button>
+          <button type="button" class="index-btn" data-chapter="schedule">
+            <span class="index-num">03</span>
+            <span class="index-text" data-i18n="chSchedule">Schedule</span>
+          </button>
+          <button type="button" class="index-btn" data-chapter="feast">
+            <span class="index-num">04</span>
+            <span class="index-text" data-i18n="chFeast">At the Table</span>
+          </button>
+          <button type="button" class="index-btn" data-chapter="directions">
+            <span class="index-num">05</span>
+            <span class="index-text" data-i18n="chDirections">Getting There</span>
+          </button>
+          <button type="button" class="index-btn" data-chapter="rsvp">
+            <span class="index-num">06</span>
+            <span class="index-text" data-i18n="chRsvp">RSVP</span>
+          </button>
+        </nav>
+
+        <div class="side-colophon">
+          <p data-i18n="colophonDate">21 Aug 2027 · SGT</p>
+          <p data-i18n="colophonDemo">Demo Programme Only</p>
+        </div>
+      </aside>
+
+      <main id="programme-main" class="spread-stage">
+        <!-- =================================================
+             SPREAD 01: COVER
+             ================================================= -->
+        <section id="spread-cover" class="spread is-active" data-spread="cover" aria-labelledby="heading-cover">
+          <div class="spread-sheet">
+            <div class="page page-left page-photo">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="folio1">Folio I · Cover</span>
+                <span class="folio-num">p. 01</span>
+              </div>
+              <figure class="portrait-frame">
+                <img
+                  src="assets/couple.webp"
+                  alt="Meera Sivarajah in a copper-and-burgundy silk saree with jasmine and Arjun Kanagaratnam in cream silk shirt and veshti among conservatory orchids"
+                  class="couple-photo"
+                  width="1440"
+                  height="810"
+                />
+              </figure>
+              <p class="plate-caption" data-i18n="plate1Caption">Plate I · Conservatory Portrait · Demo Sample</p>
+            </div>
+
+            <div class="spread-gutter" aria-hidden="true"></div>
+
+            <div class="page page-right page-cover-copy">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="conceptTag">The Orchid House · Programme</span>
+                <span class="folio-num">p. 02</span>
+              </div>
+
+              <div class="cover-body">
+                <p class="eyebrow" data-i18n="demoNoticeShort">Demo Wedding Programme · Not a Confirmed Booking</p>
+                <h2 id="heading-cover" class="spread-heading spread-heading--cover" tabindex="-1" data-i18n="coverNamesPrimary">
+                  Meera Sivarajah &amp; Arjun Kanagaratnam
+                </h2>
+                <p class="names-companion" data-i18n="coverNamesCompanion" lang="ta">
+                  மீரா சிவராஜா &amp; அர்ஜுன் கனகரட்ணம்
+                </p>
+
+                <hr class="copper-rule" />
+
+                <p class="invite-lead" data-i18n="coverInvite">
+                  Together with our families, we invite you to our wedding.
+                </p>
+
+                <dl class="specimen-list">
+                  <div class="specimen-row">
+                    <dt data-i18n="labelDate">Date</dt>
+                    <dd data-i18n="valueDate">Saturday, 21 August 2027</dd>
+                  </div>
+                  <div class="specimen-row">
+                    <dt data-i18n="labelVenue">Venue</dt>
+                    <dd data-i18n="valueVenue">Flower Field Hall, inside Flower Dome, Gardens by the Bay, 18 Marina Gardens Drive, Singapore 018953</dd>
+                  </div>
+                  <div class="specimen-row">
+                    <dt data-i18n="labelFormat">Gathering</dt>
+                    <dd data-i18n="valueFormat">Ceremony (9:45 AM SGT muhurtham) &amp; banana-leaf lunch (11:30 AM SGT) in the same hall</dd>
+                  </div>
+                </dl>
+
+                <div class="cover-actions">
+                  <button type="button" class="btn-primary" data-goto="ceremony" data-i18n="coverViewDay">View the day</button>
+                  <button type="button" class="btn-secondary" data-goto="rsvp" data-i18n="coverRsvp">RSVP</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+             SPREAD 02: CEREMONY
+             ================================================= -->
+        <section id="spread-ceremony" class="spread" data-spread="ceremony" aria-labelledby="heading-ceremony" hidden>
+          <div class="spread-sheet">
+            <div class="page page-left">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="folio2">Folio II · Ceremony</span>
+                <span class="folio-num">p. 03</span>
+              </div>
+
+              <figure class="plate-figure plate-figure--transparent">
+                <img
+                  src="assets/canopy.webp"
+                  alt="Watercolour botanical illustration of a copper manavarai wedding canopy draped with white orchids, jasmine garlands, banana trees, and brass oil lamps"
+                  class="plate-art plate-art--canopy"
+                  width="880"
+                  height="750"
+                />
+                <figcaption class="plate-caption" data-i18n="plate2Caption">Plate II · The Manavarai Canopy (மணவறை)</figcaption>
+              </figure>
+
+              <div class="specimen-card muhurtham-card">
+                <p class="card-kicker" data-i18n="muhurthamKicker">Muhurtham · முகூர்த்தம்</p>
+                <p class="muhurtham-time" data-i18n="muhurthamTime">9:45 AM SGT (UTC+8)</p>
+                <p class="muhurtham-sl" data-i18n="muhurthamSl">= 7:15 AM in Sri Lanka (UTC+5:30)</p>
+                <p class="muhurtham-note" data-i18n="muhurthamClarity">
+                  This is the muhurtham (முகூர்த்தம்), not doors open. Please be seated by 9:15 AM SGT.
+                </p>
+                <p id="muhurtham-span" class="muhurtham-span"></p>
+              </div>
+            </div>
+
+            <div class="spread-gutter" aria-hidden="true"></div>
+
+            <div class="page page-right">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="ceremonySubfolio">Family Tradition Notes</span>
+                <span class="folio-num">p. 04</span>
+              </div>
+
+              <h2 id="heading-ceremony" class="spread-heading" tabindex="-1" data-i18n="ceremonyHeading">Our family’s ceremony</h2>
+
+              <div class="etiquette-box" role="note">
+                <p data-i18n="ceremonyEtiquette">
+                  Please silence phones before entering the hall and follow the family cue during blessings.
+                </p>
+              </div>
+
+              <div class="tabs" role="tablist" aria-label="Ceremony notes" data-i18n-aria="ceremonyTabsAria">
+                <button
+                  type="button"
+                  role="tab"
+                  id="ceremony-tab-rituals"
+                  class="tab-btn is-active"
+                  aria-selected="true"
+                  aria-controls="ceremony-panel-rituals"
+                  data-ceremony-tab="rituals"
+                  data-i18n="tabRituals"
+                >Rituals</button>
+                <button
+                  type="button"
+                  role="tab"
+                  id="ceremony-tab-cues"
+                  class="tab-btn"
+                  aria-selected="false"
+                  aria-controls="ceremony-panel-cues"
+                  data-ceremony-tab="cues"
+                  data-i18n="tabCues"
+                >Music &amp; Cues</button>
+                <button
+                  type="button"
+                  role="tab"
+                  id="ceremony-tab-zones"
+                  class="tab-btn"
+                  aria-selected="false"
+                  aria-controls="ceremony-panel-zones"
+                  data-ceremony-tab="zones"
+                  data-i18n="tabZones"
+                >Time Zones</button>
+              </div>
+
+              <div id="ceremony-panel-rituals" class="tab-panel is-active" role="tabpanel" aria-labelledby="ceremony-tab-rituals">
+                <p class="panel-intro" data-i18n="ritualsIntro">
+                  Four moments observed by our two families in Flower Field Hall:
+                </p>
+                <ol class="ritual-list">
+                  <li class="ritual-item">
+                    <div class="ritual-title-row">
+                      <span class="ritual-title" data-i18n="ritual1Title">Welcome to the Manavarai</span>
+                      <span class="ritual-ta" lang="ta">மணவறை</span>
+                    </div>
+                    <p class="ritual-desc" data-i18n="ritual1Desc">Welcome to the manavarai canopy accompanied by nadaswaram and thavil.</p>
+                  </li>
+                  <li class="ritual-item">
+                    <div class="ritual-title-row">
+                      <span class="ritual-title" data-i18n="ritual2Title">Tying of the Thaali</span>
+                      <span class="ritual-ta" lang="ta">தாலி கட்டுதல்</span>
+                    </div>
+                    <p class="ritual-desc" data-i18n="ritual2Desc">Tying of the thaali wedding pendant at the appointed muhurtham (9:45 AM SGT).</p>
+                  </li>
+                  <li class="ritual-item">
+                    <div class="ritual-title-row">
+                      <span class="ritual-title" data-i18n="ritual3Title">Exchanging Jasmine Garlands</span>
+                      <span class="ritual-ta" lang="ta">மாலை மாற்றுதல்</span>
+                    </div>
+                    <p class="ritual-desc" data-i18n="ritual3Desc">The couple exchange fresh jasmine garlands following the auspicious tie.</p>
+                  </li>
+                  <li class="ritual-item">
+                    <div class="ritual-title-row">
+                      <span class="ritual-title" data-i18n="ritual4Title">Blessing with Rice &amp; Petals</span>
+                      <span class="ritual-ta" lang="ta">அட்சதை</span>
+                    </div>
+                    <p class="ritual-desc" data-i18n="ritual4Desc">Guests are welcome to bless the couple with saffron rice and flower petals when invited by family.</p>
+                  </li>
+                </ol>
+              </div>
+
+              <div id="ceremony-panel-cues" class="tab-panel" role="tabpanel" aria-labelledby="ceremony-tab-cues" hidden>
+                <p class="panel-intro" data-i18n="cuesIntro">Practical cues for guests inside Flower Field Hall:</p>
+                <ul class="notes-list">
+                  <li data-i18n="cue1">Nadaswaram &amp; thavil prelude begins as guests settle from 8:45 AM; please take your seat by 9:15 AM SGT.</li>
+                  <li data-i18n="cue2">During தாலி கட்டுதல் (tying of the thaali), keep aisles clear so elders and photographers have an unobstructed view.</li>
+                  <li data-i18n="cue3">Wait for the family cue before stepping forward for அட்சதை (rice and petals blessing).</li>
+                  <li data-i18n="cue4">Both ceremony and lunch happen in the same hall—no room change required.</li>
+                </ul>
+              </div>
+
+              <div id="ceremony-panel-zones" class="tab-panel" role="tabpanel" aria-labelledby="ceremony-tab-zones" hidden>
+                <p class="panel-intro" data-i18n="zonesIntro">Singapore &amp; Sri Lanka time reference for our wider family:</p>
+                <dl class="specimen-list">
+                  <div class="specimen-row">
+                    <dt data-i18n="zoneSgLabel">Singapore (SGT · UTC+8)</dt>
+                    <dd data-i18n="zoneSgVal">Doors 8:45 AM · Seated 9:15 AM · Muhurtham 9:45 AM</dd>
+                  </div>
+                  <div class="specimen-row">
+                    <dt data-i18n="zoneLkLabel">Sri Lanka (UTC+5:30)</dt>
+                    <dd data-i18n="zoneLkVal">Doors 6:15 AM · Seated 6:45 AM · Muhurtham 7:15 AM</dd>
+                  </div>
+                </dl>
+                <p class="panel-footnote" data-i18n="zonesDemoNote">
+                  This is a local demonstration programme for an in-person gathering; no live video stream is offered or claimed.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+             SPREAD 03: SCHEDULE
+             ================================================= -->
+        <section id="spread-schedule" class="spread" data-spread="schedule" aria-labelledby="heading-schedule" hidden>
+          <div class="spread-sheet">
+            <div class="page page-left">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="folio3">Folio III · Schedule</span>
+                <span class="folio-num">p. 05</span>
+              </div>
+
+              <h2 id="heading-schedule" class="spread-heading" tabindex="-1" data-i18n="scheduleHeading">Order of the day</h2>
+              <p class="spread-lead" data-i18n="scheduleLead">
+                Saturday, 21 August 2027 · All times Singapore Time (SGT, UTC+8).
+              </p>
+              <p class="body-copy" data-i18n="scheduleSameHall">
+                Both the morning ceremony and the vegetarian banana-leaf wedding lunch take place in Flower Field Hall inside Flower Dome.
+              </p>
+
+              <div class="specimen-card calendar-card">
+                <p class="card-kicker" data-i18n="icsKicker">Calendar Specimen (.ics · DEMO)</p>
+                <p class="body-copy-sm" data-i18n="icsDesc">
+                  Save a local demo calendar reminder for 09:15–13:30 SGT (01:15Z–05:30Z), including the Flower Dome address, 09:45 AM muhurtham, and lunch details.
+                </p>
+                <button type="button" id="download-ics-btn" class="btn-primary" data-i18n="icsBtn">
+                  Download Calendar (.ics · DEMO)
+                </button>
+                <p id="ics-status" class="status-note" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="spread-gutter" aria-hidden="true"></div>
+
+            <div class="page page-right">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="scheduleSubfolio">Timetable (SGT)</span>
+                <span class="folio-num">p. 06</span>
+              </div>
+
+              <ol class="schedule-list">
+                <li class="schedule-row">
+                  <span class="schedule-time">8:45 AM</span>
+                  <span class="schedule-detail" data-i18n="sched1">Doors open · Nadaswaram welcome</span>
+                </li>
+                <li class="schedule-row">
+                  <span class="schedule-time">9:15 AM</span>
+                  <span class="schedule-detail" data-i18n="sched2">Guests seated in Flower Field Hall</span>
+                </li>
+                <li class="schedule-row schedule-row--highlight">
+                  <span class="schedule-time">9:45 AM</span>
+                  <span class="schedule-detail" data-i18n="sched3">Muhurtham · Tying of the thaali (தாலி கட்டுதல்)</span>
+                </li>
+                <li class="schedule-row">
+                  <span class="schedule-time" data-i18n="schedAfterTime">Afterward</span>
+                  <span class="schedule-detail" data-i18n="sched4">Jasmine garlands &amp; family blessings (மாலை மாற்றுதல், அட்சதை)</span>
+                </li>
+                <li class="schedule-row">
+                  <span class="schedule-time">10:50 AM</span>
+                  <span class="schedule-detail" data-i18n="sched5">Couple &amp; family portraits</span>
+                </li>
+                <li class="schedule-row">
+                  <span class="schedule-time">11:30 AM</span>
+                  <span class="schedule-detail" data-i18n="sched6">Vegetarian banana-leaf wedding lunch</span>
+                </li>
+                <li class="schedule-row">
+                  <span class="schedule-time">1:30 PM</span>
+                  <span class="schedule-detail" data-i18n="sched7">Farewell</span>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+             SPREAD 04: AT THE TABLE
+             ================================================= -->
+        <section id="spread-feast" class="spread" data-spread="feast" aria-labelledby="heading-feast" hidden>
+          <div class="spread-sheet">
+            <div class="page page-left">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="folio4">Folio IV · At the Table</span>
+                <span class="folio-num">p. 07</span>
+              </div>
+
+              <figure class="plate-figure plate-figure--transparent">
+                <img
+                  src="assets/feast.webp"
+                  alt="Watercolour botanical plate of a South Indian and Jaffna vegetarian banana-leaf wedding lunch with rice, sambar, pumpkin curry, beetroot poriyal, green beans, appalam, payasam, and banana"
+                  class="plate-art plate-art--feast"
+                  width="880"
+                  height="504"
+                />
+                <figcaption class="plate-caption" data-i18n="plate3Caption">Plate III · Banana-Leaf Wedding Lunch (11:30 AM SGT)</figcaption>
+              </figure>
+
+              <div class="specimen-card allergen-card">
+                <p class="card-kicker" data-i18n="allergenKicker">Dietary &amp; Allergen Note (Sample)</p>
+                <p class="body-copy-sm" data-i18n="allergenNote">
+                  In this sample menu, payasam contains dairy. No guarantees are made regarding other allergens; please indicate any dietary needs in your RSVP.
+                </p>
+              </div>
+            </div>
+
+            <div class="spread-gutter" aria-hidden="true"></div>
+
+            <div class="page page-right">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="feastSubfolio">11:30 AM SGT · Vegetarian</span>
+                <span class="folio-num">p. 08</span>
+              </div>
+
+              <h2 id="heading-feast" class="spread-heading" tabindex="-1" data-i18n="feastHeading">At the table</h2>
+              <p class="spread-lead" data-i18n="feastLead">
+                A vegetarian banana-leaf wedding lunch served in Flower Field Hall at 11:30 AM SGT.
+              </p>
+
+              <div class="tabs" role="tablist" aria-label="Highlight menu courses" data-i18n-aria="menuTabsAria">
+                <button
+                  type="button"
+                  role="tab"
+                  id="menu-tab-all"
+                  class="tab-btn is-active"
+                  aria-selected="true"
+                  data-menu-filter="all"
+                  data-i18n="menuTabAll"
+                >Full Menu</button>
+                <button
+                  type="button"
+                  role="tab"
+                  id="menu-tab-savory"
+                  class="tab-btn"
+                  aria-selected="false"
+                  data-menu-filter="savory"
+                  data-i18n="menuTabSavory"
+                >Savory</button>
+                <button
+                  type="button"
+                  role="tab"
+                  id="menu-tab-sweets"
+                  class="tab-btn"
+                  aria-selected="false"
+                  data-menu-filter="sweet"
+                  data-i18n="menuTabSweets"
+                >Sweets &amp; Fruit</button>
+              </div>
+
+              <p id="menu-filter-note" class="menu-filter-note" aria-live="polite" data-i18n="menuNoteAll">
+                All six dishes of the sample banana-leaf service are shown below.
+              </p>
+
+              <ul id="menu-list" class="menu-list" data-highlight="all">
+                <li class="menu-item" data-course="savory">
+                  <div class="menu-item-head">
+                    <span class="menu-name" data-i18n="dish1">Steamed rice &amp; sambar</span>
+                    <span class="course-tag" data-i18n="tagSavory">Savory</span>
+                  </div>
+                  <p class="menu-sub" data-i18n="dish1Note">Warm white rice served with lentil &amp; drumstick sambar</p>
+                </li>
+                <li class="menu-item" data-course="savory">
+                  <div class="menu-item-head">
+                    <span class="menu-name" data-i18n="dish2">Jaffna-style pumpkin curry</span>
+                    <span class="course-tag" data-i18n="tagSavory">Savory</span>
+                  </div>
+                  <p class="menu-sub" data-i18n="dish2Note">Slow-simmered pumpkin tempered with curry leaves and mustard seed</p>
+                </li>
+                <li class="menu-item" data-course="savory">
+                  <div class="menu-item-head">
+                    <span class="menu-name" data-i18n="dish3">Beetroot poriyal &amp; green beans with coconut</span>
+                    <span class="course-tag" data-i18n="tagSavory">Savory</span>
+                  </div>
+                  <p class="menu-sub" data-i18n="dish3Note">Finely cut beetroot and crisp green beans tossed with freshly grated coconut</p>
+                </li>
+                <li class="menu-item" data-course="savory">
+                  <div class="menu-item-head">
+                    <span class="menu-name" data-i18n="dish4">Appalam</span>
+                    <span class="course-tag" data-i18n="tagSavory">Savory</span>
+                  </div>
+                  <p class="menu-sub" data-i18n="dish4Note">Crisp lentil wafers served alongside rice and curries</p>
+                </li>
+                <li class="menu-item" data-course="sweet">
+                  <div class="menu-item-head">
+                    <span class="menu-name" data-i18n="dish5">Payasam</span>
+                    <span class="course-tag" data-i18n="tagSweet">Sweet</span>
+                  </div>
+                  <p class="menu-sub" data-i18n="dish5Note">Warm cardamom milk pudding with cashews and raisins (contains dairy in this sample)</p>
+                </li>
+                <li class="menu-item" data-course="sweet">
+                  <div class="menu-item-head">
+                    <span class="menu-name" data-i18n="dish6">Banana</span>
+                    <span class="course-tag" data-i18n="tagFruit">Fruit</span>
+                  </div>
+                  <p class="menu-sub" data-i18n="dish6Note">Traditional ripe banana served at the close of the leaf</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+             SPREAD 05: GETTING THERE & DRESS
+             ================================================= -->
+        <section id="spread-directions" class="spread" data-spread="directions" aria-labelledby="heading-directions" hidden>
+          <div class="spread-sheet">
+            <div class="page page-left">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="folio5">Folio V · Getting There</span>
+                <span class="folio-num">p. 09</span>
+              </div>
+
+              <h2 id="heading-directions" class="spread-heading" tabindex="-1" data-i18n="directionsHeading">Getting there &amp; dress</h2>
+
+              <div class="specimen-card">
+                <p class="card-kicker" data-i18n="venueKicker">Venue Address (Demo)</p>
+                <p class="venue-title" data-i18n="venueHall">Flower Field Hall, inside Flower Dome</p>
+                <p class="body-copy" data-i18n="venueAddr">Gardens by the Bay, 18 Marina Gardens Drive, Singapore 018953</p>
+
+                <div class="link-row">
+                  <a
+                    id="map-search-link"
+                    class="btn-primary"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Flower+Field+Hall+Flower+Dome+18+Marina+Gardens+Drive+Singapore+018953"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="mapLinkLabel"
+                  >Search venue on Google Maps</a>
+                  <a
+                    id="official-route-link"
+                    class="btn-secondary"
+                    href="https://www.gardensbythebay.com.sg/en/plan-your-visit/getting-here.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="routeLinkLabel"
+                  >Official Gardens by the Bay guide</a>
+                </div>
+              </div>
+
+              <dl class="specimen-list">
+                <div class="specimen-row">
+                  <dt data-i18n="rideshareLabel">Rideshare / Drop-off</dt>
+                  <dd data-i18n="rideshareDesc">Enter Gardens by the Bay and follow signs to Flower Dome.</dd>
+                </div>
+                <div class="specimen-row">
+                  <dt data-i18n="transitLabel">MRT Transit</dt>
+                  <dd data-i18n="transitDesc">Bayfront MRT Exit B; follow Gardens by the Bay pedestrian signs toward Flower Dome.</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="spread-gutter" aria-hidden="true"></div>
+
+            <div class="page page-right">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="dressSubfolio">Dress &amp; Demo Notes</span>
+                <span class="folio-num">p. 10</span>
+              </div>
+
+              <h3 class="sub-heading" data-i18n="dressHeading">What to wear</h3>
+              <div class="specimen-card">
+                <p class="card-kicker" data-i18n="dressStyle">Festive Formal</p>
+                <p class="body-copy" data-i18n="dressCopy">
+                  Silk saree or veshti warmly welcome; formal alternatives welcome.
+                </p>
+                <p class="body-copy-sm" data-i18n="dressClimate">
+                  Flower Dome is cool and climate-controlled inside—bringing a light shawl or jacket is helpful.
+                </p>
+              </div>
+
+              <div class="etiquette-box" role="note">
+                <p class="card-kicker" data-i18n="demoCaveatKicker">Demo Arrangement Notice</p>
+                <p class="body-copy-sm" data-i18n="demoCaveatCopy">
+                  Confirm conservatory opening and arrival arrangements with the hosts for real use. This demo programme makes no claim of confirmed venue bookings, ticket inclusion, reserved seating, or accessibility arrival arrangements.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+             SPREAD 06: RSVP
+             ================================================= -->
+        <section id="spread-rsvp" class="spread" data-spread="rsvp" aria-labelledby="heading-rsvp" hidden>
+          <div class="spread-sheet">
+            <div class="page page-left">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="folio6">Folio VI · RSVP</span>
+                <span class="folio-num">p. 11</span>
+              </div>
+
+              <h2 id="heading-rsvp" class="spread-heading" tabindex="-1" data-i18n="rsvpHeading">Kindly reply</h2>
+              <p class="rsvp-deadline" data-i18n="rsvpDeadline">Please respond by 24 July 2027</p>
+
+              <div class="etiquette-box" role="note">
+                <p class="card-kicker" data-i18n="rsvpDemoKicker">Local Demo Only</p>
+                <p class="body-copy-sm" data-i18n="rsvpDemoNote">
+                  Submitting this form updates only the state on this page. Nothing is sent, emailed, or stored externally.
+                </p>
+              </div>
+
+              <dl class="specimen-list">
+                <div class="specimen-row">
+                  <dt data-i18n="rsvpSummaryCoupleLabel">Couple</dt>
+                  <dd data-i18n="rsvpSummaryCoupleVal">Meera Sivarajah &amp; Arjun Kanagaratnam</dd>
+                </div>
+                <div class="specimen-row">
+                  <dt data-i18n="rsvpSummaryDateLabel">Date &amp; Seating</dt>
+                  <dd data-i18n="rsvpSummaryDateVal">Saturday, 21 August 2027 · Seated by 9:15 AM SGT</dd>
+                </div>
+                <div class="specimen-row">
+                  <dt data-i18n="rsvpSummaryVenueLabel">Location</dt>
+                  <dd data-i18n="rsvpSummaryVenueVal">Flower Field Hall, Flower Dome, Gardens by the Bay</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="spread-gutter" aria-hidden="true"></div>
+
+            <div class="page page-right">
+              <div class="folio-head">
+                <span class="folio-label" data-i18n="rsvpSubfolio">Guest Response Card</span>
+                <span class="folio-num">p. 12</span>
+              </div>
+
+              <form id="rsvp-form" class="rsvp-form" novalidate>
+                <div class="form-field">
+                  <label for="rsvp-name" data-i18n="formNameLabel">Your name</label>
+                  <input
+                    type="text"
+                    id="rsvp-name"
+                    name="guestName"
+                    autocomplete="name"
+                    required
+                    aria-describedby="rsvp-name-error"
+                    placeholder="e.g. Kavitha Raman"
+                    data-i18n-placeholder="formNamePlaceholder"
+                  />
+                  <p id="rsvp-name-error" class="field-error" role="alert" hidden></p>
+                </div>
+
+                <fieldset class="rsvp-fieldset">
+                  <legend data-i18n="formResponseLegend">Attendance</legend>
+                  <div class="choice-group">
+                    <label class="choice-card" for="rsvp-accept">
+                      <input type="radio" id="rsvp-accept" name="attendance" value="accept" checked />
+                      <span class="choice-text" data-i18n="formAccept">Joyfully accept</span>
+                    </label>
+                    <label class="choice-card" for="rsvp-decline">
+                      <input type="radio" id="rsvp-decline" name="attendance" value="decline" />
+                      <span class="choice-text" data-i18n="formDecline">Regretfully decline</span>
+                    </label>
+                  </div>
+                  <p id="rsvp-choice-error" class="field-error" role="alert" hidden></p>
+                </fieldset>
+
+                <div id="rsvp-accept-fields" class="accept-fields">
+                  <div class="form-field">
+                    <label for="rsvp-guests" data-i18n="formGuestsLabel">Number of guests (1–4)</label>
+                    <select id="rsvp-guests" name="guests">
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                    </select>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="rsvp-dietary" data-i18n="formDietaryLabel">Optional dietary or allergy note</label>
+                    <textarea
+                      id="rsvp-dietary"
+                      name="dietary"
+                      rows="2"
+                      placeholder="e.g. No dairy (for payasam), nut allergy"
+                      data-i18n-placeholder="formDietaryPlaceholder"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <button type="submit" id="rsvp-submit-btn" class="btn-primary" data-i18n="formSubmitBtn">
+                  Record demo reply
+                </button>
+              </form>
+
+              <div id="rsvp-result" class="rsvp-result" aria-live="polite" hidden>
+                <div id="petal-flourish" class="petal-flourish" aria-hidden="true" hidden>
+                  <span class="petal p1"></span>
+                  <span class="petal p2"></span>
+                  <span class="petal p3"></span>
+                  <span class="petal p4"></span>
+                  <span class="petal p5"></span>
+                </div>
+                <p class="card-kicker" data-i18n="rsvpResultKicker">Demo Reply Recorded Locally</p>
+                <h3 id="rsvp-result-title" class="result-title" tabindex="-1"></h3>
+                <p id="rsvp-result-body" class="body-copy"></p>
+                <p id="rsvp-result-meta" class="body-copy-sm"></p>
+                <button type="button" id="rsvp-edit-btn" class="btn-secondary" data-i18n="formEditBtn">
+                  Update demo reply
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Always visible Back / Next / Direct RSVP navigation -->
+    <nav class="spread-nav" aria-label="Spread navigation" data-i18n-aria="spreadNavAria">
+      <button type="button" id="nav-back-btn" class="btn-nav">
+        <span aria-hidden="true">←</span>
+        <span data-i18n="navBack">Back</span>
+      </button>
+
+      <span id="nav-folio-indicator" class="folio-indicator" aria-live="polite">01 / 06</span>
+
+      <div class="spread-nav-right">
+        <button type="button" id="nav-next-btn" class="btn-nav">
+          <span data-i18n="navNext">Next</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" id="nav-rsvp-btn" class="btn-nav-rsvp" data-goto="rsvp" data-i18n="navRsvp">RSVP</button>
+      </div>
+    </nav>
+  </div>
+
+  <script src="opening-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1604 @@
+/* ==========================================================================
+   THE ORCHID HOUSE — Cotton-Paper Concertina Programme Stylesheet
+   Palette:
+     Ivory Cotton:   #f5eee0 (paper), #faf6ec (elevated card), #ebe1cd (crease)
+     Muted Celadon:  #dce3d3 (tint & soft botanical ground)
+     Deep Pine:      #203c32 (primary ink, buttons, structural rules)
+     Blackened Moss: #1b241f (body ink — high contrast on ivory)
+     Copper Accent:  #a35e40 (hairline rules, folios, botanical ornaments ONLY)
+   ========================================================================== */
+
+:root {
+  --ivory: #f5eee0;
+  --ivory-bright: #faf6ec;
+  --ivory-fold: #e7dcc7;
+  --celadon: #dce3d3;
+  --celadon-soft: #e8ede1;
+  --pine: #203c32;
+  --pine-hover: #172d25;
+  --moss: #1b241f;
+  --moss-muted: #394840;
+  --copper: #a35e40;
+  --copper-hair: rgba(163, 94, 64, 0.42);
+  --pine-hair: rgba(32, 60, 50, 0.22);
+  --error-ink: #8a2319;
+  --error-bg: #f9ece9;
+
+  --font-serif: 'Cormorant Garamond', 'Baskerville', 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', 'Segoe UI', 'Nirmala UI', system-ui, -apple-system, sans-serif;
+  --font-tamil: 'Noto Sans Tamil', 'Nirmala UI', 'Latha', sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --space-gutter: 24px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  background-color: var(--ivory-fold);
+  color: var(--moss);
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background-color: var(--ivory);
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(220, 227, 211, 0.38) 0%, transparent 48%),
+    radial-gradient(circle at 86% 88%, rgba(220, 227, 211, 0.28) 0%, transparent 45%);
+  color: var(--moss);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang="ta"] body {
+  font-family: var(--font-tamil);
+  line-height: 1.65;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--pine);
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--pine);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.75rem;
+  z-index: 100;
+  padding: 0.65rem 1rem;
+  background: var(--pine);
+  color: var(--ivory-bright);
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+}
+
+/* ==========================================================================
+   SHARED BUTTONS, PILLS & TYPOGRAPHY
+   ========================================================================== */
+
+.eyebrow,
+.card-kicker,
+.folio-label {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--pine);
+}
+
+html[lang="ta"] .eyebrow,
+html[lang="ta"] .card-kicker,
+html[lang="ta"] .folio-label {
+  font-family: var(--font-tamil);
+  letter-spacing: 0.03em;
+  text-transform: none;
+}
+
+.demo-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.55rem;
+  border: 1px solid var(--copper);
+  border-radius: 999px;
+  background: var(--ivory-bright);
+  color: var(--pine);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-ghost,
+.btn-outline-sm,
+.btn-chime,
+.btn-nav,
+.btn-nav-rsvp,
+.lang-btn,
+.tab-btn,
+.chapter-btn,
+.index-btn {
+  font-family: inherit;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.btn-primary {
+  padding: 0.7rem 1.35rem;
+  border: 1px solid var(--pine);
+  background: var(--pine);
+  color: var(--ivory-bright);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: var(--pine-hover);
+}
+
+.btn-secondary {
+  padding: 0.7rem 1.25rem;
+  border: 1px solid var(--pine);
+  background: var(--ivory-bright);
+  color: var(--pine);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background: var(--celadon-soft);
+}
+
+.btn-ghost {
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--pine-hair);
+  background: transparent;
+  color: var(--pine);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.btn-ghost:hover {
+  background: var(--celadon-soft);
+  border-color: var(--pine);
+}
+
+.btn-outline-sm,
+.btn-chime {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--pine-hair);
+  background: var(--ivory-bright);
+  color: var(--pine);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.btn-outline-sm:hover,
+.btn-chime:hover {
+  background: var(--celadon);
+  border-color: var(--pine);
+}
+
+.btn-chime[aria-pressed="true"] {
+  background: var(--celadon);
+  border-color: var(--pine);
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--pine-hair);
+  border-radius: var(--radius-sm);
+  background: var(--ivory-bright);
+  overflow: hidden;
+}
+
+.lang-btn {
+  border: 0;
+  border-radius: 0;
+  padding: 0.45rem 0.85rem;
+  background: transparent;
+  color: var(--moss);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  min-width: 56px;
+}
+
+.lang-btn.is-active {
+  background: var(--pine);
+  color: var(--ivory-bright);
+}
+
+.lang-btn + .lang-btn {
+  border-left: 1px solid var(--pine-hair);
+}
+
+.copper-rule {
+  border: 0;
+  border-top: 1px solid var(--copper-hair);
+  margin: 1rem 0;
+}
+
+/* ==========================================================================
+   VIEW 1: OPENING GALLERY STUDIO SPREAD
+   ========================================================================== */
+
+.opening-studio {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0.65rem 0.9rem 1.25rem;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.studio-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+.studio-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.studio-mark {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--pine);
+  letter-spacing: 0.02em;
+}
+
+.studio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.studio-stage {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  align-items: center;
+  align-content: center;
+  padding: 0.75rem 0 0.35rem;
+}
+
+.parcel-column {
+  display: flex;
+  justify-content: center;
+}
+
+/* Strict 9:16 real asset ratio (810 x 1439) with NO text overlaid */
+.parcel-frame {
+  position: relative;
+  width: min(200px, 44vw, 19dvh);
+  aspect-ratio: 810 / 1439;
+  padding: 5px;
+  background: var(--ivory-bright);
+  border: 1px solid var(--copper-hair);
+  border-radius: 3px;
+}
+
+.parcel-img,
+.parcel-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1px;
+}
+
+.studio-copy {
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.studio-copy .eyebrow {
+  margin-bottom: 0.25rem;
+  font-size: 0.6875rem;
+}
+
+.studio-title {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  color: var(--pine);
+  line-height: 1.12;
+}
+
+html[lang="ta"] .studio-title {
+  font-family: var(--font-tamil);
+  line-height: 1.28;
+}
+
+.studio-title-main {
+  display: block;
+  font-size: clamp(1.55rem, 4.5vw, 3rem);
+  letter-spacing: -0.01em;
+}
+
+.studio-title-couple {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: clamp(1rem, 2.4vw, 1.5rem);
+  font-style: italic;
+  color: var(--moss);
+}
+
+.studio-meta {
+  margin: 0 0 0.75rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--pine);
+}
+
+.studio-note {
+  margin: 0.8rem 0 0;
+  font-size: 0.875rem;
+  color: var(--moss-muted);
+}
+
+.studio-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.studio-status {
+  min-height: 1.4em;
+  margin: 0.55rem 0 0;
+  font-size: 0.875rem;
+  color: var(--pine);
+}
+
+.studio-status:empty {
+  display: none;
+}
+
+@media (min-width: 860px) {
+  .opening-studio {
+    padding: 1rem 1.25rem 2.25rem;
+  }
+
+  .studio-bar {
+    gap: 0.75rem;
+    padding-bottom: 1rem;
+  }
+
+  .studio-mark {
+    font-size: 1.25rem;
+  }
+
+  .studio-controls {
+    gap: 0.6rem;
+  }
+
+  .studio-stage {
+    grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+    gap: 3rem;
+    padding: 2rem 1rem;
+  }
+
+  .parcel-frame {
+    width: min(330px, 44vh);
+    padding: 8px;
+  }
+
+  .studio-copy {
+    margin: 0;
+    text-align: left;
+  }
+
+  .studio-copy .eyebrow {
+    margin-bottom: 0.45rem;
+    font-size: 0.75rem;
+  }
+
+  .studio-title {
+    margin-bottom: 0.65rem;
+  }
+
+  .studio-title-couple {
+    margin-top: 0.35rem;
+  }
+
+  .studio-meta {
+    font-size: 0.9375rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .studio-actions {
+    justify-content: flex-start;
+    gap: 0.75rem;
+  }
+
+  .studio-note {
+    margin-top: 1.1rem;
+    font-size: 0.9375rem;
+  }
+}
+
+/* Studio -> Programme reveal */
+.opening-studio.is-unfolding {
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 360ms ease, transform 360ms ease;
+}
+
+/* ==========================================================================
+   VIEW 2: CONCERTINA PROGRAMME CHROME & LAYOUT
+   ========================================================================== */
+
+.programme-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  height: 100vh;
+  height: 100dvh;
+  padding: 0.45rem 0.65rem 0.6rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.programme-header {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding: 0.15rem 0 0.55rem;
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+.programme-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.programme-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+/* Mobile Compact Chapters (3 x 2 grid — zero horizontal overflow, >=44px targets) */
+.mobile-chapters {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin: 0.5rem 0;
+}
+
+.chapter-btn {
+  min-width: 0;
+  padding: 0.35rem 0.35rem;
+  border: 1px solid var(--pine-hair);
+  background: var(--ivory-bright);
+  color: var(--moss);
+  font-size: 0.74rem;
+  font-weight: 600;
+  justify-content: flex-start;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.chapter-label {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.chapter-num {
+  color: var(--pine);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.7rem;
+  opacity: 0.8;
+  flex-shrink: 0;
+}
+
+.chapter-btn.is-active {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: var(--ivory-bright);
+}
+
+.chapter-btn.is-active .chapter-num {
+  color: var(--celadon);
+  opacity: 1;
+}
+
+/* Desktop side index hidden on mobile */
+.side-index {
+  display: none;
+}
+
+.folio-workspace {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding: 0.15rem 0 0.25rem;
+}
+
+@media (min-width: 960px) {
+  .programme-shell {
+    padding: 0.85rem 1.5rem 1rem;
+  }
+
+  .programme-header {
+    gap: 0.65rem;
+    padding: 0.25rem 0 0.75rem;
+  }
+
+  .brand-title {
+    font-size: 1.25rem;
+  }
+
+  .programme-tools {
+    gap: 0.55rem;
+  }
+
+  .mobile-chapters {
+    display: none;
+  }
+
+  .folio-workspace {
+    display: grid;
+    grid-template-columns: 188px minmax(0, 1fr);
+    gap: 1.35rem;
+    align-items: start;
+    padding: 0.95rem 0 0.25rem;
+  }
+
+  .side-index {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem 0.85rem;
+    background: var(--ivory-bright);
+    border: 1px solid var(--copper-hair);
+    border-radius: var(--radius-sm);
+    position: sticky;
+    top: 0;
+  }
+
+  .side-index-title {
+    margin: 0;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    color: var(--pine);
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--copper-hair);
+  }
+
+  .side-index-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .index-btn {
+    width: 100%;
+    padding: 0.55rem 0.65rem;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--moss);
+    font-size: 0.875rem;
+    font-weight: 500;
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .index-btn:hover {
+    background: var(--celadon-soft);
+    border-color: var(--pine-hair);
+  }
+
+  .index-btn.is-active {
+    background: var(--celadon);
+    border-color: var(--pine);
+    color: var(--pine);
+    font-weight: 700;
+  }
+
+  .index-num {
+    font-variant-numeric: tabular-nums;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--pine);
+    min-width: 1.4rem;
+  }
+
+  .side-colophon {
+    margin-top: 0.5rem;
+    padding-top: 0.65rem;
+    border-top: 1px solid var(--copper-hair);
+    font-size: 0.75rem;
+    color: var(--moss-muted);
+  }
+
+  .side-colophon p {
+    margin: 0.15rem 0;
+  }
+}
+
+/* ==========================================================================
+   TWO-PAGE CONCERTINA SPREAD
+   ========================================================================== */
+
+.spread-stage {
+  min-width: 0;
+}
+
+.spread-sheet {
+  display: grid;
+  grid-template-columns: 1fr;
+  background: var(--ivory-bright);
+  border: 1px solid var(--copper-hair);
+  border-radius: var(--radius-sm);
+}
+
+.page {
+  padding: 1.15rem 1rem 1.35rem;
+  min-width: 0;
+  background: var(--ivory);
+}
+
+.page-left {
+  background: linear-gradient(180deg, #f7f1e5 0%, var(--ivory) 100%);
+}
+
+.page-right {
+  background: linear-gradient(180deg, var(--ivory) 0%, #f3ebdb 100%);
+}
+
+/* Scored concertina fold on mobile */
+.spread-gutter {
+  height: 16px;
+  background: linear-gradient(180deg, var(--ivory) 0%, var(--ivory-fold) 48%, var(--ivory) 100%);
+  border-top: 1px solid var(--copper-hair);
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+@media (min-width: 900px) {
+  .spread-sheet {
+    grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr);
+    min-height: 560px;
+  }
+
+  .page {
+    padding: 1.65rem 1.75rem 1.75rem;
+  }
+
+  .page-left {
+    background: linear-gradient(90deg, var(--ivory) 84%, #ebe1ce 100%);
+  }
+
+  .page-right {
+    background: linear-gradient(270deg, var(--ivory) 84%, #ebe1ce 100%);
+  }
+
+  /* Natural vertical concertina crease/gutter */
+  .spread-gutter {
+    height: auto;
+    width: 22px;
+    border-top: 0;
+    border-bottom: 0;
+    border-left: 1px solid var(--copper-hair);
+    border-right: 1px solid var(--copper-hair);
+    background: linear-gradient(90deg, #e5d8c0 0%, #f1e8d6 50%, #e5d8c0 100%);
+  }
+}
+
+/* Keep the brief 3D fold from widening the scrollable spread. */
+.spread.is-entering { overflow: clip; }
+
+/* Concertina fold/unfold transition (brief, edge-localized, zero prolonged text bend) */
+@keyframes concertinaLeft {
+  0% {
+    opacity: 0.6;
+    transform: perspective(1400px) rotateY(4deg);
+    transform-origin: right center;
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1400px) rotateY(0deg);
+    transform-origin: right center;
+  }
+}
+
+@keyframes concertinaRight {
+  0% {
+    opacity: 0.6;
+    transform: perspective(1400px) rotateY(-4deg);
+    transform-origin: left center;
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1400px) rotateY(0deg);
+    transform-origin: left center;
+  }
+}
+
+@keyframes botanicalSettle {
+  0% {
+    opacity: 0.75;
+    transform: translateY(10px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes tabRuleSlide {
+  0% {
+    opacity: 0.65;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.spread.is-entering .page-left {
+  animation: concertinaLeft 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.spread.is-entering .page-right {
+  animation: concertinaRight 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.spread.is-entering .plate-art {
+  animation: botanicalSettle 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tab-panel.is-animating,
+.menu-list.is-animating {
+  animation: tabRuleSlide 200ms ease-out both;
+}
+
+/* Folio Headers */
+.folio-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-bottom: 0.55rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+.folio-head .folio-label {
+  margin: 0;
+}
+
+.folio-num {
+  font-family: var(--font-serif);
+  font-size: 0.875rem;
+  font-style: italic;
+  color: var(--pine);
+}
+
+/* Headings & Text */
+.spread-heading {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--pine);
+}
+
+.spread-heading--cover {
+  font-size: clamp(1.8rem, 3.2vw, 2.45rem);
+}
+
+html[lang="ta"] .spread-heading {
+  font-family: var(--font-tamil);
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  line-height: 1.3;
+}
+
+.sub-heading {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.names-companion {
+  margin: 0.25rem 0 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--moss);
+}
+
+.invite-lead,
+.spread-lead {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--pine);
+}
+
+html[lang="ta"] .invite-lead,
+html[lang="ta"] .spread-lead {
+  font-family: var(--font-tamil);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.body-copy {
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+  color: var(--moss);
+}
+
+.body-copy-sm {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  color: var(--moss-muted);
+}
+
+/* ==========================================================================
+   COVER PHOTO & BOTANICAL PLATES (NO DARK GRADIENTS, NO HALOS)
+   ========================================================================== */
+
+.portrait-frame {
+  margin: 0;
+  border: 1px solid var(--copper-hair);
+  padding: 6px;
+  background: var(--ivory-bright);
+  border-radius: 2px;
+}
+
+.couple-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  /* Keep couple faces centered in ~40-55% x, ~20% y */
+  object-position: 48% 18%;
+}
+
+@media (min-width: 900px) {
+  .couple-photo {
+    aspect-ratio: 4 / 3.4;
+    object-position: 48% 18%;
+  }
+}
+
+.plate-caption {
+  margin: 0.55rem 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.875rem;
+  color: var(--moss-muted);
+  text-align: center;
+}
+
+.plate-figure {
+  margin: 0 0 1rem;
+  text-align: center;
+}
+
+.plate-art {
+  display: block;
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  height: auto;
+  background: transparent;
+}
+
+.plate-art--feast {
+  max-width: 420px;
+}
+
+/* ==========================================================================
+   SPECIMEN LISTS, CARDS & ETIQUETTE BOXES
+   ========================================================================== */
+
+.specimen-list {
+  margin: 0 0 1rem;
+  padding: 0;
+  border-top: 1px solid var(--copper-hair);
+}
+
+.specimen-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.15rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+.specimen-row dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pine);
+}
+
+.specimen-row dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--moss);
+}
+
+@media (min-width: 520px) {
+  .specimen-row {
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 0.75rem;
+    align-items: baseline;
+  }
+}
+
+.specimen-card {
+  padding: 0.95rem 1rem;
+  background: var(--ivory-bright);
+  border: 1px solid var(--copper-hair);
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.95rem;
+}
+
+.muhurtham-time {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: var(--pine);
+  line-height: 1.2;
+}
+
+.muhurtham-sl {
+  margin: 0.15rem 0 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--moss);
+}
+
+.muhurtham-note {
+  margin: 0 0 0.45rem;
+  font-size: 0.875rem;
+  color: var(--moss);
+}
+
+.muhurtham-span {
+  margin: 0;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--copper-hair);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.etiquette-box {
+  padding: 0.8rem 0.95rem;
+  margin-bottom: 1rem;
+  background: var(--celadon-soft);
+  border-left: 3px solid var(--pine);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.etiquette-box p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--moss);
+}
+
+.etiquette-box .card-kicker {
+  margin-bottom: 0.3rem;
+}
+
+.cover-actions,
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+
+/* ==========================================================================
+   TABS (CEREMONY & MENU)
+   ========================================================================== */
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+.tab-btn {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--pine-hair);
+  background: var(--ivory-bright);
+  color: var(--moss);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.tab-btn:hover {
+  background: var(--celadon-soft);
+}
+
+.tab-btn.is-active,
+.tab-btn[aria-selected="true"] {
+  background: var(--pine);
+  border-color: var(--pine);
+  color: var(--ivory-bright);
+}
+
+.panel-intro {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.ritual-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ritual-item {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+.ritual-item:last-child {
+  border-bottom: 0;
+}
+
+.ritual-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.45rem;
+  margin-bottom: 0.2rem;
+}
+
+.ritual-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.ritual-ta {
+  font-family: var(--font-tamil);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.ritual-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--moss);
+}
+
+.notes-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  font-size: 0.9375rem;
+  color: var(--moss);
+}
+
+.notes-list li {
+  margin-bottom: 0.65rem;
+}
+
+.panel-footnote {
+  margin: 0.85rem 0 0;
+  font-size: 0.84rem;
+  color: var(--moss-muted);
+}
+
+/* ==========================================================================
+   SCHEDULE TIMETABLE
+   ========================================================================== */
+
+.schedule-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--copper-hair);
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.78rem 0.5rem;
+  border-bottom: 1px solid var(--copper-hair);
+}
+
+.schedule-row--highlight {
+  background: var(--celadon-soft);
+}
+
+.schedule-time {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--pine);
+}
+
+.schedule-detail {
+  font-size: 0.9375rem;
+  color: var(--moss);
+}
+
+.status-note {
+  margin: 0.55rem 0 0;
+  min-height: 1.25em;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+/* ==========================================================================
+   BANANA-LEAF MENU LIST
+   ========================================================================== */
+
+.menu-filter-note {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  color: var(--moss-muted);
+}
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.menu-item {
+  padding: 0.65rem 0.8rem;
+  background: var(--ivory-bright);
+  border: 1px solid var(--copper-hair);
+  border-radius: var(--radius-sm);
+  transition: opacity 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.menu-item-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.menu-name {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.course-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.48rem;
+  border-radius: 999px;
+  background: var(--celadon);
+  color: var(--pine);
+}
+
+.menu-sub {
+  margin: 0.2rem 0 0;
+  font-size: 0.84rem;
+  color: var(--moss-muted);
+}
+
+/* Highlight state when Savory or Sweets & Fruit tab is selected */
+.menu-list[data-highlight="savory"] .menu-item[data-course="savory"],
+.menu-list[data-highlight="sweet"] .menu-item[data-course="sweet"] {
+  background: var(--celadon-soft);
+  border-color: var(--pine);
+}
+
+.menu-list[data-highlight="savory"] .menu-item[data-course="sweet"],
+.menu-list[data-highlight="sweet"] .menu-item[data-course="savory"] {
+  opacity: 0.58;
+}
+
+/* ==========================================================================
+   DIRECTIONS & VENUE
+   ========================================================================== */
+
+.venue-title {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+/* ==========================================================================
+   RSVP FORM & RESULT
+   ========================================================================== */
+
+.rsvp-deadline {
+  margin: 0 0 0.9rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--pine);
+}
+
+.rsvp-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.form-field label,
+.rsvp-fieldset legend {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.form-field input[type="text"],
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.7rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--moss);
+  background: var(--ivory-bright);
+  border: 1px solid var(--pine-hair);
+  border-radius: var(--radius-sm);
+}
+
+.form-field input[aria-invalid="true"] {
+  border-color: var(--error-ink);
+  background: var(--error-bg);
+}
+
+.rsvp-fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.rsvp-fieldset legend {
+  margin-bottom: 0.4rem;
+}
+
+.choice-group {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+@media (min-width: 500px) {
+  .choice-group {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.choice-card {
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--ivory-bright);
+  border: 1px solid var(--pine-hair);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--moss);
+}
+
+.choice-card:has(input:checked) {
+  background: var(--celadon-soft);
+  border-color: var(--pine);
+  color: var(--pine);
+}
+
+.choice-card input[type="radio"] {
+  accent-color: var(--pine);
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+.accept-fields {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.field-error {
+  margin: 0;
+  padding: 0.35rem 0.55rem;
+  background: var(--error-bg);
+  border-left: 3px solid var(--error-ink);
+  color: var(--error-ink);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.rsvp-result {
+  position: relative;
+  padding: 1.15rem 1.1rem;
+  background: var(--celadon-soft);
+  border: 1px solid var(--pine);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.result-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+/* Subtle optional copper petal accent on accept */
+.petal-flourish {
+  position: relative;
+  height: 22px;
+  margin-bottom: 0.35rem;
+  pointer-events: none;
+}
+
+.petal {
+  position: absolute;
+  top: 2px;
+  width: 10px;
+  height: 6px;
+  border-radius: 70% 30% 70% 30%;
+  background: var(--copper);
+  opacity: 0;
+  animation: petalDrift 1600ms ease-out forwards;
+}
+
+.petal.p1 { left: 12%; animation-delay: 0ms; }
+.petal.p2 { left: 30%; animation-delay: 140ms; }
+.petal.p3 { left: 50%; animation-delay: 80ms; }
+.petal.p4 { left: 70%; animation-delay: 200ms; }
+.petal.p5 { left: 86%; animation-delay: 110ms; }
+
+@keyframes petalDrift {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) rotate(0deg);
+  }
+  25% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 0.25;
+    transform: translateY(12px) rotate(32deg);
+  }
+}
+
+/* ==========================================================================
+   ALWAYS-VISIBLE BOTTOM SPREAD NAVIGATION
+   ========================================================================== */
+
+.spread-nav {
+  flex: none;
+  margin-top: 0.55rem;
+  padding: 0.45rem 0.65rem;
+  background: var(--ivory-bright);
+  border: 1px solid var(--copper-hair);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.spread-nav-right {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.btn-nav {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--pine);
+  background: var(--ivory);
+  color: var(--pine);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.btn-nav:hover:not(:disabled) {
+  background: var(--celadon);
+}
+
+.btn-nav:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.btn-nav-rsvp {
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--pine);
+  background: var(--pine);
+  color: var(--ivory-bright);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.btn-nav-rsvp:hover {
+  background: var(--pine-hover);
+}
+
+.folio-indicator {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--pine);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 420px) {
+  .spread-nav {
+    padding: 0.4rem 0.45rem;
+    gap: 0.25rem;
+  }
+
+  .spread-nav-right {
+    gap: 0.25rem;
+  }
+
+  .btn-nav {
+    padding: 0.45rem 0.55rem;
+    font-size: 0.78rem;
+    gap: 0.2rem;
+  }
+
+  .btn-nav-rsvp {
+    padding: 0.45rem 0.6rem;
+    font-size: 0.78rem;
+  }
+
+  .folio-indicator {
+    font-size: 0.8125rem;
+  }
+}
+
+@media (min-width: 960px) {
+  .spread-nav {
+    margin-top: 0.75rem;
+    margin-left: calc(188px + 1.35rem);
+    padding: 0.65rem 0.85rem;
+  }
+
+  .btn-nav {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .btn-nav-rsvp {
+    padding: 0.5rem 1.05rem;
+    font-size: 0.9rem;
+  }
+
+  .folio-indicator {
+    font-size: 1rem;
+  }
+}
+
+/* ==========================================================================
+   REDUCED MOTION: ALL CONTENT & TRANSITIONS IMMEDIATE
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .petal-flourish {
+    display: none !important;
+  }
+}
