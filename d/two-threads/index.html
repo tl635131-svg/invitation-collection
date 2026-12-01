@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two Threads — Anuki &amp; Janith · 20 November 2027</title>
+  <link rel="icon" type="image/webp" href="assets/loom.webp" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="app" class="app-root">
+    <!-- Intro Stage -->
+    <section id="intro-scene" class="intro-scene" data-scene="intro" aria-labelledby="intro-headline">
+      <div class="intro-media">
+        <figure class="photo-frame photo-frame--intro">
+          <img id="intro-image" src="assets/loom.webp" alt="Macro photograph of handwoven natural cotton and terracotta threads on a wooden loom" decoding="async" />
+        </figure>
+      </div>
+
+      <div class="intro-panel">
+        <div class="intro-panel-top">
+          <div class="intro-utility">
+            <span class="brand-mark" data-i18n="brand">Two Threads</span>
+            <button type="button" id="intro-lang-toggle" class="btn-ghost btn-lang" aria-label="Switch language to Sinhala">සිං</button>
+          </div>
+          <div class="weave-motif weave-motif--intro" aria-hidden="true">
+            <span class="thread-h t-clay"></span>
+            <span class="thread-h t-ink"></span>
+            <span class="thread-h t-clay"></span>
+            <span class="thread-v tv-1"></span>
+            <span class="thread-v tv-2"></span>
+            <span class="thread-v tv-3"></span>
+            <span class="thread-v tv-4"></span>
+          </div>
+          <p class="eyebrow" id="intro-eyebrow" data-i18n="intro.eyebrow">Dambulla · 20 November 2027</p>
+          <h1 class="intro-headline" id="intro-headline" data-i18n="intro.headline">Anuki Wijesinghe &amp; Janith Ekanayake</h1>
+          <p class="intro-summary" id="intro-summary" data-i18n="intro.summary"></p>
+          <p class="intro-craft" id="intro-craft" data-i18n="intro.craftNote"></p>
+        </div>
+
+        <div class="intro-actions">
+          <button type="button" id="open-btn" class="btn-primary" data-i18n="nav.open">Open invitation</button>
+          <button type="button" id="skip-btn" class="btn-secondary" data-i18n="nav.skip">Skip</button>
+          <button type="button" id="video-toggle-btn" class="btn-ghost" hidden data-i18n="nav.playVideo">Watch opening film</button>
+        </div>
+
+        <div id="video-slot" class="video-slot" hidden>
+          <div class="video-slot-bar">
+            <button type="button" id="video-close-btn" class="btn-ghost" data-i18n="nav.closeVideo">Close film</button>
+          </div>
+          <video id="opening-video" class="opening-video" controls playsinline preload="none"></video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main App Frame -->
+    <div id="main-shell" class="main-shell" hidden>
+      <header class="app-header">
+        <div class="header-inner">
+          <div class="header-brand">
+            <span class="brand-thread" aria-hidden="true"></span>
+            <span class="brand-title" data-i18n="coupleShort">Anuki &amp; Janith</span>
+          </div>
+
+          <nav class="desktop-nav" aria-label="Invitation sections" data-i18n-aria="nav.sectionMenuAria">
+            <button type="button" class="nav-link" data-nav="date" data-i18n="nav.date">Date</button>
+            <button type="button" class="nav-link" data-nav="programme" data-i18n="nav.programme">Programme</button>
+            <button type="button" class="nav-link" data-nav="travel" data-i18n="nav.travel">Travel</button>
+            <button type="button" class="nav-link" data-nav="rsvp" data-i18n="nav.rsvp">RSVP</button>
+          </nav>
+
+          <div class="header-actions">
+            <button type="button" id="replay-btn" class="btn-ghost btn-sm" data-i18n="nav.replay">Replay intro</button>
+            <button type="button" id="main-lang-toggle" class="btn-ghost btn-sm btn-lang" aria-label="Switch language to Sinhala">සිං</button>
+          </div>
+        </div>
+      </header>
+
+      <main id="stage" class="stage" tabindex="-1">
+        <!-- Scene 1: Set the Date -->
+        <section id="scene-date" class="scene scene-date" data-scene="date" aria-labelledby="date-headline">
+          <div class="editorial-grid">
+            <div class="editorial-copy">
+              <p class="eyebrow" data-i18n="date.eyebrow">01 · Set the date</p>
+              <h2 class="scene-headline" id="date-headline" data-i18n="date.headline">Saturday, 20 November 2027</h2>
+              <p class="venue-subline" data-i18n="date.venueLine">Jetwing Lake Dambulla · Asia/Colombo</p>
+
+              <div class="weave-motif weave-motif--band" aria-hidden="true">
+                <span class="thread-h t-clay"></span>
+                <span class="thread-h t-ink"></span>
+                <span class="thread-h t-clay"></span>
+                <span class="thread-v tv-1"></span>
+                <span class="thread-v tv-2"></span>
+                <span class="thread-v tv-3"></span>
+                <span class="thread-v tv-4"></span>
+                <span class="thread-v tv-5"></span>
+                <span class="thread-v tv-6"></span>
+              </div>
+
+              <p class="body-lead" data-i18n="date.lead"></p>
+
+              <div class="date-meta-row">
+                <span class="deadline-pill" data-i18n="date.deadlineBadge">Kindly RSVP by 1 November 2027</span>
+              </div>
+
+              <div class="date-actions">
+                <button type="button" id="ics-btn" class="btn-primary" data-i18n="date.calendarBtn">Add to calendar (.ics)</button>
+                <p id="ics-status" class="status-note" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="editorial-art">
+              <figure class="photo-frame photo-frame--landscape">
+                <img id="couple-image" src="assets/couple.webp" alt="Portrait of Anuki Wijesinghe and Janith Ekanayake standing together outdoors in warm afternoon light" decoding="async" />
+                <figcaption class="photo-caption" data-i18n="date.imageCaption"></figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- Scene 2: Wedding Programme -->
+        <section id="scene-programme" class="scene scene-programme" data-scene="programme" hidden aria-labelledby="programme-headline">
+          <div class="programme-head">
+            <div>
+              <p class="eyebrow" data-i18n="programme.eyebrow">02 · Wedding programme</p>
+              <h2 class="scene-headline" id="programme-headline" data-i18n="programme.headline">Afternoon &amp; evening order</h2>
+            </div>
+            <p class="body-lead programme-lead" data-i18n="programme.lead"></p>
+          </div>
+
+          <div class="weave-tabs" role="tablist" aria-label="Wedding programme sections" id="programme-tablist">
+            <button type="button" role="tab" id="tab-ceremony" class="weave-tab weave-tab--ceremony" aria-selected="true" aria-controls="panel-ceremony" tabindex="0" data-tab="ceremony">
+              <span class="weave-tab-plaque">
+                <span class="weave-tab-title" data-i18n="programme.tabs.ceremony.label">Ceremony</span>
+                <span class="weave-tab-meta" data-i18n="programme.tabs.ceremony.textureNote">Natural cotton &amp; charcoal twill</span>
+              </span>
+            </button>
+            <button type="button" role="tab" id="tab-reception" class="weave-tab weave-tab--reception" aria-selected="false" aria-controls="panel-reception" tabindex="-1" data-tab="reception">
+              <span class="weave-tab-plaque">
+                <span class="weave-tab-title" data-i18n="programme.tabs.reception.label">Reception</span>
+                <span class="weave-tab-meta" data-i18n="programme.tabs.reception.textureNote">Terracotta clay &amp; basketweave</span>
+              </span>
+            </button>
+          </div>
+
+          <div id="panel-ceremony" class="programme-panel" role="tabpanel" aria-labelledby="tab-ceremony">
+            <div class="editorial-grid editorial-grid--programme">
+              <div class="editorial-art">
+                <figure class="photo-frame photo-frame--landscape">
+                  <img id="poruwa-image" src="assets/poruwa.webp" alt="Carved wooden Poruwa ceremonial platform dressed in fresh white florals and natural fabric" decoding="async" />
+                  <figcaption class="photo-caption" data-i18n="programme.tabs.ceremony.imageCaption"></figcaption>
+                </figure>
+              </div>
+              <div class="editorial-copy">
+                <h3 class="subhead" data-i18n="programme.tabs.ceremony.scheduleTitle">Order of the afternoon</h3>
+                <ol class="schedule-list" id="ceremony-schedule"></ol>
+                <h3 class="subhead subhead--spaced" data-i18n="programme.tabs.ceremony.tipsTitle">Ceremony guidance</h3>
+                <dl class="tips-list" id="ceremony-tips"></dl>
+              </div>
+            </div>
+          </div>
+
+          <div id="panel-reception" class="programme-panel" role="tabpanel" aria-labelledby="tab-reception" hidden>
+            <div class="editorial-grid editorial-grid--programme">
+              <div class="editorial-art">
+                <figure class="photo-frame photo-frame--landscape">
+                  <img id="dinner-image" src="assets/dinner.webp" alt="Long outdoor dinner table set with unbleached linen, stoneware, and warm evening lanterns" decoding="async" />
+                  <figcaption class="photo-caption" data-i18n="programme.tabs.reception.imageCaption"></figcaption>
+                </figure>
+              </div>
+              <div class="editorial-copy">
+                <h3 class="subhead" data-i18n="programme.tabs.reception.scheduleTitle">Order of the evening</h3>
+                <ol class="schedule-list" id="reception-schedule"></ol>
+                <h3 class="subhead subhead--spaced" data-i18n="programme.tabs.reception.tipsTitle">Evening guidance</h3>
+                <dl class="tips-list" id="reception-tips"></dl>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Scene 3: Travel & Directions -->
+        <section id="scene-travel" class="scene scene-travel" data-scene="travel" hidden aria-labelledby="travel-headline">
+          <div class="travel-layout">
+            <div class="travel-intro">
+              <p class="eyebrow" data-i18n="travel.eyebrow">03 · Travel &amp; directions</p>
+              <h2 class="scene-headline" id="travel-headline" data-i18n="travel.headline">Jetwing Lake Dambulla</h2>
+              <p class="body-lead" data-i18n="travel.lead"></p>
+
+              <div class="weave-motif weave-motif--band" aria-hidden="true">
+                <span class="thread-h t-clay"></span>
+                <span class="thread-h t-ink"></span>
+                <span class="thread-h t-clay"></span>
+                <span class="thread-v tv-1"></span>
+                <span class="thread-v tv-2"></span>
+                <span class="thread-v tv-3"></span>
+                <span class="thread-v tv-4"></span>
+                <span class="thread-v tv-5"></span>
+                <span class="thread-v tv-6"></span>
+              </div>
+
+              <div class="venue-card">
+                <h3 class="subhead" data-i18n="travel.venueTitle">Venue &amp; official links</h3>
+                <p class="venue-address" data-i18n="travel.venueAddress"></p>
+                <div class="venue-links">
+                  <a id="official-venue-link" class="btn-primary" href="https://www.jetwinghotels.com/jetwinglake/weddings/" target="_blank" rel="noopener noreferrer" data-i18n="travel.officialLinkLabel">Official Jetwing Lake weddings page</a>
+                  <a id="maps-search-link" class="btn-secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Jetwing+Lake+Dambulla" target="_blank" rel="noopener noreferrer" data-i18n="travel.mapsLinkLabel">Search Jetwing Lake Dambulla on Google Maps</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="travel-notes" id="travel-notes"></div>
+          </div>
+        </section>
+
+        <!-- Scene 4: Local-only RSVP -->
+        <section id="scene-rsvp" class="scene scene-rsvp" data-scene="rsvp" hidden aria-labelledby="rsvp-headline">
+          <div class="rsvp-layout">
+            <div class="rsvp-intro">
+              <p class="eyebrow" data-i18n="rsvp.eyebrow">04 · Reply</p>
+              <h2 class="scene-headline" id="rsvp-headline" data-i18n="rsvp.headline">Kindly reply by 1 November</h2>
+              <p class="body-lead" data-i18n="rsvp.lead"></p>
+
+              <div class="weave-motif weave-motif--band" aria-hidden="true">
+                <span class="thread-h t-clay"></span>
+                <span class="thread-h t-ink"></span>
+                <span class="thread-h t-clay"></span>
+                <span class="thread-v tv-1"></span>
+                <span class="thread-v tv-2"></span>
+                <span class="thread-v tv-3"></span>
+                <span class="thread-v tv-4"></span>
+                <span class="thread-v tv-5"></span>
+                <span class="thread-v tv-6"></span>
+              </div>
+
+              <p class="preview-banner" data-i18n="rsvp.previewNotice"></p>
+            </div>
+
+            <div class="rsvp-surface">
+              <form id="rsvp-form" class="rsvp-form" novalidate>
+                <fieldset class="field-group">
+                  <legend class="field-label" data-i18n="rsvp.attendanceLegend">Will you join us?</legend>
+                  <div class="radio-row">
+                    <label class="radio-card">
+                      <input type="radio" name="attendance" value="accept" checked />
+                      <span data-i18n="rsvp.acceptLabel">Joyfully accept</span>
+                    </label>
+                    <label class="radio-card">
+                      <input type="radio" name="attendance" value="decline" />
+                      <span data-i18n="rsvp.declineLabel">Regretfully decline</span>
+                    </label>
+                  </div>
+                </fieldset>
+
+                <div class="field-group">
+                  <label class="field-label" for="rsvp-name" data-i18n="rsvp.nameLabel">Full name</label>
+                  <input id="rsvp-name" name="guestName" type="text" class="text-input" autocomplete="off" required />
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="rsvp-dietary" data-i18n="rsvp.dietaryLabel">Dietary notes (optional)</label>
+                  <input id="rsvp-dietary" name="dietary" type="text" class="text-input" autocomplete="off" />
+                </div>
+
+                <p id="rsvp-error" class="form-error" role="alert" hidden></p>
+
+                <div class="form-actions">
+                  <button type="submit" id="rsvp-submit-btn" class="btn-primary" data-i18n="rsvp.submitBtn">Preview reply</button>
+                </div>
+              </form>
+
+              <div id="rsvp-status" class="rsvp-status" hidden aria-live="polite">
+                <p class="eyebrow" data-i18n="rsvp.statusTitle">Preview reply recorded</p>
+                <dl class="status-grid">
+                  <div>
+                    <dt data-i18n="rsvp.statusGuestLabel">Guest</dt>
+                    <dd id="status-guest-val"></dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="rsvp.statusResponseLabel">Response</dt>
+                    <dd id="status-response-val"></dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="rsvp.statusDietaryLabel">Dietary notes</dt>
+                    <dd id="status-dietary-val"></dd>
+                  </div>
+                </dl>
+                <p class="status-foot" data-i18n="rsvp.statusFoot"></p>
+                <div class="form-actions">
+                  <button type="button" id="rsvp-edit-btn" class="btn-secondary" data-i18n="rsvp.editBtn">Edit reply</button>
+                  <button type="button" id="rsvp-clear-btn" class="btn-ghost" data-i18n="rsvp.clearBtn">Clear preview</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Distinct Footer Row: Back / Direct Access / Next -->
+      <footer class="app-footer" aria-label="Section stepping navigation">
+        <div class="footer-inner">
+          <button type="button" id="prev-btn" class="btn-secondary btn-step" data-i18n="nav.back">Back</button>
+
+          <div class="footer-direct" role="navigation" aria-label="Direct section access" data-i18n-aria="nav.sectionMenuAria">
+            <button type="button" class="direct-pill" data-nav="date">
+              <span class="pill-num">1</span>
+              <span class="pill-label" data-i18n="nav.date">Date</span>
+            </button>
+            <button type="button" class="direct-pill" data-nav="programme">
+              <span class="pill-num">2</span>
+              <span class="pill-label" data-i18n="nav.programme">Programme</span>
+            </button>
+            <button type="button" class="direct-pill" data-nav="travel">
+              <span class="pill-num">3</span>
+              <span class="pill-label" data-i18n="nav.travel">Travel</span>
+            </button>
+            <button type="button" class="direct-pill" data-nav="rsvp">
+              <span class="pill-num">4</span>
+              <span class="pill-label" data-i18n="nav.rsvp">RSVP</span>
+            </button>
+          </div>
+
+          <button type="button" id="next-btn" class="btn-primary btn-step" data-i18n="nav.next">Next</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

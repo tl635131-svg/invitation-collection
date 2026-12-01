@@ -1,0 +1,270 @@
+{
+  "openingVideo": "assets/opening.mp4",
+  "event": {
+    "dateISO": "2027-11-20",
+    "timezone": "Asia/Colombo",
+    "startLocal": "20271120T153000",
+    "endLocal": "20271120T223000",
+    "rsvpDeadlineISO": "2027-11-01",
+    "venueName": "Jetwing Lake Dambulla",
+    "venueAddress": "Wewalawewa, Dambulla 21100, Sri Lanka",
+    "venueUrl": "https://www.jetwinghotels.com/jetwinglake/weddings/",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jetwing+Lake+Dambulla"
+  },
+  "assets": {
+    "loom": "assets/loom.webp",
+    "couple": "assets/couple.webp",
+    "poruwa": "assets/poruwa.webp",
+    "dinner": "assets/dinner.webp"
+  },
+  "locales": {
+    "en": {
+      "htmlLang": "en",
+      "pageTitle": "Two Threads — Anuki & Janith · 20 November 2027",
+      "brand": "Two Threads",
+      "couple": "Anuki Wijesinghe & Janith Ekanayake",
+      "coupleShort": "Anuki & Janith",
+      "nav": {
+        "date": "Date",
+        "programme": "Programme",
+        "travel": "Travel",
+        "rsvp": "RSVP",
+        "back": "Back",
+        "next": "Next",
+        "replay": "Replay intro",
+        "langToggle": "සිං",
+        "langToggleAria": "Switch language to Sinhala",
+        "open": "Open invitation",
+        "skip": "Skip",
+        "playVideo": "Watch opening film",
+        "closeVideo": "Close film",
+        "sectionMenuAria": "Invitation sections"
+      },
+      "intro": {
+        "eyebrow": "Dambulla · 20 November 2027",
+        "headline": "Anuki Wijesinghe & Janith Ekanayake",
+        "summary": "Join us by the lake in Dambulla for an afternoon Poruwa ceremony and an evening under the trees.",
+        "craftNote": "Visual motif inspired by UNESCO Dumbara Ratā Kalāla hana artisan weaving — an original decorative pattern, distinct from the wedding ritual.",
+        "imageAlt": "Macro photograph of handwoven natural cotton and terracotta threads on a wooden loom"
+      },
+      "date": {
+        "eyebrow": "01 · Set the date",
+        "headline": "Saturday, 20 November 2027",
+        "venueLine": "Jetwing Lake Dambulla · Asia/Colombo",
+        "lead": "Two families, two paths, woven into one quiet afternoon in the dry zone. We gather at three-thirty as the heat softens over the tank.",
+        "deadlineBadge": "Kindly RSVP by 1 November 2027",
+        "calendarBtn": "Add to calendar (.ics)",
+        "calendarSaved": "Calendar file downloaded for 20 November 2027 (3:30 PM Asia/Colombo).",
+        "imageAlt": "Portrait of Anuki Wijesinghe and Janith Ekanayake standing together outdoors in warm afternoon light",
+        "imageCaption": "Anuki & Janith — photographed ahead of November 2027"
+      },
+      "programme": {
+        "eyebrow": "02 · Wedding programme",
+        "headline": "Afternoon & evening order",
+        "lead": "Select either woven band to move between the daytime Poruwa ceremony and the lakeside reception.",
+        "tablistAria": "Wedding programme sections",
+        "tabs": {
+          "ceremony": {
+            "label": "Ceremony",
+            "textureNote": "Natural cotton & charcoal twill",
+            "imageAlt": "Carved wooden Poruwa ceremonial platform dressed in fresh white florals and natural fabric",
+            "imageCaption": "Poruwa ceremony · 3:30 PM – 5:30 PM",
+            "scheduleTitle": "Order of the afternoon",
+            "schedule": [
+              { "time": "3:30 PM", "title": "Guests arrive", "detail": "Welcome refreshments on the lawn overlooking the water." },
+              { "time": "3:50 PM", "title": "Seated for ceremony", "detail": "Please take your seats around the Poruwa pavilion." },
+              { "time": "4:08 PM", "title": "Poruwa nekath", "detail": "Auspicious time for the traditional blessings and vows." },
+              { "time": "5:00 PM", "title": "Family photographs", "detail": "Group portraits with both families before dusk." }
+            ],
+            "tipsTitle": "Ceremony guidance",
+            "tips": [
+              { "label": "Attire", "text": "Breathable silk, handloom cotton, kandyan sari, or light linen suiting. Grass walkways suit block heels or flats." },
+              { "label": "Arrival", "text": "Allow twenty minutes before 3:50 PM to park, greet family, and settle before the drums begin." },
+              { "label": "Ritual note", "text": "Photography is welcomed softly from your seats during the nekath; please keep the central aisle clear." }
+            ]
+          },
+          "reception": {
+            "label": "Reception",
+            "textureNote": "Terracotta clay & basketweave",
+            "imageAlt": "Long outdoor dinner table set with unbleached linen, stoneware, and warm evening lanterns",
+            "imageCaption": "Lakeside reception · 6:30 PM onward",
+            "scheduleTitle": "Order of the evening",
+            "schedule": [
+              { "time": "6:30 PM", "title": "Dinner", "detail": "Sri Lankan heritage feast and seasonal dishes served under the pavilion." },
+              { "time": "7:30 PM", "title": "Dancing", "detail": "Live acoustic ensemble followed by music and dancing into the night." }
+            ],
+            "tipsTitle": "Evening guidance",
+            "tips": [
+              { "label": "Dinner", "text": "A seated buffet with clearly marked vegetarian, vegan, and nut-free selections. Note any allergies in your RSVP." },
+              { "label": "Evening breeze", "text": "November nights by the lake cool pleasantly after sunset; a light shawl or jacket is useful." },
+              { "label": "Craft motif", "text": "Table textiles echo the Dumbara Ratā Kalāla loom bands featured throughout this invitation." }
+            ]
+          }
+        }
+      },
+      "travel": {
+        "eyebrow": "03 · Travel & directions",
+        "headline": "Jetwing Lake Dambulla",
+        "lead": "Set amid quiet scrub forest and tank waters just off the Dambulla–Kandalama road, roughly three and a half hours from Colombo.",
+        "venueTitle": "Venue & official links",
+        "venueAddress": "Wewalawewa, Dambulla 21100, Sri Lanka · Timezone: Asia/Colombo (UTC+05:30)",
+        "officialLinkLabel": "Official Jetwing Lake weddings page",
+        "mapsLinkLabel": "Search Jetwing Lake Dambulla on Google Maps",
+        "notes": [
+          { "title": "From Colombo & BIA Airport", "text": "Take the E01/E03 toward Kurunegala, then the A6 through Galewela to Dambulla. Allow 3.5 to 4 hours by car." },
+          { "title": "From Kandy", "text": "Approximately 2 hours north via the A9 through Matale and Naula." },
+          { "title": "Parking & stays", "text": "Valet and complimentary guest parking are available at the main porte-cochère. Mention Wijesinghe–Ekanayake if booking a room." }
+        ]
+      },
+      "rsvp": {
+        "eyebrow": "04 · Reply",
+        "headline": "Kindly reply by 1 November",
+        "lead": "Confirm your seat for the afternoon ceremony and evening dinner.",
+        "previewNotice": "Local preview only — entries remain in this browser session and are never transmitted or stored permanently.",
+        "attendanceLegend": "Will you join us?",
+        "acceptLabel": "Joyfully accept",
+        "declineLabel": "Regretfully decline",
+        "nameLabel": "Full name",
+        "namePlaceholder": "e.g. Nimali Perera",
+        "dietaryLabel": "Dietary notes (optional)",
+        "dietaryPlaceholder": "Vegetarian, allergies, or none",
+        "submitBtn": "Preview reply",
+        "editBtn": "Edit reply",
+        "clearBtn": "Clear preview",
+        "errorNoName": "Please enter your name before previewing your reply.",
+        "statusTitle": "Preview reply recorded",
+        "statusGuestLabel": "Guest",
+        "statusResponseLabel": "Response",
+        "statusDietaryLabel": "Dietary notes",
+        "statusEmptyDietary": "None noted",
+        "statusAcceptText": "Attending — Saturday 20 November 2027",
+        "statusDeclineText": "Unable to attend — sending warm wishes",
+        "statusFoot": "Preview only: no email or server request was sent."
+      }
+    },
+    "si": {
+      "htmlLang": "si",
+      "pageTitle": "හුය දෙකක් — අනුකි සහ ජනිත් · 2027 නොවැම්බර් 20",
+      "brand": "හුය දෙකක්",
+      "couple": "අනුකි විජේසිංහ සහ ජනිත් ඒකනායක",
+      "coupleShort": "අනුකි සහ ජනිත්",
+      "nav": {
+        "date": "දිනය",
+        "programme": "වැඩසටහන",
+        "travel": "ගමන් මග",
+        "rsvp": "පිළිතුර",
+        "back": "ආපසු",
+        "next": "ඊළඟ",
+        "replay": "මුල සිට",
+        "langToggle": "EN",
+        "langToggleAria": "Switch language to English",
+        "open": "ආරාධනාව විවෘත කරන්න",
+        "skip": "මඟ හරින්න",
+        "playVideo": "ආරම්භක වීඩියෝව බලන්න",
+        "closeVideo": "වසන්න",
+        "sectionMenuAria": "ආරාධනා කොටස්"
+      },
+      "intro": {
+        "eyebrow": "දඹුල්ල · 2027 නොවැම්බර් 20",
+        "headline": "අනුකි විජේසිංහ සහ ජනිත් ඒකනායක",
+        "summary": "දඹුල්ල වැව් ඉවුරේ පැවැත්වෙන පෝරුවේ චාරිත්‍රයට සහ සැන්දෑ භෝජන සංග්‍රහයට ඔබට ගෞරවයෙන් ඇරයුම් කරමු.",
+        "craftNote": "මෙහි රටාව යුනෙස්කෝ උරුමයක් වන දුම්බර රටා කළාල හණ විවීමේ කලාව ඇසුරින් නිර්මාණය කළ අලංකාර සැරසිල්ලකි; එය විවාහ චාරිත්‍රයක් නොවේ.",
+        "imageAlt": "දැව පෙහෙකම් යන්ත්‍රයක ස්වාභාවික කපු සහ මැටි පැහැ නූල් විවීමේ සමීප ඡායාරූපය"
+      },
+      "date": {
+        "eyebrow": "01 · දිනය වෙන් කරගන්න",
+        "headline": "2027 නොවැම්බර් 20 සෙනසුරාදා",
+        "venueLine": "ජෙට්වින් ලේක් දඹුල්ල · Asia/Colombo",
+        "lead": "පවුල් දෙකක්, ගමන් මං දෙකක් එක් සුන්දර සැන්දෑවකට එක්වන දිනයයි. සවස 3:30 ට අපි වැව් ඉවුරේදී හමුවෙමු.",
+        "deadlineBadge": "කරුණාකර 2027 නොවැම්බර් 1 ට පෙර දන්වන්න",
+        "calendarBtn": "දින දසුනට එක් කරන්න (.ics)",
+        "calendarSaved": "2027 නොවැම්බර් 20 (ප.ව. 3:30 Asia/Colombo) සඳහා දින දසුන් ගොනුව බාගත විය.",
+        "imageAlt": "සැන්දෑ ආලෝකයේ සිටින අනුකි විජේසිංහ සහ ජනිත් ඒකනායකගේ ඡායාරූපය",
+        "imageCaption": "අනුකි සහ ජනිත් — 2027 නොවැම්බර් උත්සවයට පෙර"
+      },
+      "programme": {
+        "eyebrow": "02 · මංගල වැඩසටහන",
+        "headline": "දවසේ පෙළගැස්ම",
+        "lead": "පෝරුවේ චාරිත්‍රය සහ රාත්‍රී භෝජන සංග්‍රහය අතර මාරු වීමට පහත විවූ තීරු දෙකෙන් එකක් තෝරන්න.",
+        "tablistAria": "මංගල වැඩසටහන් කොටස්",
+        "tabs": {
+          "ceremony": {
+            "label": "චාරිත්‍රය",
+            "textureNote": "කපු සහ අඟුරු පැහැ විවීම",
+            "imageAlt": "සුදු මල් සහ ස්වාභාවික රෙදිවලින් සැරසූ පෝරුව",
+            "imageCaption": "පෝරුවේ චාරිත්‍රය · ප.ව. 3:30 – 5:30",
+            "scheduleTitle": "සවස් වරුවේ කාලසටහන",
+            "schedule": [
+              { "time": "3:30 PM", "title": "අමුත්තන්ගේ පැමිණීම", "detail": "වැව් ඉවුර අසල පිළිගැනීමේ පාන වර්ග පිරිනැමීම." },
+              { "time": "3:50 PM", "title": "අසුන් ගැනීම", "detail": "පෝරුව වටා ඇති අසුන්වල අසුන් ගන්න." },
+              { "time": "4:08 PM", "title": "පෝරුවේ නැකැත් වේලාව", "detail": "සාම්ප්‍රදායික ආශිර්වාද හා මංගල චාරිත්‍ර." },
+              { "time": "5:00 PM", "title": "පවුලේ ඡායාරූප", "detail": "දෙපාර්ශ්වයේ පවුල් සමඟ සමූහ ඡායාරූප ගැනීම." }
+            ],
+            "tipsTitle": "උපදෙස්",
+            "tips": [
+              { "label": "ඇඳුම", "text": "සැහැල්ලු සිල්ක්, අත්යන්ත්‍ර කපු, ඔසරිය හෝ සැහැල්ලු ඇඳුම් සුදුසුය. තණබිමට ගැළපෙන පාවහන් පළඳින්න." },
+              { "label": "පැමිණීම", "text": "ප.ව. 3:50 ට මිනිත්තු විස්සකට පෙර පැමිණීමෙන් පහසුවෙන් අසුන් ගත හැකිය." },
+              { "label": "චාරිත්‍ර සටහන", "text": "නැකැත් වේලාවේදී මැද මාවත නිදහස්ව තබමින් ඔබගේ අසුනේ සිට ඡායාරූප ගත හැකිය." }
+            ]
+          },
+          "reception": {
+            "label": "භෝජන සංග්‍රහය",
+            "textureNote": "මැටි පැහැ කොටු විවීම",
+            "imageAlt": "ලිනන් රෙදි, මැටි බඳුන් සහ පහන් වලින් සැරසූ රාත්‍රී භෝජන මේසය",
+            "imageCaption": "රාත්‍රී සංග්‍රහය · ප.ව. 6:30 සිට",
+            "scheduleTitle": "සැන්දෑ කාලසටහන",
+            "schedule": [
+              { "time": "6:30 PM", "title": "රාත්‍රී භෝජනය", "detail": "ශ්‍රී ලාංකේය රසැති ආහාර වේල වැව් ඉවුර අසලදී." },
+              { "time": "7:30 PM", "title": "සංගීතය හා නැටුම්", "detail": "සජීවී සංගීතය සමඟ රාත්‍රී සැමරුම." }
+            ],
+            "tipsTitle": "සැන්දෑ උපදෙස්",
+            "tips": [
+              { "label": "ආහාර", "text": "නිර්මාංශ සහ අසාත්මිකතා රහිත ආහාර වෙනම ලකුණු කර ඇත. විශේෂ අවශ්‍යතා පිළිතුරු පෝරමයේ සඳහන් කරන්න." },
+              { "label": "සැන්දෑ සුළඟ", "text": "නොවැම්බර් සැන්දෑවේ වැව් සුළඟ සිසිල් බැවින් සැහැල්ලු සළුවක් ප්‍රයෝජනවත් විය හැකිය." },
+              { "label": "රටා සටහන", "text": "මේස සැරසිලි ද දුම්බර රටා කළාල අත්කම් විවීමේ ආභාසයෙන් නිමවා ඇත." }
+            ]
+          }
+        }
+      },
+      "travel": {
+        "eyebrow": "03 · ගමන් මග",
+        "headline": "ජෙට්වින් ලේක් දඹුල්ල",
+        "lead": "දඹුල්ල–කණ්ඩලම මාර්ගය අසල නිසංසල වැව් ඉවුරක පිහිටි මෙම ස්ථානය කොළඹ සිට පැය තුනහමාරක පමණ දුරකින් පිහිටයි.",
+        "venueTitle": "ස්ථානය සහ නිල සබැඳි",
+        "venueAddress": "වැවලවැව, දඹුල්ල 21100, ශ්‍රී ලංකාව · වේලා කලාපය: Asia/Colombo (UTC+05:30)",
+        "officialLinkLabel": "ජෙට්වින් ලේක් නිල මංගල වෙබ් පිටුව",
+        "mapsLinkLabel": "Google Maps හි Jetwing Lake Dambulla සොයන්න",
+        "notes": [
+          { "title": "කොළඹ සහ කටුනායක සිට", "text": "කුරුණෑගල දෙසට අධිවේගී මාර්ගයෙන් පැමිණ ගලේවෙල හරහා A6 මාර්ගයෙන් දඹුල්ලට පැමිණෙන්න (පැය 3.5–4)." },
+          { "title": "මහනුවර සිට", "text": "මාතලේ සහ නාවුල හරහා A9 මාර්ගයෙන් පැය 2 ක පමණ ගමනකි." },
+          { "title": "රථ ගාල් හා නවාතැන්", "text": "ප්‍රධාන දොරටුව අසල නොමිලේ රථ ගාල් පහසුකම් ඇත. කාමර වෙන් කිරීමේදී විජේසිංහ–ඒකනායක නම සඳහන් කරන්න." }
+        ]
+      },
+      "rsvp": {
+        "eyebrow": "04 · පිළිතුරු දන්වන්න",
+        "headline": "නොවැම්බර් 1 ට පෙර දන්වන්න",
+        "lead": "පෝරුවේ චාරිත්‍රය සහ රාත්‍රී භෝජනය සඳහා ඔබගේ පැමිණීම තහවුරු කරන්න.",
+        "previewNotice": "පෙරදසුනක් පමණි — මෙහි ඇතුළත් කරන තොරතුරු අන්තර්ජාලයට යවනු නොලබන අතර ස්ථිරව සුරැකෙන්නේ නැත.",
+        "attendanceLegend": "ඔබ සහභාගී වන්නේද?",
+        "acceptLabel": "සතුටින් සහභාගී වෙමි",
+        "declineLabel": "කණගාටුයි, පැමිණිය නොහැක",
+        "nameLabel": "සම්පූර්ණ නම",
+        "namePlaceholder": "උදා: නිමාලි පෙරේරා",
+        "dietaryLabel": "ආහාර විශේෂතා (අත්‍යවශ්‍ය නොවේ)",
+        "dietaryPlaceholder": "නිර්මාංශ, අසාත්මිකතා, හෝ නැත",
+        "submitBtn": "පිළිතුර පෙරදසුන් කරන්න",
+        "editBtn": "වෙනස් කරන්න",
+        "clearBtn": "මකන්න",
+        "errorNoName": "පෙරදසුන සඳහා කරුණාකර ඔබගේ නම ඇතුළත් කරන්න.",
+        "statusTitle": "පිළිතුරු පෙරදසුන සටහන් විය",
+        "statusGuestLabel": "අමුත්තා",
+        "statusResponseLabel": "ප්‍රතිචාරය",
+        "statusDietaryLabel": "ආහාර සටහන්",
+        "statusEmptyDietary": "සඳහන් කර නැත",
+        "statusAcceptText": "සහභාගී වේ — 2027 නොවැම්බර් 20 සෙනසුරාදා",
+        "statusDeclineText": "සහභාගී වීමට නොහැක — සුබ පැතුම් එවමි",
+        "statusFoot": "පෙරදසුනක් පමණි: කිසිදු ඊමේල් හෝ සේවාදායක පණිවිඩයක් යවා නැත."
+      }
+    }
+  }
+}
