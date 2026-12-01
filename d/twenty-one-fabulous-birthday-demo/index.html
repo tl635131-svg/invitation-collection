@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#e790a5">
+  <meta name="description" content="Open a hand-painted invitation for a fabulous 21st birthday. A fictional, interactive demo.">
+  <title>Twenty-One & Fabulous · Birthday Demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="refinement.css">
+  <link rel="stylesheet" href="opening.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body class="sealed">
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div id="entrance" class="entrance" role="region" aria-label="Open your birthday invitation">
+    <button id="open" class="envelope-open" aria-label="Click here to open Maya's birthday invitation">
+      <span class="birthday-envelope" aria-hidden="true">
+        <span class="letter-preview"><img src="assets/bow.webp" alt=""><span>you're invited</span><strong>Maya is 21</strong><small>TWENTY-ONE &amp; FABULOUS</small></span>
+        <span class="envelope-base envelope-piece"></span>
+        <span class="fold-top envelope-piece"><svg viewBox="0 0 380 140" preserveAspectRatio="none"><path d="M1 1L190 139L379 1Z"/></svg></span>
+        <span class="envelope-pocket envelope-piece">
+          <span class="fold fold-left"></span><span class="fold fold-right"></span><span class="fold fold-bottom"></span>
+          <svg class="pocket-seams" viewBox="0 0 380 250" preserveAspectRatio="none"><path d="M0 0L190 140L380 0M0 250L146 112M380 250L234 112"/><rect x="1" y="1" width="378" height="248" rx="5"/></svg>
+          <span class="birthday-seal"><span>21</span></span>
+          <img class="envelope-ribbon" src="assets/bow.webp" alt="">
+          <img class="envelope-balloons" src="assets/balloons.webp" alt="">
+          <img class="envelope-flowers" src="assets/florals.webp" alt="">
+        </span>
+      </span>
+      <span class="tap-prompt"><svg viewBox="0 0 32 36" aria-hidden="true"><path d="M12 20V7a2.4 2.4 0 0 1 4.8 0v10.5-2a2.1 2.1 0 0 1 4.2 0v2-1a2.1 2.1 0 0 1 4.2 0v2a2.1 2.1 0 0 1 4.2 0v6.2c0 4-2.4 7.5-6.3 7.5h-5.4c-2.2 0-3.8-1.2-5.4-3.2l-6-7.5c-1.8-2.3 1.1-5 3-3.2l2.7 2.6M8 5l-2-2M14.4 1V0M21 5l2-2"/></svg><span>Click here</span></span>
+    </button>
+    <div class="gate-actions"><button id="gate-music" class="text-button" aria-pressed="false">Music off</button><button id="skip" class="text-button">Skip the opening</button></div>
+    <p class="demo-label">FICTIONAL BIRTHDAY DEMO</p>
+  </div>
+
+  <div id="invitation" hidden inert>
+    <header class="utility"><span class="demo-label">BIRTHDAY DEMO</span><button id="music" class="sound-button" aria-pressed="false">♫ <span>Music off</span></button></header>
+    <main class="invitation-paper">
+      <div class="gold-frame" aria-hidden="true"></div>
+      <section class="hero" id="celebrate" aria-labelledby="hero-title">
+        <img src="assets/florals.webp" alt="" class="art hero-floral-left" aria-hidden="true">
+        <img src="assets/florals.webp" alt="" class="art hero-floral-right" aria-hidden="true">
+        <img src="assets/bow.webp" alt="" class="art hero-bow" aria-hidden="true">
+        <p class="eyebrow">YOU'RE INVITED TO CELEBRATE</p>
+        <p class="name-script"><span data-name>Maya</span> is</p>
+        <h1 id="hero-title" tabindex="-1">Twenty-One<br><span>& Fabulous!</span></h1>
+        <div class="birthday-scene" role="img" aria-label="A watercolor illustration of a young adult woman celebrating her 21st birthday and cutting a floral birthday cake">
+          <div class="scene-glow" aria-hidden="true"></div>
+          <img src="assets/woman.webp" class="scene-woman art" alt="" aria-hidden="true">
+          <img src="assets/cake.webp" class="scene-cake art" alt="" aria-hidden="true">
+          <img src="assets/woman.webp" class="scene-hand art" alt="" aria-hidden="true">
+          <img src="assets/florals.webp" class="scene-florals art" alt="" aria-hidden="true">
+        </div>
+        <p class="hero-message">Same girl. Bigger dreams.<br>Let's make a little magic.</p>
+        <div class="event-basics"><p data-date>Saturday, October 24, 2026</p><p><span data-time>7:00 PM onwards</span></p><p data-venue>The Blossom Room</p><small data-zone>Toronto time · EDT</small></div>
+        <a class="button rose-button" href="#rsvp">Count me in</a>
+        <p class="scroll-note">A whole night of beautiful moments</p><span class="scroll-stem" aria-hidden="true"></span>
+      </section>
+
+      <section class="countdown-section reveal" aria-labelledby="count-title">
+        <p class="eyebrow">THE COUNTDOWN IS ON</p><h2 id="count-title">Until we celebrate</h2>
+        <div class="countdown" aria-label="Time until the demo birthday celebration"><div><b id="days">00</b><span>days</span></div><i>:</i><div><b id="hours">00</b><span>hours</span></div><i>:</i><div><b id="minutes">00</b><span>mins</span></div><i>:</i><div><b id="seconds">00</b><span>secs</span></div></div>
+        <p id="count-status" class="secondary">One night. A hundred little memories.</p>
+        <div class="confetti-line" aria-hidden="true">✦ <span>♥</span> ✧ <span>♥</span> ✦</div>
+      </section>
+
+      <section class="party-section reveal" id="the-night" aria-labelledby="night-title">
+        <div class="section-copy"><p class="eyebrow">DINNER · MUSIC · CAKE · DANCING</p><h2 id="night-title">A little more life.<br>A little more sparkle.</h2><p>Come for the candles. Stay for the dancing.<br>We're filling this new chapter with the people<br>who make everything brighter.</p></div>
+        <div class="night-plan"><div><time>7:00 PM</time><span>Hugs & a welcome toast</span></div><div><time>7:30 PM</time><span>Dinner with our favorite people</span></div><div><time>8:30 PM</time><span>Make a wish & cut the cake</span></div><div><time>9:00 PM</time><span>A dance floor full of memories</span></div></div>
+      </section>
+
+      <section class="location-section reveal" aria-labelledby="location-title">
+        <img src="assets/florals.webp" alt="" class="art location-floral" aria-hidden="true">
+        <div class="location-note"><p class="eyebrow">MEET US AT</p><h2 id="location-title" data-venue>The Blossom Room</h2><p class="venue-line" data-venue-line>Fictional garden lounge · Toronto</p><div class="note-rule" aria-hidden="true"></div><p data-date>Saturday, October 24, 2026</p><p data-time>7:00 PM onwards</p><p class="secondary">This is a fictional venue for the demo.<br>A real invitation can include its address and directions.</p></div>
+      </section>
+
+      <section class="dress-section reveal" aria-labelledby="dress-title"><p class="eyebrow">A LITTLE DRESS-UP</p><h2 id="dress-title">Wear your happy</h2><p>Garden-party chic, with a touch of sparkle.<br>Think rose pink, soft lilac, or a little gold.<br>Bring shoes that love to dance.</p><div class="swatches" aria-label="Suggested colors: rose pink, lilac, teal and gold"><span class="pink"></span><span class="lilac"></span><span class="teal"></span><span class="gold"></span></div><img src="assets/gifts.webp" class="art gifts-art" alt="Watercolor pink and lilac gifts tied with ribbons"><p class="gift-note">Your company is the loveliest gift.</p></section>
+
+      <section class="rsvp-section reveal" id="rsvp" aria-labelledby="rsvp-title"><img src="assets/bow.webp" alt="" class="art rsvp-bow" aria-hidden="true"><p class="eyebrow">SAVE A LITTLE SPOT FOR YOU</p><h2 id="rsvp-title">Shall we celebrate?</h2><p>Please RSVP by <span data-rsvp-date>October 17</span></p><p class="form-demo-note">Try the demo below with a pretend name.<br>Your response stays on this page and isn't sent.</p>
+        <form id="rsvp-form"><label for="guest-name">Your name</label><input id="guest-name" name="guestName" autocomplete="off" placeholder="e.g. Taylor" required maxlength="60"><fieldset><legend>Will you be joining us?</legend><div class="attendance-options"><label><input type="radio" name="attendance" value="yes" checked><span>I'll be there!</span></label><label><input type="radio" name="attendance" value="no"><span>Sending love</span></label></div></fieldset><button class="button rose-button" type="submit">Try demo RSVP</button></form><div id="rsvp-result" class="rsvp-result" role="status" hidden></div><button id="edit-rsvp" class="text-button" hidden>Try another response</button>
+      </section>
+      <footer><img src="assets/florals.webp" class="art footer-floral" alt="" aria-hidden="true"><p class="sign-off">Here's to beautiful moments<br>& a brighter tomorrow.</p><p class="signature">With love, <span data-name>Maya</span> ♡</p><button id="replay" class="text-button">Replay the opening</button><p class="demo-label">FICTIONAL DEMO · NO REAL EVENT OR RSVP</p></footer>
+    </main>
+  </div>
+  <noscript><div class="noscript">This invitation needs JavaScript for its opening animation. The demo celebration is Maya's 21st birthday, Saturday October 24, 2026 at 7 PM in the fictional Blossom Room, Toronto.</div></noscript>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>

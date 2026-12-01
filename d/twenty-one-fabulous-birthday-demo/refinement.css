@@ -1,0 +1,95 @@
+/* Screenshot-led composition revision: keep decorations anchored and leave copy clear. */
+.envelope-stage{width:min(78vw,338px);height:252px;margin-top:26px;filter:drop-shadow(0 6px 25px #c9933231)}
+.envelope-back{background:linear-gradient(142deg,#d77497,#de8aaa 63%,#ca658c);box-shadow:0 14px 25px #6b3d4838,inset 0 0 0 1px #e2c08a}
+.envelope-front{background:linear-gradient(148deg,#f6bad0,#e89dba 62%,#dc88aa)}
+.envelope-front::before{opacity:.13}
+.envelope-front span{bottom:24px;font-size:24px;color:#84354f;text-shadow:0 1px #f9d4dd}
+.envelope-seams{position:absolute;z-index:5;left:0;top:10px;width:100%;height:216px;pointer-events:none;overflow:visible;filter:drop-shadow(0 0 3px #efc578)}
+.envelope-seams path,.envelope-seams rect{fill:none;stroke:#e7bd7b;stroke-width:1.3;opacity:.8}
+.envelope-seams rect{opacity:.45;stroke-width:.8}
+.envelope-flap{background:linear-gradient(145deg,#f4bfd0,#eaa7c0);filter:drop-shadow(0 3px 2px #af5c8033)}
+.seal{background:radial-gradient(circle at 35% 28%,#f8df9c,#d8af64 54%,#b07a34);border-color:#f3d992;box-shadow:0 3px 6px #733e4045,0 0 14px #eac77465,0 0 33px #dbaa4933;animation:seal-light 5s ease-in-out infinite}
+.seal span{font-size:23px}
+.gate-bow{width:108px;left:calc(50% - 54px);top:-19px;filter:drop-shadow(0 2px 1px #9d53681c)}
+.gate-flowers{width:89px;right:-17px;top:12px;bottom:auto;transform:rotate(-17deg);z-index:7}
+.gate-balloons{width:74px;height:132px;left:-17px;top:-15px;z-index:0;transform:rotate(-6deg);animation:none}
+.seam-glints{position:absolute;inset:0;pointer-events:none;z-index:7}
+.seam-glints i{position:absolute;width:4px;height:4px;background:#ffe6a8;border-radius:50%;box-shadow:0 0 6px 3px #f4ce8b80;animation:seam-light 5s ease-in-out infinite}
+.seam-glints i:first-child{left:15%;top:44px}.seam-glints i:last-child{right:16%;top:188px;animation-delay:2.5s}
+.preview-card{border:1px solid #b28a4e;box-shadow:0 4px 7px #81534b22,inset 0 0 0 5px #fff8ec,inset 0 0 0 6px #e2c99c}
+.preview-card strong{font-size:39px}
+.opening .envelope-seams,.opening .seam-glints{animation:envelope-away 1.1s 1.85s ease-in forwards}
+.opening .seal{animation:seal-away .4s forwards}
+.opening .envelope-stage{filter:drop-shadow(0 8px 24px #e6bd6c55)}
+@keyframes seal-light{50%{box-shadow:0 3px 6px #733e4045,0 0 17px #efcc8b80,0 0 33px #dbaa493d}}
+@keyframes seam-light{0%,75%,100%{opacity:.25}35%,45%{opacity:.9}}
+.hero{padding:89px 50px 49px;min-height:auto}
+.hero .eyebrow{margin-bottom:13px;font-size:10px;letter-spacing:.17em}
+.hero-floral-left,.hero-floral-right{width:105px;top:9px;opacity:.85}
+.hero-floral-left{left:12px;transform:rotate(-11deg)}.hero-floral-right{right:12px;transform:scaleX(-1) rotate(-11deg)}
+.hero-bow{width:129px;top:17px;left:calc(50% - 64.5px);animation:none}
+.name-script{font-size:33px;line-height:1.1;margin-bottom:6px}
+.hero h1{font-size:66px;line-height:1.03;letter-spacing:0}
+.hero h1 span{font-size:.84em;padding-top:5px}
+.birthday-scene{position:relative;width:370px;height:454px;max-width:100%;margin:20px auto 14px;isolation:isolate}
+.scene-glow{position:absolute;inset:15% 0 0;background:radial-gradient(ellipse at 50% 60%,#edcb8940,transparent 69%);z-index:-1}
+.scene-woman,.scene-hand{position:absolute;width:320px;height:345px;object-fit:contain;left:calc(50% - 160px);top:0;z-index:1}
+.scene-hand{z-index:4;clip-path:polygon(30% 68%,49% 73%,65% 90%,65% 93%,49% 88%,35% 86%,30% 80%)}
+.scene-cake{position:absolute;width:164px;height:205px;object-fit:contain;left:calc(50% - 44px);bottom:0;z-index:2;filter:drop-shadow(0 4px 5px #7e592418)}
+.scene-florals{position:absolute;width:81px;left:calc(50% - 70px);bottom:14px;z-index:3;transform:rotate(-14deg)}
+#invitation:not([hidden]) .scene-woman,#invitation:not([hidden]) .scene-hand{animation:portrait-settle .85s .15s ease-out both}
+#invitation:not([hidden]) .scene-cake{animation:portrait-settle .85s .3s ease-out both}
+@keyframes portrait-settle{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+.hero-message{font-size:18px;line-height:1.5}
+.event-basics{margin-top:23px;margin-bottom:24px;font-size:17px;line-height:1.65}
+.event-basics p:nth-child(3){font-size:21px}
+.hero .scroll-note{margin-top:25px}
+.cake-art,.gifts-art{animation:none}
+.location-floral{width:119px;left:15px;top:51px;opacity:.9}
+.location-note{transform:none}
+.rsvp-bow{width:147px;top:25px;left:calc(50% - 73.5px)}
+.rsvp-section{padding-top:111px}
+.gifts-art{width:213px}.footer-floral{width:270px;left:calc(50% - 135px);bottom:-89px}
+/* The only continual entrance motion is gentle lighting on the gold hardware. */
+.confetti-burst{display:none}
+@media(max-width:600px){
+ .hero{padding:85px 27px 38px;min-height:auto}
+ .hero .eyebrow{font-size:9px;letter-spacing:.14em;margin-bottom:12px}
+ .hero-floral-left,.hero-floral-right{width:72px;top:26px}
+ .hero-floral-left{left:16px}.hero-floral-right{right:16px}
+ .hero-bow{width:98px;top:28px;left:calc(50% - 49px)}
+ .name-script{font-size:29px;margin-bottom:5px}
+ .hero h1{font-size:clamp(46px,13vw,54px);line-height:1.04}
+ .hero h1 span{font-size:.86em;padding-top:4px}
+ .birthday-scene{width:316px;height:396px;margin:18px auto 17px}
+ .scene-woman,.scene-hand{width:280px;height:303px;left:calc(50% - 140px)}
+ .scene-cake{width:145px;height:181px;left:calc(50% - 40px)}
+ .scene-florals{width:66px;left:calc(50% - 57px);bottom:11px}
+ .hero-message{font-size:17px}
+ .event-basics{font-size:16px;margin:24px auto 24px}
+ .location-floral{width:87px;left:16px;top:46px}.location-note{padding-top:36px}
+ .rsvp-section{padding-top:112px}.rsvp-bow{width:135px;left:calc(50% - 67.5px);top:22px}
+ .rsvp-section h2{font-size:43px}.gifts-art{width:196px}
+}
+@media(max-width:355px){
+ .envelope-stage{height:228px;width:78vw}
+ .envelope-seams{height:192px}.envelope-front span{font-size:21px;bottom:24px}
+ .gate-balloons{width:57px;height:112px;left:-12px;top:-11px}
+ .gate-flowers{width:74px;right:-12px;top:12px}
+ .gate-bow{width:88px;left:calc(50% - 44px);top:-15px}
+ .seam-glints i:last-child{top:168px}
+ .hero{padding-top:85px}.hero h1{font-size:43px}
+ .hero-floral-left,.hero-floral-right{width:63px;top:31px}
+ .hero-bow{width:88px;left:calc(50% - 44px);top:31px}
+ .birthday-scene{height:363px;width:270px}
+ .scene-woman,.scene-hand{width:248px;height:275px;left:calc(50% - 124px)}
+ .scene-cake{width:132px;height:165px;left:calc(50% - 35px)}
+ .scene-florals{width:57px;left:calc(50% - 50px)}
+}
+@media(max-height:510px){
+ .envelope-stage{width:248px;height:233px}
+ .gate-balloons{width:62px;left:-13px}.gate-flowers{width:79px;right:-13px}
+ .gate-bow{width:91px;left:calc(50% - 45.5px)}
+ .envelope-front span{font-size:21px}.hero{min-height:auto}
+}
+@media(prefers-reduced-motion:reduce){.seal,.seam-glints i{animation:none!important}}
