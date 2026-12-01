@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Kavindu &amp; Sanduni · Suba Mangalam · 20.03.2027</title>
+<meta name="description" content="Wedding invitation of Kavindu Perera &amp; Sanduni Jayawardena — Kandy, 20 March 2027" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Pinyon+Script&family=Noto+Serif+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%23c89b3c%22/%3E%3Ctext x=%2250%22 y=%2264%22 font-size=%2238%22 text-anchor=%22middle%22 fill=%22%23fffaf0%22 font-family=%22serif%22%3EK%26S%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lang-en">
+
+<!-- ============ ENVELOPE OVERLAY ============ -->
+<div id="envelope" class="envelope" data-stage="closed">
+  <div class="env-frame">
+    <img class="env-poster" src="assets/envelope.webp" alt="Ivory cotton envelope with gold wax seal" />
+    <video id="envVideo" class="env-video" playsinline muted preload="auto" poster="assets/envelope.webp" data-src="assets/envelope-opening.mp4"></video>
+    <div class="env-sheen"></div>
+    <div class="env-text env-text-top">
+      <span class="foil small t" data-en="The Wedding Invitation of" data-si="විවාහ මංගල ආරාධනය">The Wedding Invitation of</span>
+      <span class="script foil env-names">Kavindu <em>&amp;</em> Sanduni</span>
+    </div>
+    <button id="sealBtn" class="seal-hotspot" aria-label="Tap the wax seal to open">
+      <span class="seal-ripple"></span><span class="seal-ripple r2"></span><span class="seal-ring"></span>
+    </button>
+    <div class="env-text env-text-bottom">
+      <span class="tap-hint t" data-en="Tap the golden seal to open" data-si="විවෘත කිරීමට රන් මුද්‍රාව ස්පර්ශ කරන්න">Tap the golden seal to open</span>
+      <span class="env-date">XX · III · MMXXVII</span>
+    </div>
+  </div>
+</div>
+
+<div class="curtain curtain-l" aria-hidden="true"></div>
+<div class="curtain curtain-r" aria-hidden="true"></div>
+
+<canvas id="dust" class="fx-canvas dust" aria-hidden="true"></canvas>
+<canvas id="fx" class="fx-canvas top" aria-hidden="true"></canvas>
+
+<!-- ============ FLOATING CONTROLS ============ -->
+<div class="controls" id="controls">
+  <button id="langBtn" class="pill" aria-label="Switch language"><span class="lang-a">සිං</span><span class="lang-b">EN</span></button>
+  <button id="petalBtn" class="pill round" aria-label="Shower jasmine petals" title="Mal Wassa">❀</button>
+  <button id="musicBtn" class="pill round" aria-label="Toggle music" data-on="0">♪</button>
+  <button id="replayBtn" class="pill round" aria-label="Replay envelope" title="Replay envelope">↺</button>
+</div>
+
+<!-- ============ CARD DECK ============ -->
+<main id="screen" class="inv-screen" aria-label="Wedding invitation">
+
+  <!-- 1 · HERO -->
+  <section class="inv-card card-hero" id="c1">
+    <div class="card-inner">
+      <img class="garland reveal-scale" src="assets/floral-garland.webp" alt="" />
+      <p class="pali reveal-up" lang="si">නමෝ තස්ස භගවතෝ අරහතෝ සම්මා සම්බුද්ධස්ස</p>
+      <p class="eyebrow foil reveal-up t" data-en="Suba Mangalam" data-si="සුබ මංගලම්">Suba Mangalam</p>
+      <h1 class="names reveal-up">
+        <span class="script foil-deep t" data-en="Kavindu" data-si="කවිඳු">Kavindu</span>
+        <span class="amp">&amp;</span>
+        <span class="script foil-deep t" data-en="Sanduni" data-si="සඳුනි">Sanduni</span>
+      </h1>
+      <div class="rule reveal-up"><span></span>✦<span></span></div>
+      <p class="hero-date reveal-up t" data-en="Saturday · 20 March 2027 · Kandy" data-si="2027 මාර්තු 20 සෙනසුරාදා · මහනුවර">Saturday · 20 March 2027 · Kandy</p>
+
+      <div class="lamp-wrap reveal-up" id="lamp">
+        <div class="lamp-halo"></div>
+        <img class="lamp-base" src="assets/pahana-unlit.webp" alt="Brass Pahana oil lamp" />
+        <div id="flames"></div>
+      </div>
+      <p class="lamp-hint t" id="lampHint" data-en="Tap the four wicks to light the Pahana" data-si="පහන දැල්වීමට වැටි හතර ස්පර්ශ කරන්න">Tap the four wicks to light the Pahana</p>
+      <p class="lamp-blessing" id="lampBless"><span lang="si">සුබ මංගලම්</span> · <span class="t" data-en="Blessings Illuminated" data-si="ආශීර්වාද දැල්වුණි">Blessings Illuminated</span></p>
+      <p class="scroll-cue t" data-en="Scroll to unfold" data-si="පහළට ගෙනයන්න">Scroll to unfold</p>
+    </div>
+  </section>
+
+  <!-- 2 · PARENTS -->
+  <section class="inv-card card-parents" id="c2">
+    <div class="card-inner">
+      <p class="eyebrow foil reveal-up t" data-en="With the blessings of the Triple Gem" data-si="තෙරුවන් සරණයි">With the blessings of the Triple Gem</p>
+      <div class="parents reveal-up">
+        <div>
+          <p class="pname t" data-en="Mr. &amp; Mrs. Sunil Perera" data-si="සුනිල් පෙරේරා මහතා සහ මහත්මිය">Mr. &amp; Mrs. Sunil Perera</p>
+          <p class="pplace t" data-en="of Peradeniya" data-si="පේරාදෙණිය">of Peradeniya</p>
+        </div>
+        <span class="and t" data-en="and" data-si="සහ">and</span>
+        <div>
+          <p class="pname t" data-en="Mr. &amp; Mrs. Ranjith Jayawardena" data-si="රන්ජිත් ජයවර්ධන මහතා සහ මහත්මිය">Mr. &amp; Mrs. Ranjith Jayawardena</p>
+          <p class="pplace t" data-en="of Nugegoda" data-si="නුගේගොඩ">of Nugegoda</p>
+        </div>
+      </div>
+      <p class="body-copy reveal-up t" data-en="request the honour of your presence and blessings at the marriage of their beloved son and daughter" data-si="තම ආදරණීය පුත් සහ දියණියගේ මංගල උත්සවයට සහභාගී වී ආශීර්වාද කරන ලෙස ඔබට ගෞරවයෙන් ආරාධනා කරති">request the honour of your presence and blessings at the marriage of their beloved son and daughter</p>
+      <div class="couple-block reveal-scale">
+        <p class="script foil-deep big t" data-en="Kavindu Perera" data-si="කවිඳු පෙරේරා">Kavindu Perera</p>
+        <p class="with">&amp;</p>
+        <p class="script foil-deep big t" data-en="Sanduni Jayawardena" data-si="සඳුනි ජයවර්ධන">Sanduni Jayawardena</p>
+      </div>
+      <p class="body-copy small reveal-up t" data-en="Your presence is the greatest gift as two families become one." data-si="පවුල් දෙකක් එක්වන මේ සුබ මොහොතේ ඔබගේ පැමිණීමම අපට ලැබෙන උතුම්ම තෑග්ගයි.">Your presence is the greatest gift as two families become one.</p>
+    </div>
+  </section>
+
+  <!-- 3 · DATE / NEKATH SCRATCH / COUNTDOWN -->
+  <section class="inv-card card-date" id="c3">
+    <div class="card-inner">
+      <p class="eyebrow foil reveal-up t" data-en="Save the Date" data-si="දිනය සටහන් කරගන්න">Save the Date</p>
+      <div class="date-trio reveal-scale">
+        <span class="dt-side t" data-en="Saturday" data-si="සෙනසුරාදා">Saturday</span>
+        <span class="dt-big">20</span>
+        <span class="dt-side t" data-en="March 2027" data-si="මාර්තු 2027">March 2027</span>
+      </div>
+      <p class="body-copy small reveal-up t" data-en="Scratch the gold foil to reveal the auspicious Poruwa Nekath" data-si="පෝරුවේ සුබ නැකත දැනගැනීමට රන් තීරුව සූරන්න">Scratch the gold foil to reveal the auspicious Poruwa Nekath</p>
+      <div class="scratch reveal-up" id="scratch">
+        <div class="scratch-under">
+          <span class="sc-label t" data-en="Poruwa Ceremony · නැකත" data-si="පෝරුව චාරිත්‍රය · නැකත">Poruwa Ceremony · නැකත</span>
+          <strong class="t" data-en="09:18 AM" data-si="පෙ.ව. 09.18">09:18 AM</strong>
+          <span class="sc-sub t" data-en="facing East · in the auspicious hour" data-si="නැගෙනහිර දිශාවට මුහුණලා">facing East · in the auspicious hour</span>
+        </div>
+        <canvas id="scratchCanvas" aria-label="Scratch to reveal"></canvas>
+      </div>
+      <div class="countdown reveal-up" id="countdown">
+        <div><b>0</b><span class="t" data-en="Days" data-si="දින">Days</span></div>
+        <div><b>0</b><span class="t" data-en="Hours" data-si="පැය">Hours</span></div>
+        <div><b>0</b><span class="t" data-en="Minutes" data-si="මිනිත්තු">Minutes</span></div>
+        <div><b>0</b><span class="t" data-en="Seconds" data-si="තත්පර">Seconds</span></div>
+      </div>
+      <button class="btn ghost reveal-up t" id="icsBtn" data-en="Add to Calendar" data-si="දිනදර්ශනයට එක් කරන්න">Add to Calendar</button>
+    </div>
+  </section>
+
+  <!-- 4 · VENUE -->
+  <section class="inv-card card-venue" id="c4">
+    <div class="card-inner">
+      <p class="eyebrow foil reveal-up t" data-en="The Venue" data-si="උත්සව ස්ථානය">The Venue</p>
+      <div class="cartouche reveal-scale">
+        <img src="assets/venue-cartouche.webp" alt="" />
+        <div class="cartouche-text">
+          <p class="v-name t" data-en="The Grand Ballroom" data-si="ග්‍රෑන්ඩ් බෝල්රූම්">The Grand Ballroom</p>
+          <p class="v-hotel">Earl's Regency</p>
+          <p class="v-addr t" data-en="Tennekumbura, Kandy" data-si="තැන්නෙකුඹුර, මහනුවර">Tennekumbura, Kandy</p>
+        </div>
+      </div>
+      <p class="body-copy small reveal-up t" data-en="Overlooking the Mahaweli river, amid the misty hills of the last royal kingdom." data-si="මහවැලි ගඟ දෙස බලා සිටින, අවසාන රාජධානියේ මීදුම් කඳු අතර.">Overlooking the Mahaweli river, amid the misty hills of the last royal kingdom.</p>
+      <div class="btn-row reveal-up">
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Earl%27s+Regency+Hotel+Kandy"><span class="t" data-en="Open in Maps" data-si="සිතියමේ බලන්න">Open in Maps</span></a>
+      </div>
+      <div class="homecoming reveal-up">
+        <p class="eyebrow small foil t" data-en="Homecoming · දෙවන ගමන" data-si="දෙවන ගමන">Homecoming · දෙවන ගමන</p>
+        <p class="body-copy small t" data-en="Sunday 28 March 2027 · 7:00 PM · Waters Edge, Battaramulla" data-si="2027 මාර්තු 28 ඉරිදා · ප.ව. 7.00 · වෝටර්ස් එජ්, බත්තරමුල්ල">Sunday 28 March 2027 · 7:00 PM · Waters Edge, Battaramulla</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · PROGRAMME -->
+  <section class="inv-card card-schedule" id="c5">
+    <div class="card-inner">
+      <div class="emblem reveal-scale">
+        <img class="eb-body" src="assets/geta-bera-body.webp" alt="Kandyan Geta Bera drum and conch" />
+        <img class="eb-tassel l" src="assets/geta-bera-tassel-l.webp" alt="" />
+        <img class="eb-tassel r" src="assets/geta-bera-tassel-r.webp" alt="" />
+      </div>
+      <p class="eyebrow foil reveal-up t" data-en="Order of the Day" data-si="උත්සව සැලැස්ම">Order of the Day</p>
+      <ol class="timeline">
+        <li class="reveal-left"><time>08:30</time><div><b class="t" data-en="Arrival of Guests" data-si="අමුත්තන් පිළිගැනීම">Arrival of Guests</b><span class="t" data-en="Welcomed with Geta Bera drums &amp; Hakgediya conch" data-si="ගැට බෙර සහ හක්ගෙඩි නාදයෙන් පිළිගැනීම">Welcomed with Geta Bera drums &amp; Hakgediya conch</span></div></li>
+        <li class="reveal-left nekath"><time>09:18</time><div><b class="t" data-en="Poruwa Ceremony" data-si="පෝරුව චාරිත්‍රය">Poruwa Ceremony</b><span class="t" data-en="Auspicious Nekath · Jayamangala Gatha" data-si="සුබ නැකත · ජයමංගල ගාථා">Auspicious Nekath · Jayamangala Gatha</span></div></li>
+        <li class="reveal-left"><time>10:30</time><div><b class="t" data-en="Lighting of the Oil Lamp" data-si="පහන දැල්වීම">Lighting of the Oil Lamp</b><span class="t" data-en="Signing of the register" data-si="විවාහ ලියාපදිංචිය">Signing of the register</span></div></li>
+        <li class="reveal-left"><time>12:30</time><div><b class="t" data-en="Wedding Luncheon" data-si="දිවා භෝජන සංග්‍රහය">Wedding Luncheon</b><span class="t" data-en="Kandyan dancers &amp; music" data-si="උඩරට නැටුම් සහ සංගීතය">Kandyan dancers &amp; music</span></div></li>
+        <li class="reveal-left nekath"><time>15:30</time><div><b class="t" data-en="Going Away" data-si="ගමන් පිටත් වීම">Going Away</b><span class="t" data-en="Auspicious Nekath" data-si="සුබ නැකත">Auspicious Nekath</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 6 · DRESS CODE -->
+  <section class="inv-card card-dress" id="c6">
+    <div class="card-inner">
+      <p class="eyebrow foil reveal-up t" data-en="Attire" data-si="ඇඳුම් පැළඳුම්">Attire</p>
+      <h2 class="h2 reveal-up t" data-en="Traditional Kandyan Elegance" data-si="සාම්ප්‍රදායික උඩරට අලංකාරය">Traditional Kandyan Elegance</h2>
+      <div class="attire" id="attire">
+        <img class="att bride" src="assets/attire-bride.webp" alt="Kandyan Osariya saree" />
+        <img class="att groom" src="assets/attire-groom.webp" alt="Sri Lankan national dress" />
+      </div>
+      <div class="attire-notes reveal-up">
+        <div><b class="t" data-en="Ladies" data-si="කාන්තාවන්">Ladies</b><span class="t" data-en="Kandyan Osariya or saree in sage, ivory &amp; gold" data-si="ළා කොළ, ඇත් සුදු සහ රන් පැහැ ඔසරිය හෝ සාරිය">Kandyan Osariya or saree in sage, ivory &amp; gold</span></div>
+        <div><b class="t" data-en="Gentlemen" data-si="මහත්වරුන්">Gentlemen</b><span class="t" data-en="National dress or a dark lounge suit" data-si="ජාතික ඇඳුම හෝ තද පැහැ ලවුන්ජ් ඇඳුම">National dress or a dark lounge suit</span></div>
+      </div>
+      <p class="body-copy small muted reveal-up t" data-en="Kindly avoid white &amp; black — reserved for the couple's families." data-si="කරුණාකර සුදු සහ කළු පැහැ ඇඳුම් වලින් වළකින්න.">Kindly avoid white &amp; black — reserved for the couple's families.</p>
+    </div>
+  </section>
+
+  <!-- 7 · GIFTS + RSVP + FINALE -->
+  <section class="inv-card card-rsvp" id="c7">
+    <div class="card-inner">
+      <div class="gift-art reveal-scale">
+        <img class="g-fronds" src="assets/punkalasa-fronds.webp" alt="" />
+        <img class="g-base" src="assets/punkalasa-base.webp" alt="Blessing envelope and brass Punkalasa" />
+      </div>
+      <p class="eyebrow foil reveal-up t" data-en="Blessings &amp; Gifts" data-si="සුබ පැතුම් සහ තෑගි">Blessings &amp; Gifts</p>
+      <p class="body-copy small reveal-up t" data-en="Your blessings are all we wish for. Should you wish to honour us with a gift, a blessing envelope or a transfer is warmly received." data-si="ඔබගේ ආශීර්වාදය අපට ප්‍රමාණවත්ය. තෑග්ගක් දීමට කැමති නම්, සුබ පැතුම් ලියුම් කවරයක් හෝ බැංකු මාරුවක් සාදරයෙන් පිළිගනිමු.">Your blessings are all we wish for. Should you wish to honour us with a gift, a blessing envelope or a transfer is warmly received.</p>
+      <div class="bank reveal-up">
+        <span>Commercial Bank · Kandy City</span>
+        <span>K. &amp; S. Perera</span>
+        <code id="acct">8001 2345 67</code>
+        <button class="btn tiny" id="copyBtn"><span class="t" data-en="Copy" data-si="පිටපත් කරන්න">Copy</span></button>
+      </div>
+
+      <div class="rsvp-box reveal-up">
+        <p class="eyebrow foil t" data-en="Kindly Reply" data-si="පැමිණීම තහවුරු කරන්න">Kindly Reply</p>
+        <p class="body-copy small t" data-en="by the 20th of February 2027" data-si="2027 පෙබරවාරි 20 ට පෙර">by the 20th of February 2027</p>
+        <form id="rsvp" novalidate>
+          <input name="name" required placeholder="Your full name" data-ph-en="Your full name" data-ph-si="ඔබගේ සම්පූර්ණ නම" />
+          <div class="seg" role="radiogroup">
+            <label><input type="radio" name="attend" value="yes" checked /><span class="t" data-en="Joyfully accepts" data-si="සතුටින් පැමිණෙමි">Joyfully accepts</span></label>
+            <label><input type="radio" name="attend" value="no" /><span class="t" data-en="Regretfully declines" data-si="කණගාටුයි, නොපැමිණෙමි">Regretfully declines</span></label>
+          </div>
+          <div class="steppers">
+            <div><span class="t" data-en="Adults" data-si="වැඩිහිටියන්">Adults</span><button type="button" data-step="adults" data-d="-1">−</button><b id="adults">1</b><button type="button" data-step="adults" data-d="1">+</button></div>
+            <div><span class="t" data-en="Children" data-si="ළමුන්">Children</span><button type="button" data-step="kids" data-d="-1">−</button><b id="kids">0</b><button type="button" data-step="kids" data-d="1">+</button></div>
+          </div>
+          <textarea name="wish" rows="2" placeholder="A blessing for the couple (optional)" data-ph-en="A blessing for the couple (optional)" data-ph-si="යුවළට සුබ පැතුමක් (අත්‍යවශ්‍ය නොවේ)"></textarea>
+          <button class="btn solid" type="submit"><span class="t" data-en="Send RSVP via WhatsApp" data-si="WhatsApp හරහා යවන්න">Send RSVP via WhatsApp</span></button>
+          <p class="form-msg" id="formMsg"></p>
+        </form>
+      </div>
+
+      <img class="pavilion reveal-scale" src="assets/finale-pavilion.webp" alt="Royal Kandyan Poruwa pavilion" />
+      <p class="script foil-deep closing">with love, Kavindu &amp; Sanduni</p>
+      <p class="tiny-note">+94 77 123 4567 · #KaviSandu2027</p>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
