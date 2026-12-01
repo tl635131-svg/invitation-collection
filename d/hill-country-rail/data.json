@@ -1,0 +1,369 @@
+{
+  "openingVideo": "",
+  "event": {
+    "targetIso": "2028-06-17T10:23:00+05:30",
+    "rsvpDeadlineIso": "2028-05-20",
+    "ics": {
+      "filename": "nethmi-kasun-wedding.ics",
+      "uid": "nethmi-kasun-20280617@hillcountryrail.local",
+      "dtstart": "20280617T093000",
+      "dtend": "20280617T160000",
+      "summary": "Nethmi & Kasun — Wedding Celebration",
+      "location": "Mahaweli Reach Hotel, 35 P.B.A. Weerakoon Mawatha, Kandy, Sri Lanka",
+      "description": "Wedding of Nethmi Senanayake & Kasun Herath. Guests arrive 9:30 AM. Poruwa ceremony nekath: 10:23 AM. Going away nekath: 3:05 PM. (Sample invitation — fictional couple)"
+    },
+    "links": {
+      "kandyMaps": "https://www.google.com/maps/search/?api=1&query=Mahaweli+Reach+Hotel%2C+35+P.B.A.+Weerakoon+Mawatha%2C+Kandy",
+      "kandyWebsite": "https://www.mahaweli.com/",
+      "colomboMaps": "https://www.google.com/maps/search/?api=1&query=Galle+Face+Hotel%2C+2+Galle+Road%2C+Colombo+3"
+    }
+  },
+  "strings": {
+    "en": {
+      "langCode": "en",
+      "langToggleLabel": "සිං",
+      "langToggleAria": "Switch language to Sinhala",
+      "pageTitle": "Nethmi & Kasun — Hill Country Rail Wedding Invitation",
+      "cover": {
+        "eyebrow": "Hill Country Express · 17 June 2028",
+        "title": "Nethmi & Kasun",
+        "openBtn": "Tap to open your ticket",
+        "skipBtn": "Skip"
+      },
+      "nav": {
+        "progressLabel": "Journey progress",
+        "stationNames": [
+          "Departure",
+          "Colombo Fort",
+          "Kadugannawa",
+          "Peradeniya",
+          "Kandy",
+          "Homecoming",
+          "Reserve Seat"
+        ]
+      },
+      "departure": {
+        "blessing": "Suba Mangalam · සුබ මංගලම්",
+        "couple": "Nethmi & Kasun",
+        "date": "Saturday 17 June 2028",
+        "route": "Colombo Fort → Kandy",
+        "serial": "SER. NO. 0170628-A",
+        "classLabel": "1ST CLASS",
+        "ticketHeading": "Wedding Express · Boarding Pass",
+        "routeStamp": "CMB → KDY",
+        "invitation": "Mr & Mrs Lalith Senanayake of Colombo and Mr & Mrs Upali Herath of Kandy invite you to the wedding of their daughter Nethmi and son Kasun.",
+        "venueLine": "Saturday 17 June 2028 · Mahaweli Reach Hotel, Kandy",
+        "sampleNote": "Sample invitation — fictional couple"
+      },
+      "stations": {
+        "1": {
+          "boardEn": "COLOMBO FORT",
+          "boardSi": "කොළඹ කොටුව",
+          "boardMeta": "PLATFORM 03 · 0 KM · DEPARTURE",
+          "paintingAlt": "Watercolour landscape of Colombo Fort railway station at morning light",
+          "trainAlt": "Hill country passenger train",
+          "serial": "TKT-01 · 1023",
+          "classLabel": "NEKATH",
+          "title": "Nekath",
+          "subtitle": "Auspicious Times",
+          "items": [
+            { "time": "10:23 AM", "label": "Poruwa ceremony nekath" },
+            { "time": "3:05 PM", "label": "Going away nekath" }
+          ],
+          "countdownLabel": "Countdown to Poruwa Nekath (Asia/Colombo)",
+          "countdownUnits": { "days": "DAYS", "hours": "HRS", "mins": "MIN", "secs": "SEC" },
+          "icsBtn": "Add to calendar"
+        },
+        "2": {
+          "boardEn": "KADUGANNAWA",
+          "boardSi": "කඩුගන්නාව",
+          "boardMeta": "ELEV. 515 M · THE PASS",
+          "paintingAlt": "Watercolour painting of the Kadugannawa mountain pass and misty hills",
+          "trainAlt": "Hill country passenger train climbing the pass",
+          "serial": "TKT-02 · 0930",
+          "classLabel": "CEREMONY",
+          "title": "The Ceremony",
+          "subtitle": "Morning Programme & Attire",
+          "items": [
+            { "time": "9:30 AM", "label": "Guests arrive" },
+            { "time": "9:50 AM", "label": "Groom's arrival with Kandyan drummers" },
+            { "time": "10:23 AM", "label": "Poruwa ceremony, Jayamangala Gatha" },
+            { "time": "11:15 AM", "label": "Signing of the register" }
+          ],
+          "dressLabel": "Dress",
+          "dressText": "Ladies: Kandyan osariya or saree; Gentlemen: national dress or lounge suit."
+        },
+        "3": {
+          "boardEn": "PERADENIYA",
+          "boardSi": "පේරාදෙණිය",
+          "boardMeta": "ELEV. 470 M · TEA COUNTRY",
+          "paintingAlt": "Watercolour painting of misty tea hills and gardens near Peradeniya",
+          "trainAlt": "Hill country passenger train crossing tea country",
+          "serial": "TKT-03 · 1230",
+          "classLabel": "DINING CAR",
+          "title": "Lunch & Celebration",
+          "subtitle": "Afternoon Table",
+          "items": [
+            { "time": "12:30 PM", "label": "Wedding lunch (Sri Lankan rice and curry buffet, vegetarian options)" },
+            { "time": "2:00 PM", "label": "Cake and first dance" },
+            { "time": "3:05 PM", "label": "Going away" }
+          ]
+        },
+        "4": {
+          "boardEn": "KANDY",
+          "boardSi": "මහනුවර",
+          "boardMeta": "ELEV. 500 M · TERMINUS",
+          "paintingAlt": "Watercolour painting of Kandy lake, hills, and the hill capital",
+          "trainAlt": "Hill country passenger train arriving at Kandy",
+          "serial": "TKT-04 · VENUE",
+          "classLabel": "TERMINUS",
+          "title": "Venue",
+          "subtitle": "Arrival & Directions",
+          "venueName": "Mahaweli Reach Hotel",
+          "venueAddress": "35 P.B.A. Weerakoon Mawatha, Kandy",
+          "mapsBtn": "Open in Google Maps",
+          "websiteBtn": "Hotel website",
+          "travelLabel": "Travel tip",
+          "travelTip": "Coming by train? The Colombo–Kandy service takes about 3 hours; the hotel is a short tuk-tuk ride from Kandy station.",
+          "accessLabel": "Parking & step-free access",
+          "accessTip": "Tell us on your RSVP."
+        },
+        "5": {
+          "boardEn": "HOMECOMING · COLOMBO",
+          "boardSi": "දෙවන ගමන · කොළඹ",
+          "boardMeta": "RETURN SERVICE · 18 JUNE 2028",
+          "paintingAlt": "Watercolour painting of Colombo Fort on the return journey",
+          "trainAlt": "Return passenger train travelling back to Colombo",
+          "serial": "TKT-05 · RET",
+          "classLabel": "RETURN",
+          "title": "Homecoming",
+          "subtitle": "Sunday Evening Reception",
+          "dateLine": "Sunday 18 June 2028 · 7:00 PM",
+          "venueName": "Galle Face Hotel",
+          "venueAddress": "2 Galle Road, Colombo 3",
+          "mapsBtn": "Open in Google Maps"
+        }
+      },
+      "rsvp": {
+        "serial": "TKT-06 · RSVP",
+        "classLabel": "RESERVED",
+        "title": "Reserve your seat",
+        "deadline": "Kindly reply by 20 May 2028",
+        "nameLabel": "Full name",
+        "namePlaceholder": "e.g. Dilani Perera",
+        "attendingLegend": "Will you join us?",
+        "attendingYes": "Yes, travelling with you",
+        "attendingNo": "Regretfully unable to attend",
+        "seatsLabel": "Number of seats",
+        "seatsUnit": "seat",
+        "seatsUnitPlural": "seats",
+        "eventsLegend": "Which celebrations?",
+        "eventWedding": "Wedding day — Sat 17 June (Kandy)",
+        "eventHomecoming": "Homecoming — Sun 18 June (Colombo)",
+        "dietaryLabel": "Dietary notes (optional)",
+        "dietaryPlaceholder": "Vegetarian, allergies, etc.",
+        "accessLabel": "Parking or step-free access (optional)",
+        "accessPlaceholder": "Let us know if you need reserved parking or step-free access",
+        "messageLabel": "Message for Nethmi & Kasun (optional)",
+        "messagePlaceholder": "Share a blessing or favourite rail memory",
+        "submitBtn": "Reserve seat",
+        "editBtn": "Edit details",
+        "errors": {
+          "summary": "Please check the highlighted fields on your ticket stub.",
+          "nameRequired": "Please enter your name so we can print your seat ticket.",
+          "attendingRequired": "Please let us know whether you will be able to attend."
+        },
+        "confirm": {
+          "badge": "SEAT RESERVED · STUB",
+          "headingYes": "Seat reserved for {name}",
+          "headingNo": "Regrets noted for {name}",
+          "demoNotice": "Demo preview only — nothing was sent or stored.",
+          "labelName": "Passenger",
+          "labelStatus": "Status",
+          "statusYes": "Confirmed ({seats})",
+          "statusNo": "Unable to attend",
+          "labelEvents": "Journeys",
+          "eventsNone": "None selected",
+          "labelDietary": "Dietary",
+          "labelAccess": "Parking / Access",
+          "labelMessage": "Blessing"
+        },
+        "closingLine": "Your blessings are our greatest gift.",
+        "replayBtn": "Replay opening"
+      }
+    },
+    "si": {
+      "langCode": "si",
+      "langToggleLabel": "EN",
+      "langToggleAria": "Switch language to English",
+      "pageTitle": "නෙත්මි සහ කසුන් — කඳුරට දුම්රිය මංගල ආරාධනාව",
+      "cover": {
+        "eyebrow": "කඳුරට සීඝ්‍රගාමී · 2028 ජූනි 17",
+        "title": "නෙත්මි සහ කසුන්",
+        "openBtn": "ටිකට්පත විවෘත කරන්න",
+        "skipBtn": "මඟහරින්න"
+      },
+      "nav": {
+        "progressLabel": "ගමන් මගෙහි ප්‍රගතිය",
+        "stationNames": [
+          "පිටත්වීම",
+          "කොළඹ කොටුව",
+          "කඩුගන්නාව",
+          "පේරාදෙණිය",
+          "මහනුවර",
+          "දෙවන ගමන",
+          "ආසනය වෙන් කරන්න"
+        ]
+      },
+      "departure": {
+        "blessing": "Suba Mangalam · සුබ මංගලම්",
+        "couple": "නෙත්මි සහ කසුන්",
+        "date": "2028 ජූනි 17 සෙනසුරාදා",
+        "route": "කොළඹ කොටුව → මහනුවර",
+        "serial": "අංකය 0170628-A",
+        "classLabel": "පළමු පන්තිය",
+        "ticketHeading": "මංගල සීඝ්‍රගාමී · ප්‍රවේශ පත්‍රය",
+        "routeStamp": "CMB → KDY",
+        "invitation": "කොළඹ පදිංචි ලලිත් සේනානායක මහතා සහ මහත්මියත්, මහනුවර පදිංචි උපාලි හේරත් මහතා සහ මහත්මියත්, සිය දියණිය නෙත්මි සහ පුත් කසුන්ගේ විවාහ මංගල්‍යයට ඔබට සාදරයෙන් ආරාධනා කර සිටිති.",
+        "venueLine": "2028 ජූනි 17 සෙනසුරාදා · මහවැලි රීච් හෝටලය, මහනුවර",
+        "sampleNote": "ආදර්ශ ආරාධනා පත්‍රය — මනඃකල්පිත යුවළකි"
+      },
+      "stations": {
+        "1": {
+          "boardEn": "COLOMBO FORT",
+          "boardSi": "කොළඹ කොටුව",
+          "boardMeta": "වේදිකාව 03 · 0 KM · පිටත්වීම",
+          "paintingAlt": "උදෑසන හිරු එළියේ කොළඹ කොටුව දුම්රිය ස්ථානයේ දියසායම් සිතුවම",
+          "trainAlt": "කඳුරට මගී දුම්රිය",
+          "serial": "TKT-01 · 1023",
+          "classLabel": "නැකැත්",
+          "title": "නැකැත් වේලාවන්",
+          "subtitle": "සුබ මුහුර්ත",
+          "items": [
+            { "time": "පෙ.ව. 10:23", "label": "පෝරුවේ චාරිත්‍ර නැකත" },
+            { "time": "ප.ව. 3:05", "label": "පිටත්ව යාමේ නැකත" }
+          ],
+          "countdownLabel": "පෝරුවේ නැකතට තව (Asia/Colombo)",
+          "countdownUnits": { "days": "දින", "hours": "පැය", "mins": "මිනි.", "secs": "තත්." },
+          "icsBtn": "දින දසුනට එක් කරන්න"
+        },
+        "2": {
+          "boardEn": "KADUGANNAWA",
+          "boardSi": "කඩුගන්නාව",
+          "boardMeta": "උස මීටර් 515 · කඳුකර දොරටුව",
+          "paintingAlt": "කඩුගන්නාව කඳුකර මාර්ගයේ මීදුම් දියසායම් සිතුවම",
+          "trainAlt": "කඳුරට මගී දුම්රිය කන්ද නගිමින්",
+          "serial": "TKT-02 · 0930",
+          "classLabel": "චාරිත්‍ර",
+          "title": "විවාහ උත්සවය",
+          "subtitle": "උදෑසන වැඩසටහන සහ ඇඳුම්",
+          "items": [
+            { "time": "පෙ.ව. 9:30", "label": "ආරාධිත අමුත්තන් පැමිණීම" },
+            { "time": "පෙ.ව. 9:50", "label": "උඩරට බෙර හඬ මධ්‍යයේ මනාලයා පැමිණීම" },
+            { "time": "පෙ.ව. 10:23", "label": "පෝරුවේ චාරිත්‍ර, ජයමංගල ගාථා" },
+            { "time": "පෙ.ව. 11:15", "label": "විවාහ ලියාපදිංචිය අත්සන් කිරීම" }
+          ],
+          "dressLabel": "ඇඳුම",
+          "dressText": "කාන්තාවන්: උඩරට ඔසරිය හෝ සාරිය; පිරිමි: ජාතික ඇඳුම හෝ යුරෝපීය ඇඳුම."
+        },
+        "3": {
+          "boardEn": "PERADENIYA",
+          "boardSi": "පේරාදෙණිය",
+          "boardMeta": "උස මීටර් 470 · තේ වතු යාය",
+          "paintingAlt": "පේරාදෙණිය අවට මීදුම් තේ වතු යායක දියසායම් සිතුවම",
+          "trainAlt": "තේ වතු අතරින් ගමන් කරන මගී දුම්රිය",
+          "serial": "TKT-03 · 1230",
+          "classLabel": "භෝජනාගාරය",
+          "title": "දිවා භෝජනය සහ සැමරුම",
+          "subtitle": "සවස සංග්‍රහය",
+          "items": [
+            { "time": "ප.ව. 12:30", "label": "මංගල දිවා භෝජනය (ශ්‍රී ලාංකික බත් සහ ව්‍යංජන බුෆේ, නිර්මාංශ ආහාර සහිතයි)" },
+            { "time": "ප.ව. 2:00", "label": "මංගල කේක් කැපීම සහ පළමු නර්තනය" },
+            { "time": "ප.ව. 3:05", "label": "නව යුවළ පිටත්ව යාම" }
+          ]
+        },
+        "4": {
+          "boardEn": "KANDY",
+          "boardSi": "මහනුවර",
+          "boardMeta": "උස මීටර් 500 · අවසන් නැවතුම",
+          "paintingAlt": "මහනුවර වැව සහ කඳු පන්තියේ දියසායම් සිතුවම",
+          "trainAlt": "මහනුවරට ළඟා වන මගී දුම්රිය",
+          "serial": "TKT-04 · ස්ථානය",
+          "classLabel": "අවසන් නැවතුම",
+          "title": "උත්සව ස්ථානය",
+          "subtitle": "ළඟාවීම සහ මගපෙන්වීම",
+          "venueName": "මහවැලි රීච් හෝටලය",
+          "venueAddress": "අංක 35, පී.බී.ඒ. වීරකෝන් මාවත, මහනුවර",
+          "mapsBtn": "Google Maps හි විවෘත කරන්න",
+          "websiteBtn": "හෝටල් වෙබ් අඩවිය",
+          "travelLabel": "ගමන් උපදෙස",
+          "travelTip": "දුම්රියෙන් පැමිණෙනවාද? කොළඹ–මහනුවර ගමනට පැය 3ක් පමණ ගත වේ; මහනුවර දුම්රිය ස්ථානයේ සිට හෝටලයට ත්‍රිරෝද රථයකින් ඉක්මනින් ළඟා විය හැක.",
+          "accessLabel": "රථගාල සහ පහසු ප්‍රවේශය",
+          "accessTip": "ඔබගේ RSVP පතෙහි අපට දන්වන්න."
+        },
+        "5": {
+          "boardEn": "HOMECOMING · COLOMBO",
+          "boardSi": "දෙවන ගමන · කොළඹ",
+          "boardMeta": "ආපසු ගමන · 2028 ජූනි 18",
+          "paintingAlt": "ආපසු ගමනේ කොළඹ කොටුව දියසායම් සිතුවම",
+          "trainAlt": "කොළඹ බලා ආපසු යන මගී දුම්රිය",
+          "serial": "TKT-05 · RET",
+          "classLabel": "ආපසු ගමන",
+          "title": "දෙවන ගමන",
+          "subtitle": "ඉරිදා සැන්දෑ සාදය",
+          "dateLine": "2028 ජූනි 18 ඉරිදා · ප.ව. 7:00",
+          "venueName": "ගෝල් ෆේස් හෝටලය",
+          "venueAddress": "අංක 2, ගාලු පාර, කොළඹ 3",
+          "mapsBtn": "Google Maps හි විවෘත කරන්න"
+        }
+      },
+      "rsvp": {
+        "serial": "TKT-06 · RSVP",
+        "classLabel": "වෙන්කිරීම",
+        "title": "ආසනය වෙන් කරන්න",
+        "deadline": "කරුණාකර 2028 මැයි 20 ට පෙර පිළිතුරු දෙන්න",
+        "nameLabel": "සම්පූර්ණ නම",
+        "namePlaceholder": "උදා. දිලානි පෙරේරා",
+        "attendingLegend": "ඔබ අප හා එක් වෙනවාද?",
+        "attendingYes": "ඔව්, ගමනට එක් වෙමි",
+        "attendingNo": "කනගාටුයි, සහභාගී වීමට නොහැක",
+        "seatsLabel": "ආසන ගණන",
+        "seatsUnit": "ආසනයක්",
+        "seatsUnitPlural": "ආසන",
+        "eventsLegend": "සහභාගී වන උත්සව",
+        "eventWedding": "විවාහ මංගල්‍යය — ජූනි 17 සෙනසුරාදා (මහනුවර)",
+        "eventHomecoming": "දෙවන ගමන — ජූනි 18 ඉරිදා (කොළඹ)",
+        "dietaryLabel": "ආහාර විශේෂතා (අත්‍යවශ්‍ය නොවේ)",
+        "dietaryPlaceholder": "නිර්මාංශ, ආසාත්මිකතා ආදිය",
+        "accessLabel": "රථගාල හෝ පහසු ප්‍රවේශ අවශ්‍යතා (අත්‍යවශ්‍ය නොවේ)",
+        "accessPlaceholder": "රථගාල හෝ පඩි රහිත ප්‍රවේශයක් අවශ්‍ය නම් සඳහන් කරන්න",
+        "messageLabel": "නෙත්මි සහ කසුන්ට සුබ පැතුමක් (අත්‍යවශ්‍ය නොවේ)",
+        "messagePlaceholder": "ඔබේ ආශිර්වාදය ලියන්න",
+        "submitBtn": "ආසනය වෙන් කරන්න",
+        "editBtn": "තොරතුරු සංස්කරණය කරන්න",
+        "errors": {
+          "summary": "කරුණාකර රතු පැහැයෙන් දක්වා ඇති කොටස් පරීක්ෂා කරන්න.",
+          "nameRequired": "ඔබගේ ආසන ටිකට්පත සැකසීමට කරුණාකර නම ඇතුළත් කරන්න.",
+          "attendingRequired": "ඔබ සහභාගී වන්නේද යන්න කරුණාකර තෝරන්න."
+        },
+        "confirm": {
+          "badge": "ආසනය වෙන් කරන ලදී · කුවිතාන්සිය",
+          "headingYes": "{name} සඳහා ආසනය වෙන් කරන ලදී",
+          "headingNo": "{name} ගේ දැනුම්දීම සටහන් කරන ලදී",
+          "demoNotice": "ආදර්ශ පෙරදසුනක් පමණි — කිසිවක් යවා හෝ ගබඩා කර නොමැත.",
+          "labelName": "මගියා",
+          "labelStatus": "තත්ත්වය",
+          "statusYes": "තහවුරුයි ({seats})",
+          "statusNo": "සහභාගී නොවේ",
+          "labelEvents": "උත්සව",
+          "eventsNone": "තෝරා නොමැත",
+          "labelDietary": "ආහාර",
+          "labelAccess": "රථගාල / ප්‍රවේශය",
+          "labelMessage": "සුබ පැතුම"
+        },
+        "closingLine": "ඔබේ ආශිර්වාදය අපට ලැබෙන උතුම්ම තෑග්ගයි.",
+        "replayBtn": "ආරම්භය නැවත බලන්න"
+      }
+    }
+  }
+}

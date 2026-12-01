@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nethmi &amp; Kasun — Hill Country Rail Wedding Invitation</title>
+  <link rel="icon" type="image/webp" href="assets/train.webp" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cover-active">
+  <!-- Fixed compact language pill -->
+  <button id="lang-btn" class="lang-pill" type="button" aria-label="Switch language to Sinhala">සිං</button>
+
+  <!-- Opening cover (full-screen ticket wallet photo + optional opening video) -->
+  <section id="cover" class="cover" aria-label="Invitation cover">
+    <img id="cover-img" class="cover-img" src="assets/cover.webp" alt="Kraft railway ticket wallet resting on a wooden station bench">
+    <video id="opening-video" class="opening-video" muted playsinline preload="none" poster="assets/cover.webp" hidden></video>
+    <div class="cover-scrim" aria-hidden="true"></div>
+    <div class="cover-ui">
+      <p class="cover-eyebrow" data-i18n="cover.eyebrow">Hill Country Express · 17 June 2028</p>
+      <h1 class="cover-title" data-i18n="cover.title">Nethmi &amp; Kasun</h1>
+      <div class="cover-actions">
+        <button id="open-btn" class="btn-open-ticket" type="button" data-i18n="cover.openBtn">Tap to open your ticket</button>
+        <button id="skip-btn" class="btn-skip" type="button" data-i18n="cover.skipBtn">Skip</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main vertical scroll journey -->
+  <main id="journey" class="journey" inert>
+    <!-- Slim left-margin railway progress track -->
+    <aside class="rail-progress" aria-label="Journey progress" data-i18n-aria="nav.progressLabel">
+      <div class="rail-track" aria-hidden="true">
+        <div id="rail-fill" class="rail-fill"></div>
+      </div>
+      <ol class="rail-dots" aria-hidden="true">
+        <li class="rail-dot is-passed" data-rail-step="0"></li>
+        <li class="rail-dot" data-rail-step="1"></li>
+        <li class="rail-dot" data-rail-step="2"></li>
+        <li class="rail-dot" data-rail-step="3"></li>
+        <li class="rail-dot" data-rail-step="4"></li>
+        <li class="rail-dot" data-rail-step="5"></li>
+        <li class="rail-dot" data-rail-step="6"></li>
+      </ol>
+    </aside>
+
+    <!-- 0. Departure header (no painting) -->
+    <header id="departure" class="departure" data-step="0">
+      <div class="departure-inner">
+        <p class="blessing-line" data-i18n="departure.blessing">Suba Mangalam · සුබ මංගලම්</p>
+        <h1 class="couple-names" data-i18n="departure.couple">Nethmi &amp; Kasun</h1>
+        <p class="departure-meta">
+          <span data-i18n="departure.date">Saturday 17 June 2028</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span data-i18n="departure.route">Colombo Fort → Kandy</span>
+        </p>
+
+        <article id="ticket-main" class="ticket ticket--main" aria-label="Main wedding boarding pass">
+          <div class="ticket-body">
+            <div class="ticket-head">
+              <span class="ticket-serial" data-i18n="departure.serial">SER. NO. 0170628-A</span>
+              <span class="ticket-class" data-i18n="departure.classLabel">1ST CLASS</span>
+            </div>
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <div class="ticket-title-row">
+              <h2 class="ticket-title" data-i18n="departure.ticketHeading">Wedding Express · Boarding Pass</h2>
+              <span class="ticket-stamp" data-i18n="departure.routeStamp">CMB → KDY</span>
+            </div>
+            <p class="ticket-lead" data-i18n="departure.invitation">
+              Mr &amp; Mrs Lalith Senanayake of Colombo and Mr &amp; Mrs Upali Herath of Kandy invite you to the wedding of their daughter Nethmi and son Kasun.
+            </p>
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <p class="ticket-venue-line" data-i18n="departure.venueLine">Saturday 17 June 2028 · Mahaweli Reach Hotel, Kandy</p>
+            <p class="ticket-sample-note" data-i18n="departure.sampleNote">Sample invitation — fictional couple</p>
+          </div>
+          <div class="ticket-stub" aria-hidden="true">
+            <span class="ticket-punch-hole"></span>
+            <span class="ticket-chad"></span>
+            <span class="ticket-stub-code">CMB-KDY</span>
+          </div>
+        </article>
+      </div>
+    </header>
+
+    <!-- 1. Station: Colombo Fort -->
+    <section id="station-1" class="station" data-station="1" data-step="1" aria-labelledby="board-1-en">
+      <div class="station-board-wrap">
+        <div class="station-board">
+          <p id="board-1-en" class="board-en" data-i18n="stations.1.boardEn">COLOMBO FORT</p>
+          <p class="board-si" data-i18n="stations.1.boardSi">කොළඹ කොටුව</p>
+          <p class="board-meta" data-i18n="stations.1.boardMeta">PLATFORM 03 · 0 KM · DEPARTURE</p>
+        </div>
+      </div>
+
+      <div class="station-layout">
+        <div class="painting-stage" data-direction="ltr">
+          <div class="painting-frame">
+            <img class="painting-img" src="assets/fort.webp" alt="Watercolour landscape of Colombo Fort railway station at morning light" data-i18n-alt="stations.1.paintingAlt">
+          </div>
+          <div class="train-track-layer" aria-hidden="true">
+            <img class="train" data-station="1" src="assets/train.webp" alt="" data-i18n-alt="stations.1.trainAlt">
+          </div>
+        </div>
+
+        <article id="ticket-nekath" class="ticket" aria-labelledby="title-nekath">
+          <div class="ticket-body">
+            <div class="ticket-head">
+              <span class="ticket-serial" data-i18n="stations.1.serial">TKT-01 · 1023</span>
+              <span class="ticket-class" data-i18n="stations.1.classLabel">NEKATH</span>
+            </div>
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <h2 id="title-nekath" class="ticket-title" data-i18n="stations.1.title">Nekath</h2>
+            <p class="ticket-subtitle" data-i18n="stations.1.subtitle">Auspicious Times</p>
+
+            <ul class="timetable" id="nekath-list">
+              <li><span class="tt-time">10:23 AM</span><span class="tt-desc">Poruwa ceremony nekath</span></li>
+              <li><span class="tt-time">3:05 PM</span><span class="tt-desc">Going away nekath</span></li>
+            </ul>
+
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <div class="countdown-box">
+              <p class="countdown-label" data-i18n="stations.1.countdownLabel">Countdown to Poruwa Nekath (Asia/Colombo)</p>
+              <div id="countdown" class="countdown-digits" aria-live="off">
+                <div class="cd-cell"><span class="cd-val" data-cd="days">000</span><span class="cd-unit" data-i18n="stations.1.countdownUnits.days">DAYS</span></div>
+                <div class="cd-cell"><span class="cd-val" data-cd="hours">00</span><span class="cd-unit" data-i18n="stations.1.countdownUnits.hours">HRS</span></div>
+                <div class="cd-cell"><span class="cd-val" data-cd="mins">00</span><span class="cd-unit" data-i18n="stations.1.countdownUnits.mins">MIN</span></div>
+                <div class="cd-cell"><span class="cd-val" data-cd="secs">00</span><span class="cd-unit" data-i18n="stations.1.countdownUnits.secs">SEC</span></div>
+              </div>
+            </div>
+
+            <div class="ticket-actions">
+              <button id="ics-btn" class="btn-ticket btn-ticket--primary" type="button" data-i18n="stations.1.icsBtn">Add to calendar</button>
+            </div>
+          </div>
+          <div class="ticket-stub" aria-hidden="true">
+            <span class="ticket-punch-hole"></span>
+            <span class="ticket-chad"></span>
+            <span class="ticket-stub-code">01 · NEK</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. Station: Kadugannawa -->
+    <section id="station-2" class="station station--alt" data-station="2" data-step="2" aria-labelledby="board-2-en">
+      <div class="station-board-wrap">
+        <div class="station-board">
+          <p id="board-2-en" class="board-en" data-i18n="stations.2.boardEn">KADUGANNAWA</p>
+          <p class="board-si" data-i18n="stations.2.boardSi">කඩුගන්නාව</p>
+          <p class="board-meta" data-i18n="stations.2.boardMeta">ELEV. 515 M · THE PASS</p>
+        </div>
+      </div>
+
+      <div class="station-layout">
+        <div class="painting-stage" data-direction="ltr">
+          <div class="painting-frame">
+            <img class="painting-img" src="assets/pass.webp" alt="Watercolour painting of the Kadugannawa mountain pass and misty hills" data-i18n-alt="stations.2.paintingAlt">
+          </div>
+          <div class="train-track-layer" aria-hidden="true">
+            <img class="train" data-station="2" src="assets/train.webp" alt="" data-i18n-alt="stations.2.trainAlt">
+          </div>
+        </div>
+
+        <article id="ticket-ceremony" class="ticket" aria-labelledby="title-ceremony">
+          <div class="ticket-body">
+            <div class="ticket-head">
+              <span class="ticket-serial" data-i18n="stations.2.serial">TKT-02 · 0930</span>
+              <span class="ticket-class" data-i18n="stations.2.classLabel">CEREMONY</span>
+            </div>
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <h2 id="title-ceremony" class="ticket-title" data-i18n="stations.2.title">The Ceremony</h2>
+            <p class="ticket-subtitle" data-i18n="stations.2.subtitle">Morning Programme &amp; Attire</p>
+
+            <ul class="timetable" id="ceremony-list">
+              <li><span class="tt-time">9:30 AM</span><span class="tt-desc">Guests arrive</span></li>
+              <li><span class="tt-time">9:50 AM</span><span class="tt-desc">Groom's arrival with Kandyan drummers</span></li>
+              <li><span class="tt-time">10:23 AM</span><span class="tt-desc">Poruwa ceremony, Jayamangala Gatha</span></li>
+              <li><span class="tt-time">11:15 AM</span><span class="tt-desc">Signing of the register</span></li>
+            </ul>
+
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <p class="ticket-note">
+              <strong data-i18n="stations.2.dressLabel">Dress</strong>:
+              <span data-i18n="stations.2.dressText">Ladies: Kandyan osariya or saree; Gentlemen: national dress or lounge suit.</span>
+            </p>
+          </div>
+          <div class="ticket-stub" aria-hidden="true">
+            <span class="ticket-punch-hole"></span>
+            <span class="ticket-chad"></span>
+            <span class="ticket-stub-code">02 · CER</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Station: Peradeniya -->
+    <section id="station-3" class="station" data-station="3" data-step="3" aria-labelledby="board-3-en">
+      <div class="station-board-wrap">
+        <div class="station-board">
+          <p id="board-3-en" class="board-en" data-i18n="stations.3.boardEn">PERADENIYA</p>
+          <p class="board-si" data-i18n="stations.3.boardSi">පේරාදෙණිය</p>
+          <p class="board-meta" data-i18n="stations.3.boardMeta">ELEV. 470 M · TEA COUNTRY</p>
+        </div>
+      </div>
+
+      <div class="station-layout">
+        <div class="painting-stage" data-direction="ltr">
+          <div class="painting-frame">
+            <img class="painting-img" src="assets/tea.webp" alt="Watercolour painting of misty tea hills and gardens near Peradeniya" data-i18n-alt="stations.3.paintingAlt">
+          </div>
+          <div class="train-track-layer" aria-hidden="true">
+            <img class="train" data-station="3" src="assets/train.webp" alt="" data-i18n-alt="stations.3.trainAlt">
+          </div>
+        </div>
+
+        <article id="ticket-lunch" class="ticket" aria-labelledby="title-lunch">
+          <div class="ticket-body">
+            <div class="ticket-head">
+              <span class="ticket-serial" data-i18n="stations.3.serial">TKT-03 · 1230</span>
+              <span class="ticket-class" data-i18n="stations.3.classLabel">DINING CAR</span>
+            </div>
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <h2 id="title-lunch" class="ticket-title" data-i18n="stations.3.title">Lunch &amp; Celebration</h2>
+            <p class="ticket-subtitle" data-i18n="stations.3.subtitle">Afternoon Table</p>
+
+            <ul class="timetable" id="lunch-list">
+              <li><span class="tt-time">12:30 PM</span><span class="tt-desc">Wedding lunch (Sri Lankan rice and curry buffet, vegetarian options)</span></li>
+              <li><span class="tt-time">2:00 PM</span><span class="tt-desc">Cake and first dance</span></li>
+              <li><span class="tt-time">3:05 PM</span><span class="tt-desc">Going away</span></li>
+            </ul>
+          </div>
+          <div class="ticket-stub" aria-hidden="true">
+            <span class="ticket-punch-hole"></span>
+            <span class="ticket-chad"></span>
+            <span class="ticket-stub-code">03 · DIN</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Station: Kandy -->
+    <section id="station-4" class="station station--alt" data-station="4" data-step="4" aria-labelledby="board-4-en">
+      <div class="station-board-wrap">
+        <div class="station-board">
+          <p id="board-4-en" class="board-en" data-i18n="stations.4.boardEn">KANDY</p>
+          <p class="board-si" data-i18n="stations.4.boardSi">මහනුවර</p>
+          <p class="board-meta" data-i18n="stations.4.boardMeta">ELEV. 500 M · TERMINUS</p>
+        </div>
+      </div>
+
+      <div class="station-layout">
+        <div class="painting-stage" data-direction="ltr">
+          <div class="painting-frame">
+            <img class="painting-img" src="assets/kandy.webp" alt="Watercolour painting of Kandy lake, hills, and the hill capital" data-i18n-alt="stations.4.paintingAlt">
+          </div>
+          <div class="train-track-layer" aria-hidden="true">
+            <img class="train" data-station="4" src="assets/train.webp" alt="" data-i18n-alt="stations.4.trainAlt">
+          </div>
+        </div>
+
+        <article id="ticket-venue" class="ticket" aria-labelledby="title-venue">
+          <div class="ticket-body">
+            <div class="ticket-head">
+              <span class="ticket-serial" data-i18n="stations.4.serial">TKT-04 · VENUE</span>
+              <span class="ticket-class" data-i18n="stations.4.classLabel">TERMINUS</span>
+            </div>
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <h2 id="title-venue" class="ticket-title" data-i18n="stations.4.title">Venue</h2>
+            <p class="ticket-subtitle" data-i18n="stations.4.subtitle">Arrival &amp; Directions</p>
+
+            <p class="venue-name" data-i18n="stations.4.venueName">Mahaweli Reach Hotel</p>
+            <p class="venue-address" data-i18n="stations.4.venueAddress">35 P.B.A. Weerakoon Mawatha, Kandy</p>
+
+            <div class="ticket-actions">
+              <a id="kandy-maps-link" class="btn-ticket btn-ticket--primary" href="https://www.google.com/maps/search/?api=1&query=Mahaweli+Reach+Hotel%2C+35+P.B.A.+Weerakoon+Mawatha%2C+Kandy" target="_blank" rel="noopener noreferrer" data-i18n="stations.4.mapsBtn">Open in Google Maps</a>
+              <a id="kandy-site-link" class="btn-ticket btn-ticket--secondary" href="https://www.mahaweli.com/" target="_blank" rel="noopener noreferrer" data-i18n="stations.4.websiteBtn">Hotel website</a>
+            </div>
+
+            <div class="ticket-rule" aria-hidden="true"></div>
+            <p class="ticket-note">
+              <strong data-i18n="stations.4.travelLabel">Travel tip</strong>:
+              <span data-i18n="stations.4.travelTip">Coming by train? The Colombo–Kandy service takes about 3 hours; the hotel is a short tuk-tuk ride from Kandy station.</span>
+            </p>
+            <p class="ticket-note">
+              <strong data-i18n="stations.4.accessLabel">Parking &amp; step-free access</strong>:
+              <span data-i18n="stations.4.accessTip">Tell us on your RSVP.</span>
+            </p>
+          </div>
+          <div class="ticket-stub" aria-hidden="true">
+            <span class="ticket-punch-hole"></span>
+            <span class="ticket-chad"></span>
+            <span class="ticket-stub-code">04 · KDY</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Return journey: Homecoming -->
+    <section id="station-5" class="station station--return" data-station="5" data-step="5" aria-labelledby="board-5-en">
+      <div id="homecoming" class="homecoming-wrap">
+        <div class="station-board-wrap">
+          <div class="station-board">
+            <p id="board-5-en" class="board-en" data-i18n="stations.5.boardEn">HOMECOMING · COLOMBO</p>
+            <p class="board-si" data-i18n="stations.5.boardSi">දෙවන ගමන · කොළඹ</p>
+            <p class="board-meta" data-i18n="stations.5.boardMeta">RETURN SERVICE · 18 JUNE 2028</p>
+          </div>
+        </div>
+
+        <div class="station-layout">
+          <div class="painting-stage" data-direction="rtl">
+            <div class="painting-frame">
+              <img class="painting-img painting-img--mirrored" src="assets/fort.webp" alt="Watercolour painting of Colombo Fort on the return journey" data-i18n-alt="stations.5.paintingAlt">
+            </div>
+            <div class="train-track-layer" aria-hidden="true">
+              <img class="train train--rtl" data-station="5" src="assets/train.webp" alt="" data-i18n-alt="stations.5.trainAlt">
+            </div>
+          </div>
+
+          <article id="ticket-homecoming" class="ticket" aria-labelledby="title-homecoming">
+            <div class="ticket-body">
+              <div class="ticket-head">
+                <span class="ticket-serial" data-i18n="stations.5.serial">TKT-05 · RET</span>
+                <span class="ticket-class" data-i18n="stations.5.classLabel">RETURN</span>
+              </div>
+              <div class="ticket-rule" aria-hidden="true"></div>
+              <h2 id="title-homecoming" class="ticket-title" data-i18n="stations.5.title">Homecoming</h2>
+              <p class="ticket-subtitle" data-i18n="stations.5.subtitle">Sunday Evening Reception</p>
+
+              <p class="venue-date" data-i18n="stations.5.dateLine">Sunday 18 June 2028 · 7:00 PM</p>
+              <p class="venue-name" data-i18n="stations.5.venueName">Galle Face Hotel</p>
+              <p class="venue-address" data-i18n="stations.5.venueAddress">2 Galle Road, Colombo 3</p>
+
+              <div class="ticket-actions">
+                <a id="colombo-maps-link" class="btn-ticket btn-ticket--primary" href="https://www.google.com/maps/search/?api=1&query=Galle+Face+Hotel%2C+2+Galle+Road%2C+Colombo+3" target="_blank" rel="noopener noreferrer" data-i18n="stations.5.mapsBtn">Open in Google Maps</a>
+              </div>
+            </div>
+            <div class="ticket-stub" aria-hidden="true">
+              <span class="ticket-punch-hole"></span>
+              <span class="ticket-chad"></span>
+              <span class="ticket-stub-code">05 · RET</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. RSVP: Reserve your seat -->
+    <section id="rsvp" class="rsvp-section" data-step="6" aria-labelledby="title-rsvp">
+      <article class="ticket ticket--rsvp">
+        <div class="ticket-body">
+          <div class="ticket-head">
+            <span class="ticket-serial" data-i18n="rsvp.serial">TKT-06 · RSVP</span>
+            <span class="ticket-class" data-i18n="rsvp.classLabel">RESERVED</span>
+          </div>
+          <div class="ticket-rule" aria-hidden="true"></div>
+          <h2 id="title-rsvp" class="ticket-title" data-i18n="rsvp.title">Reserve your seat</h2>
+          <p class="ticket-subtitle" data-i18n="rsvp.deadline">Kindly reply by 20 May 2028</p>
+
+          <form id="rsvp-form" class="rsvp-form" novalidate>
+            <div id="rsvp-error-summary" class="rsvp-error-summary" role="alert" aria-live="polite" hidden></div>
+
+            <div class="form-field">
+              <label for="rsvp-name" data-i18n="rsvp.nameLabel">Full name</label>
+              <input id="rsvp-name" name="name" type="text" autocomplete="name" required placeholder="e.g. Dilani Perera">
+              <p id="rsvp-name-error" class="field-error" hidden></p>
+            </div>
+
+            <fieldset class="form-field form-fieldset">
+              <legend data-i18n="rsvp.attendingLegend">Will you join us?</legend>
+              <div class="radio-group">
+                <label class="choice-pill" for="attending-yes">
+                  <input id="attending-yes" name="attending" type="radio" value="yes">
+                  <span data-i18n="rsvp.attendingYes">Yes, travelling with you</span>
+                </label>
+                <label class="choice-pill" for="attending-no">
+                  <input id="attending-no" name="attending" type="radio" value="no">
+                  <span data-i18n="rsvp.attendingNo">Regretfully unable to attend</span>
+                </label>
+              </div>
+              <p id="rsvp-attending-error" class="field-error" hidden></p>
+            </fieldset>
+
+            <div id="rsvp-yes-fields" class="yes-only-fields" hidden>
+              <div class="form-field">
+                <label for="rsvp-seats" data-i18n="rsvp.seatsLabel">Number of seats</label>
+                <select id="rsvp-seats" name="seats">
+                  <option value="1">1 seat</option>
+                  <option value="2">2 seats</option>
+                  <option value="3">3 seats</option>
+                  <option value="4">4 seats</option>
+                </select>
+              </div>
+
+              <fieldset class="form-field form-fieldset">
+                <legend data-i18n="rsvp.eventsLegend">Which celebrations?</legend>
+                <div class="checkbox-group">
+                  <label class="choice-pill" for="event-wedding">
+                    <input id="event-wedding" name="events" type="checkbox" value="wedding">
+                    <span data-i18n="rsvp.eventWedding">Wedding day — Sat 17 June (Kandy)</span>
+                  </label>
+                  <label class="choice-pill" for="event-homecoming">
+                    <input id="event-homecoming" name="events" type="checkbox" value="homecoming">
+                    <span data-i18n="rsvp.eventHomecoming">Homecoming — Sun 18 June (Colombo)</span>
+                  </label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="form-field">
+              <label for="rsvp-dietary" data-i18n="rsvp.dietaryLabel">Dietary notes (optional)</label>
+              <input id="rsvp-dietary" name="dietary" type="text" placeholder="Vegetarian, allergies, etc.">
+            </div>
+
+            <div class="form-field">
+              <label for="rsvp-access" data-i18n="rsvp.accessLabel">Parking or step-free access (optional)</label>
+              <input id="rsvp-access" name="access" type="text" placeholder="Let us know if you need reserved parking or step-free access">
+            </div>
+
+            <div class="form-field">
+              <label for="rsvp-message" data-i18n="rsvp.messageLabel">Message for Nethmi &amp; Kasun (optional)</label>
+              <textarea id="rsvp-message" name="message" rows="3" placeholder="Share a blessing or favourite rail memory"></textarea>
+            </div>
+
+            <div class="ticket-actions">
+              <button id="rsvp-submit" class="btn-ticket btn-ticket--primary" type="submit" data-i18n="rsvp.submitBtn">Reserve seat</button>
+            </div>
+          </form>
+
+          <div id="rsvp-confirm" class="rsvp-confirm" aria-live="polite" hidden></div>
+        </div>
+        <div class="ticket-stub" aria-hidden="true">
+          <span class="ticket-punch-hole"></span>
+          <span class="ticket-chad"></span>
+          <span class="ticket-stub-code">06 · RSV</span>
+        </div>
+      </article>
+
+      <footer class="journey-footer">
+        <p class="closing-line" data-i18n="rsvp.closingLine">Your blessings are our greatest gift.</p>
+        <button id="replay-btn" class="btn-replay" type="button" data-i18n="rsvp.replayBtn">Replay opening</button>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
