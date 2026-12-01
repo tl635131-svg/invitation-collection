@@ -1,0 +1,70 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#53323c"><meta name="description" content="Moonlit Rose — a fictional wedding invitation sample for Eleanor and Julian.">
+
+  <title>Moonlit Rose · Eleanor & Julian</title>
+
+  <link rel="stylesheet" href="styles.css"><script src="keyer.js" defer></script><script src="app.js" defer></script><script src="couple-keyer.js" defer></script><script src="couple-scene.js" defer></script>
+
+</head>
+
+<body>
+
+  <a class="skip-link" href="#details">Skip to wedding details</a>
+
+  <header class="topbar"><a href="#top" class="brand">MOONLIT ROSE</a><span class="sample">Fictional sample</span><button id="replay" class="text-button" aria-label="Replay the invitation opening">Replay opening</button></header>
+
+  <main id="top">
+
+    <section class="opening" aria-label="Wedding invitation">
+
+      <div class="stage" id="stage" data-state="closed">
+
+        <div class="keyed-layer" aria-hidden="true"><img class="keyed-first" src="assets/envelope-keyed-first.png" alt="" width="720" height="1280" fetchpriority="high"><img class="keyed-last" src="assets/envelope-keyed-last.png" alt="" width="720" height="1280"><canvas id="opening-canvas" class="opening-canvas" hidden></canvas></div>
+        <video id="opening-video" playsinline muted preload="metadata" aria-hidden="true"><source src="assets/envelope-blue.mp4" type="video/mp4"></video>
+        <button id="open" class="envelope-tap" aria-label="Open the wedding invitation"><span class="sr-only">Open the wedding invitation</span></button>
+        <div id="start-panel" class="start-panel"><p class="eyebrow">A little love, sealed for you</p><p class="tap-cue">Tap the envelope</p><button id="static-open" class="light-button">Read without animation</button><p id="opening-status" role="status">Eight-second opening · sound off</p></div>
+        <div id="play-controls" class="play-controls" hidden><button id="sound" aria-pressed="false">Sound off</button><button id="skip">Skip opening</button></div>
+
+        <div id="invitation-text" class="invitation-text" inert>
+
+          <p class="eyebrow">Together with their families</p><h1>Eleanor <span>&</span> Julian</h1><div class="gold-rule" aria-hidden="true"></div>
+
+          <p class="invite-line">Invite you to celebrate<br>their wedding</p><p class="date">19 JUNE 2027</p><p>Four o’clock in the afternoon<br>The Rosewood Glasshouse</p><a class="primary" href="#details">Discover the day</a>
+
+        </div>
+
+      </div>
+
+      <p class="opening-caption">A day to remember. A lifetime to follow.</p>
+
+    </section>
+
+    <div id="details" class="content" tabindex="-1">
+
+      <nav class="section-nav" aria-label="Wedding sections"><a href="#our-story">The couple</a><a href="#day">The day</a><a href="#venue">The venue</a><a href="#rsvp">RSVP</a></nav>
+
+      <section class="countdown-section"><p class="eyebrow">Until our forever begins</p><div id="countdown" class="countdown" aria-label="Time until the fictional wedding"><div><strong id="days">—</strong><span>days</span></div><div><strong id="hours">—</strong><span>hours</span></div><div><strong id="minutes">—</strong><span>minutes</span></div><div><strong id="seconds">—</strong><span>seconds</span></div></div><p id="countdown-note">19 June 2027 · 4:00 pm BST</p></section>
+
+      <section id="our-story" class="story split"><div class="scene-slot" data-scene="couple"><span class="scene-number">01 / THE COUPLE</span><div><p class="scene-title">Eleanor & Julian</p><p class="scene-description">A rose garden, after dusk</p></div><span class="scene-foot">19 · 06 · 27</span></div><div class="section-copy"><p class="eyebrow">Our next chapter</p><h2>Some things<br>are written in the stars.</h2><p>A shared bookshop visit. A long conversation. A thousand little moments that became a life together.</p><p>Now, we can’t wait to share the beginning of our next chapter with you.</p><p class="signature">With love, E & J</p></div></section>
+
+      <section id="day" class="day-section"><p class="eyebrow">Saturday, 19 June</p><h2>A celebration,<br>from afternoon to moonlight.</h2><div class="day-grid"><ol class="itinerary"><li><time>3:30 pm</time><div><h3>A warm welcome</h3><p>Arrive, settle in, and find your seat.</p></div></li><li><time>4:00 pm</time><div><h3>The ceremony</h3><p>Vows beneath the glasshouse canopy.</p></div></li><li><time>5:00 pm</time><div><h3>Garden hour</h3><p>Drinks, little bites, and golden light.</p></div></li><li><time>6:30 pm</time><div><h3>Dinner & dancing</h3><p>Good food, heartfelt toasts, and our favourite songs.</p></div></li><li><time>11:00 pm</time><div><h3>A moonlit farewell</h3><p>One last dance before we say goodnight.</p></div></li></ol><div class="scene-slot reception" data-scene="reception"><span class="scene-number">03 / THE RECEPTION</span><div><p class="scene-title">Under the moonlight</p><p class="scene-description">Dinner, dancing & a little magic</p></div><span class="scene-foot">19 · 06 · 27</span></div></div></section>
+
+      <section id="venue" class="venue split"><div class="scene-slot ceremony" data-scene="ceremony"><span class="scene-number">02 / THE CEREMONY</span><div><p class="scene-title">A promise<br>in bloom</p><p class="scene-description">Saturday, 19 June · 4:00 pm</p></div><span class="scene-foot">19 · 06 · 27</span></div><div class="section-copy"><p class="eyebrow">The setting</p><h2>The Rosewood<br>Glasshouse</h2><p>An imagined glasshouse in Richmond, London, with roses at the doorway and room to dance beneath the stars.</p><p class="venue-meta">Richmond, London · Fictional venue<br>All timings are in British Summer Time</p><a class="outline-button" href="https://www.google.com/maps/search/?api=1&query=Richmond%2C%20London" target="_blank" rel="noopener noreferrer">Explore the sample area</a><p class="small">Map shows Richmond, not a real event venue.</p><div class="dress"><h3>A note on dress</h3><p>Garden formal. Soft colours and shoes that love a dance floor.</p></div></div></section>
+
+      <section id="rsvp" class="rsvp-section"><div><p class="eyebrow">Save a place at the table</p><h2>Will you join us?</h2><p>Kindly reply by 19 May 2027.</p><p class="demo-note">Demo RSVP only. No information is sent or saved. All names, event details, and stories are fictional.</p></div><form id="rsvp-form"><label for="guest-name">Your name</label><input id="guest-name" name="name" autocomplete="name" maxlength="100" required placeholder="Full name"><fieldset><legend>Will you attend?</legend><label class="radio"><input type="radio" name="attendance" value="yes" required> Joyfully accepts</label><label class="radio"><input type="radio" name="attendance" value="no" required> Regretfully declines</label></fieldset><label for="guests">Your party</label><select id="guests" name="guests"><option value="1">1 adult</option><option value="2">2 adults</option></select><label for="diet">Dietary notes <span>(optional)</span></label><textarea id="diet" name="diet" rows="3" maxlength="500" placeholder="Any dietary needs"></textarea><button class="primary" type="submit">Preview my RSVP</button><p id="rsvp-result" role="status" tabindex="-1"></p><button id="rsvp-reset" class="text-button" type="reset" hidden>Edit my demo response</button></form></section>
+
+      <footer><p class="signature">Eleanor & Julian</p><p>19 · 06 · 27</p><p class="small">Moonlit Rose · Fictional invitation sample<br>A fictional celebration, made for inspiration.</p><a href="#top">Back to the invitation</a></footer>
+
+    </div>
+
+  </main><noscript><div class="no-script">This fictional sample can be read below. Enable JavaScript for the envelope opening, countdown and demo RSVP.</div></noscript>
+
+</body></html>
+
