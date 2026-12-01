@@ -1,0 +1,56 @@
+@font-face {
+  font-family: 'Cormorant Local';
+  src: url('../assets/cormorant.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Sinhala Local';
+  src: url('../assets/noto-serif-sinhala.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Tamil Local';
+  src: url('../assets/noto-serif-tamil.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Light-Blue Kandyan Luxury Palette */
+  --mist: #F2F7FB;
+  --powder: #E3EFF8;
+  --azure-soft: #B9D4EC;
+  --azure: #7DA7CE;
+  --azure-deep: #3B648C;
+  --sapphire: #14253A;
+  --sapphire-mid: #1E3652;
+  --ivory: #FAFBFD;
+  --ink: #162436;
+  --ink-muted: #4A6078;
+  --champagne: #C9A96E;
+  --champagne-bright: #E8D2A3;
+  --silver-line: rgba(59, 100, 140, 0.22);
+  --dark-line: rgba(185, 212, 236, 0.24);
+  --cream-text: #F2F7FB;
+  --cream-muted: rgba(235, 244, 252, 0.78);
+
+  --font-display: 'Cormorant Local', 'Noto Serif Sinhala Local', 'Noto Serif Tamil Local', Georgia, serif;
+  --font-script: 'Pinyon Script', 'Cormorant Local', cursive;
+  --font-body: 'Cormorant Local', 'Noto Serif Sinhala Local', 'Noto Serif Tamil Local', Georgia, serif;
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-art: 0 22px 44px rgba(20, 37, 58, 0.14);
+}
+
+html[lang='si'] body {
+  --font-body: 'Noto Serif Sinhala Local', 'Cormorant Local', serif;
+  --font-display: 'Noto Serif Sinhala Local', 'Cormorant Local', serif;
+}
+html[lang='ta'] body {
+  --font-body: 'Noto Serif Tamil Local', 'Cormorant Local', serif;
+  --font-display: 'Noto Serif Tamil Local', 'Cormorant Local', serif;
+}

@@ -1,0 +1,108 @@
+{
+  "gate": {
+    "eyebrow": "Kandy · Sri Lanka",
+    "names": "Dilum & Amalima",
+    "date": "22 October 2027",
+    "cta": "Tap the seal to open",
+    "skip": "Open"
+  },
+  "hero": {
+    "eyebrow": "Suba Mangalam · Kandy",
+    "bride": "Amalima",
+    "groom": "Dilum",
+    "subtitle": "",
+    "day": "Friday",
+    "dateNum": "22",
+    "monthYear": "Oct 2027",
+    "venue": "The Grand Kandyan Crest · Kandy",
+    "scroll": ""
+  },
+  "families": {
+    "eyebrow": "Together with Their Families",
+    "p1Name": "Mr. & Mrs. Pradeep Ratnayake",
+    "p1Place": "of Anniewatte, Kandy",
+    "and": "and",
+    "p2Name": "Mr. & Mrs. Chaminda Senanayake",
+    "p2Place": "of Havelock Town, Colombo 05",
+    "inviteLine": "warmly invite you to share in the joy, rituals, and evening festivities celebrating the marriage of their children",
+    "fullCouple": "Dilum Ratnayake & Amalima Senanayake",
+    "note": "Beginning with a grand bridal vehicle parade through Kandy, followed by our sacred Kandyan Poruwa, twilight hotel cocktail bar, and chandelier ballroom reception."
+  },
+  "parade": {
+    "eyebrow": "08:30 AM · Grand Arrival",
+    "title": "Bridal Vehicle Parade",
+    "where": "Kandy Lake Drive to Hotel Portico",
+    "desc": "Vintage powder-blue motorcade greeted by Kandyan Ves dancers and Geta Bera drums.",
+    "btn": "Start Parade"
+  },
+  "poruwa": {
+    "eyebrow": "09:42 AM · Nekath",
+    "title": "Sacred Poruwa",
+    "where": "The Azure Verandah",
+    "desc": "Kandyan timber Poruwa draped in blue hydrangeas, jasmine, Ashtaka & Jayamangala Gatha.",
+    "countdownLabel": "Until Nekath",
+    "days": "Days",
+    "hours": "Hrs",
+    "mins": "Min",
+    "secs": "Sec",
+    "calendarBtn": "Add to Calendar"
+  },
+  "hotel": {
+    "eyebrow": "The Destination · Luxury Kandyan Hospitality",
+    "title": "The Grand Kandyan Crest Hotel",
+    "where": "Hillcrest Terrace · Kandy, Sri Lanka",
+    "desc": "Perched above the misty hills of Kandy, our venue blends royal Kandyan pitched architecture with modern five-star elegance — private suites, mountain-view terraces, and the grand crystal ballroom.",
+    "mapBtn": "Open Hotel in Google Maps"
+  },
+  "bar": {
+    "eyebrow": "Twilight Cocktails · 06:30 PM",
+    "title": "The Azure Terrace Hotel Bar",
+    "where": "Skyline Verandah & Cocktail Lounge",
+    "desc": "Raise a glass as the Kandy mist rolls in. Enjoy our curated hotel bar featuring a crystal champagne coupe tower, signature Ceylon spiced-arrack sours, blue pea-flower gin tonics, and handcrafted mocktails.",
+    "btn": "Clink & Toast the Couple",
+    "toasted": "Cheers to Dilum & Amalima!"
+  },
+  "decor": {
+    "eyebrow": "Reception Ballroom · 07:45 PM",
+    "title": "Kandyan Bridal Decor & Candlelit Banquet",
+    "where": "The Royal Sapphire Ballroom",
+    "desc": "Long banquet tables dressed in powder-blue linen, white orchids, crystal candelabras, and gold-rimmed tableware — tap the tapers to illuminate the ballroom before the live orchestra and Baila floor open.",
+    "btn": "Illuminate the Ballroom"
+  },
+  "attire": {
+    "eyebrow": "What to Wear",
+    "title": "Kandyan Heritage & Modern Formal",
+    "morningLabel": "Morning Poruwa",
+    "morningText": "Kandyan Osariya, Saree, National Dress, or Light Linen Suit in powder blue, ivory, champagne, or silver.",
+    "eveningLabel": "Evening Ballroom & Bar",
+    "eveningText": "Black Tie Optional, Evening Gown, or Modern Embroidered Saree in sapphire, mist blue, or pearl.",
+    "paletteLabel": "Suggested Wedding Palette"
+  },
+  "rsvp": {
+    "eyebrow": "Kindly Reply by 25 September 2027",
+    "title": "Confirm Your Presence",
+    "name": "Full Name",
+    "namePh": "e.g. Kavinda & Nethmi Perera",
+    "attendance": "Will you join us?",
+    "yes": "Joyfully accepts",
+    "no": "Regretfully declines",
+    "eventsLabel": "Events you will attend",
+    "evParade": "Vehicle Parade & Poruwa",
+    "evBar": "Hotel Cocktail Bar",
+    "evBallroom": "Grand Ballroom Reception",
+    "guests": "Number of Guests",
+    "dietary": "Dietary / Bar Preferences",
+    "dietaryPh": "Vegetarian, mocktails only, allergies...",
+    "wish": "Blessing for Dilum & Amalima",
+    "wishPh": "Write a short wish for the couple...",
+    "submit": "Send RSVP & Blessing",
+    "thanksTitle": "Thank You — Bohoma Isthuthi",
+    "thanksBody": "Your RSVP has been saved. We cannot wait to welcome you to Kandy."
+  },
+  "closing": {
+    "eyebrow": "With Love & Gratitude",
+    "quote": "Sealed in light blue, blessed by the hills of Kandy.",
+    "names": "Dilum & Amalima",
+    "date": "22 · 10 · 2027 · Kandy, Sri Lanka"
+  }
+}

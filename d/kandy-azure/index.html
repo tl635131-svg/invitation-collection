@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#14253A" />
+  <title>Dilum &amp; Amalima · Modern Kandyan Wedding · 22 October 2027</title>
+  <meta name="description" content="Wedding invitation of Dilum Ratnayake &amp; Amalima Senanayake — The Grand Kandyan Crest Hotel, Kandy, 22 October 2027." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/petal-hydrangea.webp" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="is-locked">
+
+  <!-- Ambient Shimmer Dust & Falling Codex Petals -->
+  <canvas id="dustCanvas" class="fx-dust" aria-hidden="true"></canvas>
+  <div id="petalLayer" class="petal-layer" aria-hidden="true"></div>
+
+  <!-- Ambient Audio -->
+  <audio id="bgAudio" src="assets/kandy-score.mp3" loop preload="none"></audio>
+
+  <!-- ============ ACT 1: LIGHT-BLUE WAX SEAL ENVELOPE GATE ============ -->
+  <section id="gateStage" class="gate-stage" aria-label="Wedding invitation envelope">
+    <img class="gate-poster" src="assets/cover-closed.webp" alt="" />
+    <video id="openingVideo" class="opening-video" playsinline muted preload="none" poster="assets/cover-closed.webp" src="assets/opening.mp4"></video>
+    <div class="gate-vignette" aria-hidden="true"></div>
+
+    <div class="gate-top">
+      <div class="lang-pills" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="si">සිං</button>
+        <button type="button" class="lang-btn" data-lang="ta">த</button>
+      </div>
+      <div class="gate-header">
+        <p class="gate-eyebrow" data-i18n="gate.eyebrow">Kandy · Sri Lanka</p>
+        <h1 class="gate-names script-foil" data-i18n="gate.names">Dilum &amp; Amalima</h1>
+        <p class="gate-date" data-i18n="gate.date">22 October 2027</p>
+      </div>
+    </div>
+
+    <div class="gate-center">
+      <button type="button" id="btnOpenGate" class="wax-seal-btn" aria-label="Tap the wax seal to open">
+        <span class="seal-pulse"></span>
+        <span class="seal-pulse delay"></span>
+      </button>
+    </div>
+
+    <div class="gate-bottom">
+      <p class="gate-cta" data-i18n="gate.cta">Tap the seal to open</p>
+      <button type="button" id="btnSkipGate" class="skip-btn" data-i18n="gate.skip">Open</button>
+    </div>
+  </section>
+
+  <!-- ============ FLOATING CONTROLS ============ -->
+  <nav id="floatingUi" class="floating-ui" aria-label="Invitation controls">
+    <div class="floating-lang lang-pills" role="group" aria-label="Language">
+      <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="si">සිං</button>
+      <button type="button" class="lang-btn" data-lang="ta">த</button>
+    </div>
+    <div class="floating-actions">
+      <button type="button" id="btnPetalShower" class="fab-btn" title="Hydrangea &amp; Jasmine Shower" aria-label="Shower petals">❀</button>
+      <button type="button" id="btnAudioToggle" class="fab-btn" title="Toggle music" aria-label="Toggle background music" aria-pressed="false">♪</button>
+      <button type="button" id="btnReplayGate" class="fab-btn" title="Replay envelope opening" aria-label="Replay envelope opening">↺</button>
+    </div>
+  </nav>
+
+  <!-- ============ MAIN INVITATION ============ -->
+  <main id="mainInv" class="main-inv">
+
+    <!-- 1 · HERO (BRIDAL COUPLE & FLORAL CREST AT TOP) -->
+    <section class="band band-mist band-hero" id="secHero">
+      <div class="container hero-inner">
+        <div class="hero-bridal-stage reveal">
+          <img class="art-crest" src="assets/floral-crest.webp" alt="Powder-blue hydrangea and jasmine floral crest" />
+          <img class="art-hero-couple" src="assets/kandyan-attire.webp" alt="Dilum and Amalima in modern Kandyan wedding attire" />
+        </div>
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Suba Mangalam · Kandy</p>
+        <h2 class="hero-names reveal">
+          <span class="script-azure" data-i18n="hero.groom">Dilum</span>
+          <span class="amp">&amp;</span>
+          <span class="script-azure" data-i18n="hero.bride">Amalima</span>
+        </h2>
+        <div class="date-ribbon reveal">
+          <span data-i18n="hero.day">Friday</span>
+          <strong data-i18n="hero.dateNum">22</strong>
+          <span data-i18n="hero.monthYear">Oct 2027</span>
+        </div>
+        <p class="hero-venue reveal" data-i18n="hero.venue">The Grand Kandyan Crest · Kandy</p>
+      </div>
+    </section>
+
+    <!-- 2 · FAMILIES -->
+    <section class="band band-powder" id="secFamilies">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="families.eyebrow">Together with Their Families</p>
+        <div class="family-grid reveal">
+          <div class="family-col">
+            <h3 data-i18n="families.p1Name">Mr. &amp; Mrs. Pradeep Ratnayake</h3>
+            <p class="muted" data-i18n="families.p1Place">of Anniewatte, Kandy</p>
+          </div>
+          <span class="family-and" data-i18n="families.and">and</span>
+          <div class="family-col">
+            <h3 data-i18n="families.p2Name">Mr. &amp; Mrs. Chaminda Senanayake</h3>
+            <p class="muted" data-i18n="families.p2Place">of Havelock Town, Colombo 05</p>
+          </div>
+        </div>
+        <p class="lead-copy reveal" data-i18n="families.inviteLine">warmly invite you to share in the joy, rituals, and evening festivities celebrating the marriage of their children</p>
+        <p class="script-azure-sm reveal" data-i18n="families.fullCouple">Dilum Ratnayake &amp; Amalima Senanayake</p>
+        <p class="body-note reveal" data-i18n="families.note">Beginning with a grand bridal vehicle parade through Kandy, followed by our sacred Kandyan Poruwa, twilight hotel cocktail bar, and chandelier ballroom reception.</p>
+      </div>
+    </section>
+
+    <!-- 3 · INTERACTIVE BRIDAL VEHICLE PARADE -->
+    <section class="band band-mist" id="secParade">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="parade.eyebrow">Grand Arrival · 08:30 AM</p>
+        <h2 class="sec-title reveal" data-i18n="parade.title">The Bridal Vehicle Parade</h2>
+        <p class="ritual-where reveal" data-i18n="parade.where">Kandy Lake Drive to The Grand Kandyan Crest Porte-Cochère</p>
+
+        <div class="parade-stage reveal" id="paradeStage">
+          <div class="parade-road" aria-hidden="true"></div>
+          <div class="car-runner" id="carRunner">
+            <img class="art-car" src="assets/motorcade-car.webp" alt="Vintage ivory and powder-blue luxury bridal wedding car" />
+          </div>
+        </div>
+
+        <p class="body-copy reveal" data-i18n="parade.desc">A vintage ivory-and-powder-blue bridal motorcade draped in fresh jasmine and hydrangeas leads the royal Kandyan procession, greeted at the hotel portico by Ves dancers, whip-crackers, and ceremonial Geta Bera drummers.</p>
+        <button type="button" id="btnParade" class="btn-sapphire-outline reveal" data-i18n="parade.btn">Start the Motorcade</button>
+      </div>
+    </section>
+
+    <!-- 4 · KANDYAN PORUWA & NEKATH COUNTDOWN -->
+    <section class="band band-powder" id="secPoruwa">
+      <div class="container">
+        <div class="ritual-showcase reveal">
+          <div class="parallax-art" data-parallax="16">
+            <img class="art-poruwa" src="assets/kandyan-poruwa.webp" alt="Modern Kandyan Poruwa ceremony arch with powder-blue hydrangeas and jasmine" />
+          </div>
+          <div class="ritual-copy">
+            <p class="eyebrow" data-i18n="poruwa.eyebrow">Sacred Kandyan Union · 09:42 AM Nekath</p>
+            <h2 class="sec-title" data-i18n="poruwa.title">Kandyan Poruwa &amp; Floral Pavilion</h2>
+            <p class="ritual-where" data-i18n="poruwa.where">The Azure Verandah · Grand Kandyan Crest</p>
+            <p class="body-copy" data-i18n="poruwa.desc">Beneath a sculpted ivory-and-gold Kandyan timber Poruwa cascading with powder-blue hydrangeas, white pichcha jasmine, and brass punkalasa pots, elders chant Ashtaka blessings and schoolgirls sing the Jayamangala Gatha.</p>
+          </div>
+        </div>
+
+        <p class="eyebrow small reveal" data-i18n="poruwa.countdownLabel">Counting down to the Poruwa Nekath</p>
+        <div class="countdown reveal">
+          <div class="cd-box"><strong id="cdDays">000</strong><span data-i18n="poruwa.days">Days</span></div>
+          <div class="cd-box"><strong id="cdHours">00</strong><span data-i18n="poruwa.hours">Hours</span></div>
+          <div class="cd-box"><strong id="cdMins">00</strong><span data-i18n="poruwa.mins">Mins</span></div>
+          <div class="cd-box"><strong id="cdSecs">00</strong><span data-i18n="poruwa.secs">Secs</span></div>
+        </div>
+        <button type="button" id="btnCalendar" class="btn-sapphire-outline reveal" data-i18n="poruwa.calendarBtn">Add to Calendar (.ics)</button>
+      </div>
+    </section>
+
+    <!-- 5 · LUXURY KANDY HOTEL (DARK SAPPHIRE BAND) -->
+    <section class="band band-sapphire" id="secHotel">
+      <div class="container narrow">
+        <p class="eyebrow light reveal" data-i18n="hotel.eyebrow">The Destination · Luxury Kandyan Hospitality</p>
+        <h2 class="sec-title light reveal" data-i18n="hotel.title">The Grand Kandyan Crest Hotel</h2>
+        <p class="ritual-where light reveal" data-i18n="hotel.where">Hillcrest Terrace · Kandy, Sri Lanka</p>
+        <div class="hotel-wrap parallax-art reveal" data-parallax="14">
+          <img class="art-hotel" src="assets/hotel-kandy.webp" alt="Grand luxury Kandy hillside hotel with Kandyan architecture" />
+        </div>
+        <p class="body-copy light reveal" data-i18n="hotel.desc">Perched above the misty hills of Kandy, our venue blends royal Kandyan pitched architecture with modern five-star elegance — private suites, mountain-view terraces, and the grand crystal ballroom.</p>
+        <a class="btn-champagne-outline reveal" href="https://maps.google.com/?q=Kandy+Sri+Lanka" target="_blank" rel="noopener" data-i18n="hotel.mapBtn">Open Hotel in Google Maps</a>
+      </div>
+    </section>
+
+    <!-- 6 · HOTEL COCKTAIL BAR & CHAMPAGNE TOWER (INTERACTIVE BUBBLES + CLINK) -->
+    <section class="band band-mist" id="secBar">
+      <div class="container">
+        <div class="ritual-showcase is-reverse reveal">
+          <div class="bar-stage" id="barStage">
+            <div class="bubble-layer" id="bubbleLayer" aria-hidden="true"></div>
+            <img class="art-bar" src="assets/hotel-bar.webp" alt="Luxury hotel wedding cocktail bar and crystal champagne coupe tower" />
+          </div>
+          <div class="ritual-copy">
+            <p class="eyebrow" data-i18n="bar.eyebrow">Twilight Cocktails · 06:30 PM</p>
+            <h2 class="sec-title" data-i18n="bar.title">The Azure Terrace Hotel Bar</h2>
+            <p class="ritual-where" data-i18n="bar.where">Skyline Verandah &amp; Cocktail Lounge</p>
+            <p class="body-copy" data-i18n="bar.desc">Raise a glass as the Kandy mist rolls in. Enjoy our curated hotel bar featuring a crystal champagne coupe tower, signature Ceylon spiced-arrack sours, blue pea-flower gin tonics, and handcrafted mocktails.</p>
+            <button type="button" id="btnToast" class="btn-sapphire-outline" data-i18n="bar.btn">Clink &amp; Toast the Couple</button>
+            <p id="toastMsg" class="toast-msg" hidden data-i18n="bar.toasted">Cheers to Dilum &amp; Amalima!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · KANDYAN BRIDAL DECOR & CANDLELIT BALLROOM (CODED BALLROOM GLOW) -->
+    <section class="band band-ballroom" id="secDecor">
+      <div class="ballroom-aura" aria-hidden="true"></div>
+      <div class="container narrow">
+        <p class="eyebrow light reveal" data-i18n="decor.eyebrow">Reception Ballroom · 07:45 PM</p>
+        <h2 class="sec-title light reveal" data-i18n="decor.title">Kandyan Bridal Decor &amp; Candlelit Banquet</h2>
+        <p class="ritual-where light reveal" data-i18n="decor.where">The Royal Sapphire Ballroom</p>
+        <div class="decor-stage reveal" id="decorStage">
+          <div class="candle-glow-layer" aria-hidden="true">
+            <span class="taper-flame f1"></span>
+            <span class="taper-flame f2"></span>
+            <span class="taper-flame f3"></span>
+            <span class="taper-flame f4"></span>
+          </div>
+          <img class="art-decor" src="assets/bridal-decor.webp" alt="Modern Kandyan wedding reception table centerpiece with powder-blue hydrangeas and candelabras" />
+        </div>
+        <p class="body-copy light reveal" data-i18n="decor.desc">Long banquet tables dressed in powder-blue linen, white orchids, crystal candelabras, and gold-rimmed tableware — tap the tapers to illuminate the ballroom before the live orchestra and Baila floor open.</p>
+        <button type="button" id="btnIlluminate" class="btn-champagne-outline reveal" data-i18n="decor.btn">Illuminate the Ballroom</button>
+      </div>
+    </section>
+
+    <!-- 8 · ATTIRE & PALETTE -->
+    <section class="band band-mist" id="secAttire">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="attire.eyebrow">What to Wear</p>
+        <h2 class="sec-title reveal" data-i18n="attire.title">Kandyan Heritage &amp; Modern Formal</h2>
+        <div class="attire-wrap reveal">
+          <img class="art-attire" src="assets/kandyan-attire.webp" alt="Modern Kandyan bride in ivory-and-powder-blue Osariya and groom in slate-blue Nilame tuxedo" />
+        </div>
+        <div class="attire-notes reveal">
+          <div>
+            <h4 data-i18n="attire.morningLabel">Morning Poruwa</h4>
+            <p data-i18n="attire.morningText">Kandyan Osariya, Saree, National Dress, or Light Linen Suit in powder blue, ivory, champagne, or silver.</p>
+          </div>
+          <div>
+            <h4 data-i18n="attire.eveningLabel">Evening Ballroom &amp; Bar</h4>
+            <p data-i18n="attire.eveningText">Black Tie Optional, Evening Gown, or Modern Embroidered Saree in sapphire, mist blue, or pearl.</p>
+          </div>
+        </div>
+        <p class="eyebrow small reveal" data-i18n="attire.paletteLabel">Suggested Wedding Palette</p>
+        <div class="swatches reveal" aria-label="Wedding color palette">
+          <span style="--sw:#FAFBFD" title="Pearl Ivory"></span>
+          <span style="--sw:#CBE0F2" title="Powder Blue"></span>
+          <span style="--sw:#7DA7CE" title="Kandy Azure"></span>
+          <span style="--sw:#DFC89B" title="Champagne"></span>
+          <span style="--sw:#14253A" title="Royal Sapphire"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 · RSVP -->
+    <section class="band band-powder" id="secRsvp">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="rsvp.eyebrow">Kindly Reply by 25 September 2027</p>
+        <h2 class="sec-title reveal" data-i18n="rsvp.title">Confirm Your Presence</h2>
+        <form id="rsvpForm" class="rsvp-form reveal">
+          <label class="field">
+            <span data-i18n="rsvp.name">Full Name</span>
+            <input type="text" name="name" required data-i18n-ph="rsvp.namePh" placeholder="e.g. Kavinda &amp; Nethmi Perera" />
+          </label>
+          <div class="field">
+            <span data-i18n="rsvp.attendance">Will you join us?</span>
+            <div class="radio-row">
+              <label class="chip"><input type="radio" name="attending" value="yes" checked /><span data-i18n="rsvp.yes">Joyfully accepts</span></label>
+              <label class="chip"><input type="radio" name="attending" value="no" /><span data-i18n="rsvp.no">Regretfully declines</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span data-i18n="rsvp.eventsLabel">Events you will attend</span>
+            <div class="check-row">
+              <label class="chip"><input type="checkbox" name="ev" value="parade" checked /><span data-i18n="rsvp.evParade">Vehicle Parade &amp; Poruwa</span></label>
+              <label class="chip"><input type="checkbox" name="ev" value="bar" checked /><span data-i18n="rsvp.evBar">Hotel Cocktail Bar</span></label>
+              <label class="chip"><input type="checkbox" name="ev" value="ballroom" checked /><span data-i18n="rsvp.evBallroom">Grand Ballroom Reception</span></label>
+            </div>
+          </div>
+          <div class="field-row">
+            <label class="field">
+              <span data-i18n="rsvp.guests">Number of Guests</span>
+              <select name="guests">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </label>
+            <label class="field">
+              <span data-i18n="rsvp.dietary">Dietary / Bar Preferences</span>
+              <input type="text" name="dietary" data-i18n-ph="rsvp.dietaryPh" placeholder="Vegetarian, mocktails only, allergies..." />
+            </label>
+          </div>
+          <label class="field">
+            <span data-i18n="rsvp.wish">Blessing for Dilum &amp; Amalima</span>
+            <textarea name="wish" rows="3" data-i18n-ph="rsvp.wishPh" placeholder="Write a short wish for the couple..."></textarea>
+          </label>
+          <button type="submit" class="btn-sapphire-solid" data-i18n="rsvp.submit">Send RSVP &amp; Blessing</button>
+        </form>
+        <div id="rsvpThanks" class="rsvp-thanks" hidden>
+          <h3 data-i18n="rsvp.thanksTitle">Thank You — Bohoma Isthuthi</h3>
+          <p data-i18n="rsvp.thanksBody">Your RSVP has been saved. We cannot wait to welcome you to Kandy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · CLOSING -->
+    <footer class="band band-sapphire band-closing" id="secClosing">
+      <div class="container narrow">
+        <div class="rings-wrap reveal">
+          <img class="art-rings" src="assets/wax-rings.webp" alt="Wedding rings beside light-blue wax seal and white jasmine" />
+        </div>
+        <p class="eyebrow light reveal" data-i18n="closing.eyebrow">With Love &amp; Gratitude</p>
+        <p class="closing-quote reveal" data-i18n="closing.quote">Sealed in light blue, blessed by the hills of Kandy.</p>
+        <p class="script-foil closing-names reveal" data-i18n="closing.names">Dilum &amp; Amalima</p>
+        <p class="closing-date reveal" data-i18n="closing.date">22 · 10 · 2027 · Kandy, Sri Lanka</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
