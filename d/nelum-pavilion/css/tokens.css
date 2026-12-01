@@ -1,0 +1,64 @@
+@font-face {
+  font-family: 'Cormorant Local';
+  src: url('../assets/cormorant.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Sinhala Local';
+  src: url('../assets/noto-serif-sinhala.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Tamil Local';
+  src: url('../assets/noto-serif-tamil.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Warm Modern Sri Lankan Luxury Palette */
+  --ivory: #FAF6EE;
+  --ivory-deep: #F2E8D8;
+  --parchment: #EFE4D1;
+  --espresso: #1B130E;
+  --cinnamon: #2B1C14;
+  --emerald: #173025;
+  --emerald-soft: #224435;
+  --gold: #C69648;
+  --gold-bright: #E8C57B;
+  --gold-deep: #8F6422;
+  --blush: #D7968F;
+  --ink: #241914;
+  --ink-muted: #655347;
+  --cream-text: #F7EFE2;
+  --cream-muted: rgba(247, 239, 226, 0.76);
+  --hairline: rgba(198, 150, 72, 0.32);
+  --hairline-dark: rgba(232, 197, 123, 0.28);
+
+  /* Typography */
+  --font-display: 'Cormorant Local', 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Pinyon Script', 'Cormorant Local', cursive;
+  --font-body: 'Cormorant Local', 'Noto Serif Sinhala Local', 'Noto Serif Tamil Local', Georgia, serif;
+  --font-ui: 'Cormorant Local', system-ui, -apple-system, sans-serif;
+
+  /* Motion */
+  --ease-lux: cubic-bezier(0.22, 0.82, 0.25, 1);
+  --shadow-art: 0 22px 48px rgba(27, 19, 14, 0.14);
+  --shadow-glow: 0 0 42px rgba(232, 197, 123, 0.35);
+}
+
+html[lang='si'] {
+  --font-display: 'Noto Serif Sinhala Local', 'Cormorant Local', serif;
+  --font-script: 'Noto Serif Sinhala Local', serif;
+  --font-body: 'Noto Serif Sinhala Local', 'Cormorant Local', serif;
+}
+html[lang='ta'] {
+  --font-display: 'Noto Serif Tamil Local', 'Cormorant Local', serif;
+  --font-script: 'Noto Serif Tamil Local', serif;
+  --font-body: 'Noto Serif Tamil Local', 'Cormorant Local', serif;
+}

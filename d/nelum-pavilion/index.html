@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B130E" />
+  <title>Senuri &amp; Ashan · Modern Sri Lankan Wedding · 14 August 2027</title>
+  <meta name="description" content="Wedding invitation of Senuri Fernando &amp; Ashan Wickramasinghe — Galle Face Heritage Pavilion, Colombo, 14 August 2027." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/petal-jasmine.webp" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body class="is-locked">
+
+  <!-- Ambient Gold Dust + Falling Codex Petals -->
+  <canvas id="dustCanvas" class="fx-dust" aria-hidden="true"></canvas>
+  <div id="petalLayer" class="petal-layer" aria-hidden="true"></div>
+
+  <!-- Ambient Audio -->
+  <audio id="bgAudio" src="assets/nelum-score.mp3" loop preload="none"></audio>
+
+  <!-- ============ ACT 1: CINEMATIC OPENING GATE ============ -->
+  <section id="gateStage" class="gate-stage" aria-label="Wedding invitation opening">
+    <img class="gate-poster" src="assets/cover-closed.webp" alt="Slatted Sri Lankan teak doors with brass lotus seal" />
+    <img class="gate-open-frame" src="assets/cover-open.webp" alt="" aria-hidden="true" />
+    <video id="openingVideo" class="opening-video" playsinline muted preload="auto" poster="assets/cover-closed.webp" src="assets/opening.mp4"></video>
+    <div class="gate-vignette" aria-hidden="true"></div>
+
+    <div class="gate-top">
+      <div class="lang-pills" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="si">සිං</button>
+        <button type="button" class="lang-btn" data-lang="ta">த</button>
+      </div>
+    </div>
+
+    <div class="gate-center">
+      <p class="gate-eyebrow" data-i18n="gate.eyebrow">A Modern Sri Lankan Wedding Invitation</p>
+      <h1 class="gate-names script-foil" data-i18n="gate.names">Senuri &amp; Ashan</h1>
+      <p class="gate-date" data-i18n="gate.date">14 August 2027 · Colombo</p>
+      <button type="button" id="btnOpenGate" class="lotus-seal-btn" aria-label="Tap the lotus seal to open">
+        <span class="seal-pulse"></span>
+        <span class="seal-pulse delay"></span>
+        <span class="seal-core">✦</span>
+      </button>
+      <p class="gate-cta" data-i18n="gate.cta">Tap the lotus seal to open</p>
+    </div>
+
+    <div class="gate-bottom">
+      <button type="button" id="btnSkipGate" class="skip-btn" data-i18n="gate.skip">Enter directly</button>
+    </div>
+  </section>
+
+  <!-- ============ FLOATING CONTROLS ============ -->
+  <nav id="floatingUi" class="floating-ui" aria-label="Invitation controls">
+    <div class="floating-lang lang-pills" role="group" aria-label="Language">
+      <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="si">සිං</button>
+      <button type="button" class="lang-btn" data-lang="ta">த</button>
+    </div>
+    <div class="floating-actions">
+      <button type="button" id="btnPetalShower" class="fab-btn" title="Mal Wassa — Petal Shower" aria-label="Shower jasmine and lotus petals">❀</button>
+      <button type="button" id="btnAudioToggle" class="fab-btn" title="Toggle music" aria-label="Toggle background music" aria-pressed="false">♪</button>
+      <button type="button" id="btnReplayGate" class="fab-btn" title="Replay opening" aria-label="Replay opening animation">↺</button>
+    </div>
+  </nav>
+
+  <!-- ============ MAIN INVITATION JOURNEY ============ -->
+  <main id="mainInv" class="main-inv">
+
+    <!-- 1 · HERO WITH LIVING LOTUS & JASMINE GARLAND -->
+    <section class="band band-ivory band-hero" id="secHero">
+      <div class="container hero-inner">
+        <div class="garland-wrap reveal">
+          <img class="art-garland" src="assets/lotus-garland.webp" alt="Jasmine and Nelum lotus floral garland" />
+        </div>
+        <p class="pali-verse reveal" data-i18n="hero.pali">නමෝ තස්ස භගවතෝ අරහතෝ සම්මා සම්බුද්ධස්ස</p>
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Suba Mangalam · With the Blessings of the Triple Gem</p>
+        <h2 class="hero-names reveal">
+          <span class="script-gold" data-i18n="hero.bride">Senuri</span>
+          <span class="amp">&amp;</span>
+          <span class="script-gold" data-i18n="hero.groom">Ashan</span>
+        </h2>
+        <p class="hero-sub reveal" data-i18n="hero.subtitle">invite you to share in the joy of their marriage</p>
+        <div class="date-ribbon reveal">
+          <span data-i18n="hero.day">Saturday</span>
+          <strong data-i18n="hero.dateNum">14</strong>
+          <span data-i18n="hero.monthYear">August 2027</span>
+        </div>
+        <p class="hero-venue reveal" data-i18n="hero.venue">Galle Face Heritage Pavilion · Colombo</p>
+        <p class="scroll-cue reveal" data-i18n="hero.scroll">Scroll to unfold the celebration</p>
+      </div>
+    </section>
+
+    <!-- 2 · FAMILIES & INVITATION -->
+    <section class="band band-parchment" id="secFamilies">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="families.eyebrow">Together with Their Families</p>
+        <div class="family-grid reveal">
+          <div class="family-col">
+            <h3 data-i18n="families.p1Name">Mr. &amp; Mrs. Rohan Fernando</h3>
+            <p class="muted" data-i18n="families.p1Place">of Cinnamon Gardens, Colombo 07</p>
+          </div>
+          <span class="family-and" data-i18n="families.and">and</span>
+          <div class="family-col">
+            <h3 data-i18n="families.p2Name">Mr. &amp; Mrs. Ajith Wickramasinghe</h3>
+            <p class="muted" data-i18n="families.p2Place">of Peradeniya, Kandy</p>
+          </div>
+        </div>
+        <p class="lead-copy reveal" data-i18n="families.inviteLine">warmly request the honour of your presence and blessings at the sacred Poruwa ceremony and wedding celebration of their beloved children</p>
+        <div class="couple-full reveal">
+          <span class="script-gold-sm" data-i18n="families.fullBride">Senuri Fernando</span>
+          <span class="ornament">✦</span>
+          <span class="script-gold-sm" data-i18n="families.fullGroom">Ashan Wickramasinghe</span>
+        </div>
+        <p class="body-note reveal" data-i18n="families.note">From the evening Pirith blessings to the sacred morning Poruwa, the coastal sunset reception, and the Kandy homecoming — every moment is richer with you beside us.</p>
+      </div>
+    </section>
+
+    <!-- 3 · INTERACTIVE BRASS PAHANA (CODEX LAMP + CODED LIVING FLAMES) -->
+    <section class="band band-shrine" id="secPahana" style="--lamp-glow: 0;">
+      <div class="shrine-aura" aria-hidden="true"></div>
+      <div class="container narrow">
+        <p class="eyebrow light reveal" data-i18n="pahana.eyebrow">Sacred Beginning · Polthel Pahana</p>
+        <h2 class="sec-title light reveal" data-i18n="pahana.title">Light the Traditional Brass Oil Lamp</h2>
+        <p class="body-copy light reveal" data-i18n="pahana.desc">In Sri Lankan tradition, every auspicious union begins by lighting the five wicks of the brass Pahana — welcoming warmth, wisdom, harmony, prosperity, and enduring love.</p>
+
+        <div class="pahana-stage reveal" id="pahanaStage">
+          <div class="pahana-radial-glow" aria-hidden="true"></div>
+          <img class="art-pahana" src="assets/pahana-unlit.webp" alt="Traditional Sri Lankan brass oil lamp Pahana" />
+          <div id="wickLayer" class="wick-layer" aria-label="Oil lamp wicks"></div>
+        </div>
+
+        <p id="pahanaCount" class="pahana-count">0 of 5 wicks lit</p>
+        <p id="pahanaHint" class="pahana-hint" data-i18n="pahana.hint">Tap each wick on the brass lamp — or light all five together</p>
+        <p id="pahanaBlessing" class="pahana-blessing" data-i18n="pahana.blessing">Suba Mangalam · May their home be forever bright</p>
+        <button type="button" id="btnLightAll" class="btn-gold-outline" data-i18n="pahana.btnAll">Light all five wicks</button>
+      </div>
+    </section>
+
+    <!-- 4 · SCRATCH-TO-REVEAL PORUWA NEKATH & COUNTDOWN -->
+    <section class="band band-ivory" id="secNekath">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="nekath.eyebrow">Auspicious Hour · Suba Nekatha</p>
+        <h2 class="sec-title reveal" data-i18n="nekath.title">Reveal the Poruwa Nekath</h2>
+        <p class="body-note reveal" data-i18n="nekath.hint">Rub the gold foil with your finger or cursor to unveil the auspicious time</p>
+
+        <div class="scratch-card reveal" id="scratchCard">
+          <div class="scratch-reveal">
+            <span class="scratch-label" data-i18n="nekath.label">Poruwa Ceremony Nekath</span>
+            <strong class="scratch-time" data-i18n="nekath.time">09:18 AM</strong>
+            <span class="scratch-dir" data-i18n="nekath.direction">Facing East · Saturday, 14 August 2027</span>
+          </div>
+          <canvas id="scratchCanvas" width="640" height="300" aria-label="Scratch gold foil to reveal auspicious Poruwa time"></canvas>
+        </div>
+
+        <p class="eyebrow small reveal" data-i18n="nekath.countdownLabel">Counting down to the sacred hour</p>
+        <div class="countdown reveal" id="countdown">
+          <div class="cd-box"><strong id="cdDays">000</strong><span data-i18n="nekath.days">Days</span></div>
+          <div class="cd-box"><strong id="cdHours">00</strong><span data-i18n="nekath.hours">Hours</span></div>
+          <div class="cd-box"><strong id="cdMins">00</strong><span data-i18n="nekath.mins">Mins</span></div>
+          <div class="cd-box"><strong id="cdSecs">00</strong><span data-i18n="nekath.secs">Secs</span></div>
+        </div>
+        <button type="button" id="btnCalendar" class="btn-dark-outline reveal" data-i18n="nekath.calendarBtn">Add to Calendar (.ics)</button>
+      </div>
+    </section>
+
+    <!-- 5 · SACRED RITUALS & WEDDING JOURNEY -->
+    <section class="band band-parchment" id="secRituals">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="eyebrow" data-i18n="rituals.eyebrow">Sacred Rituals &amp; Celebrations</p>
+          <h2 class="sec-title" data-i18n="rituals.title">The Wedding Journey</h2>
+          <p class="body-note" data-i18n="rituals.intro">Four days of heritage, blessings, music, and coastal hospitality.</p>
+        </div>
+
+        <!-- Event 1: Pirith Chanting -->
+        <article class="ritual-card ritual-card-text reveal">
+          <p class="ritual-time" data-i18n="rituals.pirithTime">Friday · 13 August 2027 · 7:00 PM</p>
+          <h3 class="ritual-title" data-i18n="rituals.pirithTitle">Evening Pirith Chanting</h3>
+          <p class="ritual-where" data-i18n="rituals.pirithWhere">The Fernando Residence · Ward Place, Colombo 07</p>
+          <p class="ritual-desc" data-i18n="rituals.pirithDesc">Venerable monks chant protective Pirith beneath a hand-woven gok-kola mandapaya, tying the blessed white pirith noola around our wrists before dawn.</p>
+        </article>
+
+        <!-- Event 2: Interactive Magul Bera Drum -->
+        <article class="ritual-showcase reveal">
+          <div class="bera-stage" id="beraStage" role="button" tabindex="0" aria-label="Tap the Geta Bera drum">
+            <span class="bera-ring r1" aria-hidden="true"></span>
+            <span class="bera-ring r2" aria-hidden="true"></span>
+            <img class="art-bera" src="assets/geta-bera.webp" alt="Traditional Kandyan Geta Bera ceremonial drum" />
+          </div>
+          <div class="ritual-copy">
+            <p class="ritual-time" data-i18n="rituals.beraTime">Saturday · 14 August · 8:45 AM</p>
+            <h3 class="ritual-title" data-i18n="rituals.beraTitle">Magul Bera &amp; Kandyan Procession</h3>
+            <p class="ritual-desc" data-i18n="rituals.beraDesc">The thunder of ceremonial Geta Bera drums, conch shells (Hakgediya), and Ves dancers herald the arrival of the groom and bride to the courtyard.</p>
+            <p class="tap-micro" data-i18n="rituals.beraHint">Tap the Geta Bera drum to sound the ceremonial welcome</p>
+          </div>
+        </article>
+
+        <!-- Event 3: Sacred Poruwa Canopy (Parallax Codex Art) -->
+        <article class="ritual-showcase is-reverse reveal">
+          <div class="art-frame parallax-art" data-parallax="18">
+            <img class="art-poruwa" src="assets/poruwa-arch.webp" alt="Modern Sri Lankan teak and jasmine Poruwa ceremony canopy" />
+          </div>
+          <div class="ritual-copy">
+            <p class="ritual-time" data-i18n="rituals.poruwaTime">Saturday · 14 August · 9:18 AM</p>
+            <h3 class="ritual-title" data-i18n="rituals.poruwaTitle">The Sacred Poruwa Ceremony</h3>
+            <p class="ritual-where" data-i18n="rituals.poruwaWhere">Lotus Courtyard · Galle Face Heritage Pavilion</p>
+            <p class="ritual-desc" data-i18n="rituals.poruwaDesc">Upon the carved teak and jasmine Poruwa, elders chant the Ashtaka blessings, offer Kirikada Helaya to the bride's mother, bind the couple's thumbs with golden thread and sacred water, and schoolgirls sing the Jayamangala Gatha.</p>
+          </div>
+        </article>
+
+        <!-- Event 4: Kiribath & Kevum Platter with Coded Rising Steam -->
+        <article class="ritual-showcase reveal">
+          <div class="kiribath-stage">
+            <div class="steam-wrap" aria-hidden="true">
+              <span class="steam s1"></span>
+              <span class="steam s2"></span>
+              <span class="steam s3"></span>
+            </div>
+            <img class="art-kiribath" src="assets/kiribath-platter.webp" alt="Brass platter of Sri Lankan Kiribath, Kevum, Kokis and Aluwa" />
+          </div>
+          <div class="ritual-copy">
+            <p class="ritual-time" data-i18n="rituals.kiribathTime">Saturday · 14 August · 10:30 AM</p>
+            <h3 class="ritual-title" data-i18n="rituals.kiribathTitle">Kiribath &amp; Traditional Sweetmeat Table</h3>
+            <p class="ritual-desc" data-i18n="rituals.kiribathDesc">Immediately following the Poruwa, gather over diamond-cut Kiribath (milk rice), warm Konda Kevum, crispy Kokis, Aluwa, and Ceylon spiced tea.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6 · SUNSET RECEPTION & VENUE (DARK BAND) -->
+    <section class="band band-dark" id="secVenue">
+      <div class="container narrow">
+        <p class="eyebrow light reveal" data-i18n="rituals.dinnerTime">Saturday · 14 August · 6:30 PM — Midnight</p>
+        <h2 class="sec-title light reveal" data-i18n="rituals.dinnerTitle">Sunset Cocktails &amp; Pavilion Reception</h2>
+        <p class="ritual-where light reveal" data-i18n="rituals.dinnerWhere">Ocean Verandah · Galle Face Heritage Pavilion, Colombo 03</p>
+        <div class="venue-art-wrap parallax-art reveal" data-parallax="14">
+          <img class="art-venue" src="assets/venue-pavilion.webp" alt="Sunlit Sri Lankan coastal heritage wedding pavilion" />
+        </div>
+        <p class="body-copy light reveal" data-i18n="rituals.dinnerDesc">Golden-hour coastal cocktails overlooking the Indian Ocean, candlelit modern Sri Lankan banquet, live acoustic jazz &amp; Baila celebration under the stars.</p>
+        <a class="btn-gold-outline reveal" href="https://maps.google.com/?q=Galle+Face+Hotel+Colombo" target="_blank" rel="noopener" data-i18n="rituals.mapBtn">Open Venue in Google Maps</a>
+
+        <div class="homecoming-box reveal">
+          <p class="ritual-time light" data-i18n="rituals.homecomingTime">Monday · 16 August 2027 · 11:00 AM</p>
+          <h3 class="ritual-title light" data-i18n="rituals.homecomingTitle">Homecoming · Deweni Gamana</h3>
+          <p class="ritual-where light" data-i18n="rituals.homecomingWhere">Peradeniya Hills Pavilion · Kandy</p>
+          <p class="ritual-desc light" data-i18n="rituals.homecomingDesc">Hosted by the Wickramasinghe family in the cool hills of Kandy — a vibrant crimson-and-gold luncheon welcoming Senuri into her new home.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · ATTIRE & PALETTE -->
+    <section class="band band-ivory" id="secAttire">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="attire.eyebrow">What to Wear</p>
+        <h2 class="sec-title reveal" data-i18n="attire.title">Dress Code &amp; Palette</h2>
+        <div class="attire-wrap reveal">
+          <img class="art-attire" src="assets/attire-couple.webp" alt="Modern Sri Lankan wedding attire in ivory and gold" />
+        </div>
+        <div class="attire-notes reveal">
+          <div>
+            <h4 data-i18n="attire.morningLabel">Morning Poruwa</h4>
+            <p data-i18n="attire.morningText">Traditional Kandyan Osariya, Saree, National Dress, or Light Linen/Lounge Suit in warm ivory, champagne, sage, or blush.</p>
+          </div>
+          <div>
+            <h4 data-i18n="attire.eveningLabel">Evening Reception</h4>
+            <p data-i18n="attire.eveningText">Modern Formal / Black Tie Optional or Jewel-Toned Saree.</p>
+          </div>
+        </div>
+        <p class="eyebrow small reveal" data-i18n="attire.paletteLabel">Suggested Wedding Palette</p>
+        <div class="swatches reveal" aria-label="Wedding color palette">
+          <span style="--sw:#FAF6EE" title="Ivory"></span>
+          <span style="--sw:#DFC496" title="Champagne Gold"></span>
+          <span style="--sw:#D7968F" title="Lotus Blush"></span>
+          <span style="--sw:#2B4C3E" title="Ceylon Sage"></span>
+          <span style="--sw:#3A261D" title="Cinnamon"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 · RSVP & BLESSINGS -->
+    <section class="band band-parchment" id="secRsvp">
+      <div class="container narrow">
+        <p class="eyebrow reveal" data-i18n="rsvp.eyebrow">Kindly Reply by 20 July 2027</p>
+        <h2 class="sec-title reveal" data-i18n="rsvp.title">Confirm Your Presence</h2>
+
+        <form id="rsvpForm" class="rsvp-form reveal">
+          <label class="field">
+            <span data-i18n="rsvp.name">Full Name</span>
+            <input type="text" name="name" required data-i18n-ph="rsvp.namePh" placeholder="e.g. Nimal &amp; Kavindi Perera" />
+          </label>
+
+          <div class="field">
+            <span data-i18n="rsvp.attendance">Will you join us?</span>
+            <div class="radio-row">
+              <label class="chip"><input type="radio" name="attending" value="yes" checked /><span data-i18n="rsvp.yes">Joyfully accepts</span></label>
+              <label class="chip"><input type="radio" name="attending" value="no" /><span data-i18n="rsvp.no">Regretfully declines</span></label>
+            </div>
+          </div>
+
+          <div class="field">
+            <span data-i18n="rsvp.eventsLabel">Events you will attend</span>
+            <div class="check-row">
+              <label class="chip"><input type="checkbox" name="ev" value="poruwa" checked /><span data-i18n="rsvp.evPoruwa">Poruwa Ceremony &amp; Kiribath</span></label>
+              <label class="chip"><input type="checkbox" name="ev" value="reception" checked /><span data-i18n="rsvp.evReception">Sunset Reception Dinner</span></label>
+              <label class="chip"><input type="checkbox" name="ev" value="homecoming" /><span data-i18n="rsvp.evHomecoming">Kandy Homecoming</span></label>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <label class="field">
+              <span data-i18n="rsvp.guests">Number of Guests</span>
+              <select name="guests">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+              </select>
+            </label>
+            <label class="field">
+              <span data-i18n="rsvp.dietary">Dietary Notes (Optional)</span>
+              <input type="text" name="dietary" data-i18n-ph="rsvp.dietaryPh" placeholder="Vegetarian, allergies, etc." />
+            </label>
+          </div>
+
+          <label class="field">
+            <span data-i18n="rsvp.wish">Blessing or Wish for the Couple</span>
+            <textarea name="wish" rows="3" data-i18n-ph="rsvp.wishPh" placeholder="Write a short blessing for Senuri &amp; Ashan..."></textarea>
+          </label>
+
+          <button type="submit" class="btn-gold-solid" data-i18n="rsvp.submit">Send RSVP &amp; Blessing</button>
+        </form>
+
+        <div id="rsvpThanks" class="rsvp-thanks" hidden>
+          <h3 data-i18n="rsvp.thanksTitle">Thank You — Bohoma Isthuthi</h3>
+          <p data-i18n="rsvp.thanksBody">Your response has been saved. We cannot wait to celebrate with you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 · CLOSING FINALE -->
+    <footer class="band band-dark band-closing" id="secClosing">
+      <div class="container narrow">
+        <div class="rings-wrap reveal">
+          <img class="art-rings" src="assets/rings-betel.webp" alt="Gold wedding bands on Sri Lankan betel leaves with jasmine" />
+        </div>
+        <p class="eyebrow light reveal" data-i18n="closing.eyebrow">With Love &amp; Gratitude</p>
+        <p class="closing-quote reveal" data-i18n="closing.quote">Two hearts, two families, one timeless beginning.</p>
+        <p class="script-foil closing-names reveal" data-i18n="closing.names">Senuri &amp; Ashan</p>
+        <p class="closing-date reveal" data-i18n="closing.date">14 · 08 · 2027 · Colombo &amp; Kandy</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
