@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f1e8">
+  <meta name="description" content="A Day With You — a fictional, interactive DearRevel date invitation sample.">
+  <title>A Day With You · DearRevel sample</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="opening.css">
+  <link rel="stylesheet" href="intro-scene.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="pool-3d.css">
+  <script src="music.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="intro-scene.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="pool-3d.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to invitation</a>
+  <header class="toolbar">
+    <a class="wordmark" href="#main" aria-label="DearRevel invitation">dear<span>revel</span><i>✧</i></a>
+    <div class="tools">
+      <button id="music" type="button" aria-pressed="false"><span aria-hidden="true">♫</span> Music off</button>
+      <button id="replay" type="button" aria-label="Replay invitation">Replay <span aria-hidden="true">↻</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="cover" aria-labelledby="title">
+      <div class="sample-tag">FICTIONAL DEMO · NO REAL EVENT</div>
+      <div class="cover-heading">
+      <p class="eyebrow">some days deserve a little magic</p>
+      <h1 id="title">A Day<br><em>With You</em></h1>
+      <p class="dedication">From Theo, with love. For Mira.</p>
+      </div>
+      <div class="envelope-stage" id="envelopeStage">
+        <div class="cover-light light-left" aria-hidden="true"></div><div class="cover-light light-right" aria-hidden="true"></div>
+        <div class="cover-petals" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="butterfly butterfly-one" aria-hidden="true"><span class="wing left"></span><span class="wing right"></span></div>
+        <div class="butterfly butterfly-two" aria-hidden="true"><span class="wing left"></span><span class="wing right"></span></div>
+        <div class="envelope" id="envelope">
+          <div class="envelope-back envelope-piece" aria-hidden="true"></div>
+          <svg class="seam-light envelope-piece" viewBox="0 0 600 360" preserveAspectRatio="none" aria-hidden="true"><defs><filter id="seamBloom" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8"/></filter><radialGradient id="sealBloom"><stop stop-color="#fff8d5" stop-opacity=".95"/><stop offset=".3" stop-color="#f0c981" stop-opacity=".7"/><stop offset="1" stop-color="#f0c981" stop-opacity="0"/></radialGradient></defs><path class="seam-bloom" d="M0 0L300 220L600 0M300 220L30 360M300 220L570 360"/><path class="seam-thread" d="M0 0L300 220L600 0M300 220L30 360M300 220L570 360"/><ellipse cx="300" cy="220" rx="94" ry="76" fill="url(#sealBloom)"/></svg>
+          <div class="flap envelope-piece" aria-hidden="true"><div class="flap-face flap-outside"><img src="assets/envelope-flap.svg" alt=""></div><div class="flap-face flap-inside"><img src="assets/envelope-lining.svg" alt=""></div></div>
+          <div class="envelope-front envelope-piece" aria-hidden="true"><img src="assets/envelope-pocket.svg" alt=""></div>
+          <button id="seal" class="seal" type="button" aria-label="Open your invitation" aria-expanded="false"><img src="assets/waxseal.webp" alt=""><span class="seal-mark" aria-hidden="true">T &amp; M</span></button>
+        </div>
+        <div class="card-slot">
+        <article class="letter" id="invitationCard" aria-label="Your invitation card" aria-hidden="true">
+          <div class="card-wash" aria-hidden="true"></div>
+          <img class="card-botanical card-botanical-top" src="assets/rose-sprig.webp" alt="" aria-hidden="true">
+          <img class="card-botanical card-botanical-bottom" src="assets/rose-sprig.webp" alt="" aria-hidden="true">
+          <div class="letter-copy">
+            <p class="letter-kicker">A LITTLE INVITATION FOR TWO</p>
+            <p class="letter-title">A Day<br><em>With You</em></p>
+            <p class="letter-date">SUNDAY · 18 OCTOBER 2026</p>
+            <div class="letter-rule" aria-hidden="true"></div>
+            <p class="letter-greeting">Dearest Mira,</p>
+            <p class="letter-note">Let's make a day<br>out of the little things.</p>
+            <span class="signature">Always, Theo</span>
+          </div>
+          <div class="card-coffee" aria-hidden="true"><img src="assets/coffee.webp" alt=""><svg viewBox="0 0 120 70"><path d="M41 64C24 45 53 35 39 17S43 3 45 0"/><path d="M73 65C89 47 66 34 80 17S74 3 75 0"/></svg></div>
+          <p class="card-moments">coffee · play · wander · glow</p>
+        </article>
+        </div>
+      </div>
+      <div class="cover-actions">
+        <p id="openingHint" class="opening-hint">A little letter. A whole day of us.</p>
+        <button id="begin" class="text-button" type="button">Tap the seal to open <span aria-hidden="true">↗</span></button>
+        <button id="skip" class="quiet-button" type="button">Skip opening · view the day</button>
+        <button id="close" class="quiet-button" type="button" hidden>Close the letter</button>
+      </div>
+    </section>
+    <div id="day" hidden>
+      <section class="intro reveal" id="dayIntro" aria-labelledby="introTitle">
+        <span class="small-star" aria-hidden="true">✧</span>
+        <p class="eyebrow">save a little sunday for us</p>
+        <h2 id="introTitle" tabindex="-1">No rush.<br><em>Just you and me.</em></h2>
+        <p>One coffee, a little friendly competition,<br class="desktop-break"> and all the time in the world to wander.</p>
+        <div class="intro-street">
+          <div class="street-scene" id="introScene" role="img" aria-label="A watercolor street in fictional Willowmere, with Mira and Theo walking hand in hand.">
+            <div class="street-layer" aria-hidden="true"><img src="assets/intro-street.webp" alt="" loading="lazy" decoding="async"></div>
+            <span class="street-lamp street-lamp-left" aria-hidden="true"></span><span class="street-lamp street-lamp-right" aria-hidden="true"></span>
+            <span class="couple-shadow" aria-hidden="true"></span>
+            <div class="couple-position" aria-hidden="true"><div class="couple-sway">
+              <img class="couple-piece couple-body" src="assets/intro-couple.webp" alt="" loading="lazy" decoding="async">
+              <img class="couple-piece couple-step-woman" src="assets/intro-couple.webp" alt="" loading="lazy" decoding="async">
+              <img class="couple-piece couple-step-man" src="assets/intro-couple.webp" alt="" loading="lazy" decoding="async">
+            </div></div>
+            <div class="street-petals" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="intro-hearts" id="introHearts" aria-hidden="true"></div>
+          </div>
+          <button id="heartRelease" class="heart-release" type="button" aria-describedby="heartStatus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C9 18 2 13 2 7.8C2 2.6 8.6 1.1 12 5.8C15.4 1.1 22 2.6 22 7.8C22 13 15 18 12 21Z"/></svg>Leave a little love</button>
+          <p id="heartStatus" class="heart-status" role="status" aria-live="polite">A little flutter, just for us.</p>
+        </div>
+        <div class="date-line"><span>Sunday</span><strong>18 October 2026</strong><span>A fictional day in Willowmere</span></div>
+        <nav class="day-nav" aria-label="Jump to a moment"><a href="#coffee">Coffee</a><span>·</span><a href="#pool">Play</a><span>·</span><a href="#walk">Wander</a><span>·</span><a href="#evening">Glow</a></nav>
+        <p class="scroll-hint">follow our little adventure <span aria-hidden="true">↓</span></p>
+      </section>
+      <div class="journey" id="journey">
+        <svg class="route" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path class="route-base" d="M50 0 C85 130 15 160 50 250 S85 410 50 500 S15 660 50 750 S85 910 50 1000"/><path id="routeInk" d="M50 0 C85 130 15 160 50 250 S85 410 50 500 S15 660 50 750 S85 910 50 1000" pathLength="1"/></svg>
+        <section class="stop reveal" id="coffee" aria-labelledby="coffeeTitle">
+          <div class="stop-copy"><div class="moment"><span>01</span><p>10:00 AM · THE SLOW START</p></div><h2 id="coffeeTitle">Two cups.<br><em>A thousand stories.</em></h2><p class="venue">The Little Bloom Café</p><p class="note">Your favourite corner. My favourite company. Let’s linger until the coffee goes cold and the stories don’t.</p><span class="place-detail">Rose Lane, Willowmere · sample venue</span></div>
+          <div class="art-scene coffee-scene"><button class="coffee-cup" id="coffeeCup" type="button" aria-expanded="false" aria-controls="coffeeNote" aria-label="Open a little note from Theo"><img class="scene-art" src="assets/coffee.webp" alt="Two watercolor coffee cups with roses" loading="lazy"></button><svg class="steam" viewBox="0 0 200 140" aria-hidden="true"><path d="M65 125 C40 90 92 82 65 55 S52 18 70 5"/><path d="M122 130 C143 98 105 84 128 60 S140 20 122 5"/><path d="M90 125 C114 99 72 80 96 52 S107 18 95 0"/></svg><span class="art-caption">a little warmth to begin</span><span class="cup-hint" aria-hidden="true">tap the cups for a little note</span><div class="coffee-note" id="coffeeNote" role="status" hidden><p>Of all the little things I look forward to,<br>my favourite is sitting across from you.</p><span>Always, Theo</span></div></div>
+        </section>
+        <section class="stop reverse reveal" id="pool" aria-labelledby="poolTitle">
+          <div class="stop-copy"><div class="moment"><span>02</span><p>12:30 PM · A PLAYFUL AFTERNOON</p></div><h2 id="poolTitle">Your shot.<br><em>My heart.</em></h2><p class="venue">The Velvet Pocket</p><p class="note">A table for two, a game or three. Winner chooses the cake. I have a feeling we’ll both win.</p><span class="place-detail">8 Orchard Arcade · sample venue</span></div>
+          <div class="art-scene pool-scene"><div class="pool-stage" id="poolStage" role="img" aria-label="A complete three-dimensional walnut billiard table with sage felt, six pockets, a cue and sixteen rolling balls."><img class="pool-poster" id="poolPoster" src="assets/pool-3d-fallback.webp" alt="" loading="lazy" decoding="async"></div><span class="art-caption">a little mischief in the middle</span><button class="pool-replay" id="poolReplay" type="button" aria-describedby="poolStatus"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5A7 7 0 1 1 3 10M5 1v5H1"/></svg>Replay our shot</button><p class="pool-status" id="poolStatus" role="status" aria-live="polite">Scroll into our table for a little friendly competition.</p></div>
+        </section>
+        <div class="chapter-bridge" id="poolBridge" aria-hidden="true"><span class="ball-trail"></span><span class="journey-ball" id="journeyBall"><i>8</i></span><span class="bridge-caption">let’s take the long way</span></div>
+        <section class="stop reveal" id="walk" aria-labelledby="walkTitle">
+          <div class="stop-copy"><div class="moment"><span>03</span><p>03:30 PM · THE LONG WAY HOME</p></div><h2 id="walkTitle">Nowhere to be.<br><em>Everywhere with you.</em></h2><p class="venue">Willowmere River Gardens</p><p class="note">Past the old bridge, through the flowers. We’ll take the winding path, pause for the view, and forget to check the time.</p><span class="place-detail">The Willow Footbridge · sample venue</span></div>
+          <div class="art-scene walk-scene" aria-hidden="true"><img class="scene-art" src="assets/walk.webp" alt="" loading="lazy"><div class="butterfly butterfly-three"><span class="wing left"></span><span class="wing right"></span></div><span class="art-caption">a little room to wander</span></div>
+        </section>
+        <section class="stop reverse evening reveal" id="evening" aria-labelledby="eveningTitle">
+          <div class="stop-copy"><div class="moment"><span>04</span><p>07:00 PM · THE GOLDEN ENDING</p></div><h2 id="eveningTitle">When the light fades,<br><em>stay a little longer.</em></h2><p class="venue">The Lantern Garden</p><p class="note">Dinner under the little lights. Something sweet to share. A quiet toast to our favourite kind of day.</p><span class="place-detail">Marigold Courtyard · sample venue</span></div>
+          <div class="art-scene lights-scene" aria-hidden="true"><img class="scene-art" src="assets/lights.webp" alt="" loading="lazy"><div class="glow glow-one"></div><div class="glow glow-two"></div><span class="art-caption">a little glow to keep</span></div>
+          <div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </section>
+      </div>
+      <section class="finale reveal" id="rsvp" aria-labelledby="finaleTitle">
+        <div class="finale-hearts" id="finaleHearts" aria-hidden="true"></div>
+        <p class="eyebrow">one day. four little moments. us.</p>
+        <h2 id="finaleTitle">A whole day with you—<br><em>shall we?</em></h2>
+        <p>I’ve saved you a place in this little daydream.</p>
+        <div class="rsvp-actions"><button class="primary-button" id="yes" type="button">I’d love to <span aria-hidden="true">♡</span></button><button class="outline-button" id="another" type="button">Another lovely day</button></div>
+        <p class="response" id="response" role="status" aria-live="polite">Demo RSVP · Nothing will be sent or saved.</p>
+        <button id="resetRsvp" class="quiet-button" type="button" hidden>Try the demo again</button>
+        <button class="heart-release" id="finaleLove" type="button" aria-describedby="finaleHeartStatus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C9 18 2 13 2 7.8C2 2.6 8.6 1.1 12 5.8C15.4 1.1 22 2.6 22 7.8C22 13 15 18 12 21Z"/></svg>A little love to keep</button>
+        <p class="heart-status" id="finaleHeartStatus" role="status" aria-live="polite">One last little flutter.</p>
+        <p class="signature">With all my love, Theo</p>
+        <div class="final-rule"></div>
+        <p class="demo-note">Mira, Theo, Willowmere, all venues, and this date are fictional.<br>This is a DearRevel design sample, not an appointment or booking.</p>
+      </section>
+      <footer><span class="wordmark">dear<span>revel</span><i>✧</i></span><p>little invitations. beautiful beginnings.</p><a href="#main">Back to the letter ↑</a></footer>
+    </div>
+  </main>
+  <noscript><p class="noscript-note">This interactive sample needs JavaScript. The fictional day: coffee at 10 AM, pool at 12:30 PM, a river walk at 3:30 PM, and dinner at 7 PM. No real event or RSVP.</p></noscript>
+</body>
+</html>
