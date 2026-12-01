@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//DearRevel//Glasshouse TEST//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:glasshouse-after-dark-test-20261031@dearrevel.example
+DTSTAMP:20261004T194500Z
+DTSTART:20261101T000000Z
+DTEND:20261101T040000Z
+SUMMARY:The Glasshouse After Dark (fictional TEST)
+LOCATION:Fictional Glasshouse at No. 13\, Toronto\, Ontario
+DESCRIPTION:FICTIONAL TEST EVENT. Halloween masquerade invitation demo.\nO
+ ctober 31\, 2026\, 8:00 p.m. to midnight\, Toronto local time.\nNo real e
+ vent or booking.
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR
