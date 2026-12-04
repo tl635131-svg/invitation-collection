@@ -164,7 +164,8 @@
       const p = openingVideo.play();
       if (p && typeof p.catch === 'function') p.catch(() => setTimeout(finishGate, 700));
       openingVideo.onended = () => finishGate();
-      setTimeout(() => { if (!state.gateOpened) finishGate(); }, 11500);
+      setTimeout(() => { if (!state.gateOpened) finishGate(); }, 4000);
+      gateStage.addEventListener('click', () => finishGate(), { once: true });
     } else {
       setTimeout(finishGate, 600);
     }
