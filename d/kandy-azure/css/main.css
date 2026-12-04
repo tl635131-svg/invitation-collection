@@ -64,10 +64,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .gate-date { margin: 4px 0 0; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cream-text); text-shadow: 0 1px 6px rgba(14,29,48,0.55); }
 .wax-seal-btn {
   position: relative; width: 92px; height: 92px; border-radius: 50%;
-  border: 1.5px solid rgba(232,210,163,0.78);
-  background: transparent;
+  border: 0; background: transparent;
   cursor: pointer; display: inline-grid; place-items: center;
-  box-shadow: 0 0 22px rgba(232,210,163,0.28);
+  box-shadow: none; -webkit-tap-highlight-color: transparent;
   transition: transform 240ms var(--ease-lux);
 }
 .wax-seal-btn:hover { transform: scale(1.07); }
