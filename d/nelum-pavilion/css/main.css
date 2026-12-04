@@ -490,7 +490,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .art-poruwa, .art-venue, .art-attire, .art-rings {
   margin: 0 auto; filter: drop-shadow(0 20px 34px rgba(27,19,14,0.16));
 }
-.art-poruwa { max-width: 360px; }
+.art-poruwa { width: 100%; max-width: 360px; height: auto; display: block; }
+.ritual-showcase > * { min-width: 0; }
+.ritual-showcase .ritual-copy { padding-inline: 4px 44px; box-sizing: border-box; }
+.ritual-showcase .ritual-title, .ritual-showcase .ritual-where, .ritual-showcase .ritual-desc { overflow-wrap: anywhere; }
+@media (min-width: 760px) { .ritual-showcase .ritual-copy { padding-inline: 0; } }
 .kiribath-stage { position: relative; max-width: 390px; margin: 0 auto; }
 .art-kiribath { width: 100%; filter: drop-shadow(0 20px 30px rgba(27,19,14,0.16)); }
 .steam-wrap {
